@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T21:48:17+00:00",
+ "updated": "2026-11-28T20:44:40+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -62422,6 +62422,78 @@
      "title": "Meet the teen founders turning wealth mogging into a fast-growing startup",
      "link": "https://betakit.com/meet-the-teen-founders-turning-wealth-mogging-into-a-fast-growing-startup/",
      "source": "BetaKit"
+    }
+   ]
+  },
+  "apis-partners-takes-majority-stake-in-korridor-to-expand-fin": {
+   "name": "Apis Partners Takes Majority Stake In Korridor To Expand Fin",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Mobility & logistics",
+   "sector": "Mobility / Logistics",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Apis Partners has acquired a majority stake in Korridor, a Mauritius-based financial technology company that helps freight operators pay for cross-border journeys in Sub-Saharan Africa. Apis made the investment through Apis Growth Fund III, which held its final close at $1.23 bil",
+   "audience": "General / mixed",
+   "first_seen": "2026-11-28",
+   "last_seen": "2026-11-28",
+   "events": [
+    {
+     "date": "2026-11-28",
+     "amount": "$1.23 billion",
+     "round": "Growth",
+     "title": "Apis Partners Takes Majority Stake In Korridor To Expand Financial Services For African Freight Operators",
+     "link": "https://pulse2.com/apis-partners-takes-majority-stake-in-korridor-to-expand-financial-services-for-african-freight-operators/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "texas-pacific": {
+   "name": "Texas Pacific",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Texas Pacific Land has agreed to acquire EagleRock Land in an all-stock transaction with an implied equity value of approximately $3 billion. The deal would bring together approximately 1 million fee-owned surface acres and another 105,000 acres dedicated to water services. It wo",
+   "audience": "General / mixed",
+   "first_seen": "2026-11-28",
+   "last_seen": "2026-11-28",
+   "events": [
+    {
+     "date": "2026-11-28",
+     "amount": "$3 Billion",
+     "round": "",
+     "title": "Texas Pacific Land To Acquire EagleRock For $3 Billion In Stock And Expand Its Permian Water Business",
+     "link": "https://pulse2.com/texas-pacific-land-to-acquire-eaglerock-for-3-billion-in-stock-and-expand-its-permian-water-business/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "rialto": {
+   "name": "Rialto",
+   "country": "USA",
+   "region": "North America",
+   "category": "Financial independence",
+   "sector": "Fintech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Rialto has raised $5 million in a seed round co-led by Robinhood and Tandem, the venture capital arm of Offchain Labs. The New York-based company will use the investment for product development, hiring and expansion as it builds a blockchain-based spot exchange for digital assets",
+   "audience": "General / mixed",
+   "first_seen": "2026-11-28",
+   "last_seen": "2026-11-28",
+   "events": [
+    {
+     "date": "2026-11-28",
+     "amount": "$5 Million",
+     "round": "Seed",
+     "title": "Rialto Raises $5 Million To Expand Spot Trading For Crypto And Stock Tokens",
+     "link": "https://pulse2.com/rialto-raises-5-million-to-expand-spot-trading-for-crypto-and-stock-tokens/",
+     "source": "Pulse 2.0"
     }
    ]
   }
