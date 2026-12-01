@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:08:44+00:00",
+ "updated": "2026-12-01T03:32:22+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -62494,6 +62494,246 @@
      "title": "Rialto Raises $5 Million To Expand Spot Trading For Crypto And Stock Tokens",
      "link": "https://pulse2.com/rialto-raises-5-million-to-expand-spot-trading-for-crypto-and-stock-tokens/",
      "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "cozey": {
+   "name": "Cozey",
+   "country": "USA",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Cozey has raised C$50 million in a financing round that includes a C$30 million investment from La Caisse. National Bank of Canada also participated. The Montréal-based modular furniture company plans to use the capital to expand its physical store network, strengthen its interna",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "events": [
+    {
+     "date": "2026-12-01",
+     "amount": "C$50 Million",
+     "round": "",
+     "title": "Cozey Raises C$50 Million To Expand Its Store Network And Open In New York",
+     "link": "https://pulse2.com/cozey-raises-c50-million-to-expand-its-store-network-and-open-in-new-york/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "atombeam-opens-crowdfunding-round-following-18-million-fina": {
+   "name": "Atombeam Opens Crowdfunding Round Following $18 Million Fina",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Atombeam has opened a limited-time Regulation Crowdfunding offering following the October close of an $18 million Regulation A+ round. \n The post  Atombeam Opens Crowdfunding Round Following $18 Million Financing  appeared first on  Pulse 2.0 .",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "events": [
+    {
+     "date": "2026-12-01",
+     "amount": "$18 Million",
+     "round": "",
+     "title": "Atombeam Opens Crowdfunding Round Following $18 Million Financing",
+     "link": "https://pulse2.com/atombeam-opens-crowdfunding-round-following-18-million-financing/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "kicks-crew": {
+   "name": "Kicks Crew",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "E-commerce / Retail",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Kicks Crew has raised $15 million in Series Pre-B funding to expand its footwear, apparel and collectibles marketplace. Kickstart Ventures led the financing, with participation from existing investors Gobi Partners and Pacific Century Group, alongside Dynasty Equity Co-Founder an",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "events": [
+    {
+     "date": "2026-12-01",
+     "amount": "$15 Million",
+     "round": "",
+     "title": "Kicks Crew Raises $15 Million To Expand Collectibles And Global Marketplace",
+     "link": "https://pulse2.com/kicks-crew-raises-15-million-to-expand-collectibles-and-global-marketplace/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "flyerft": {
+   "name": "FlyerFT",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Financial independence",
+   "sector": "Fintech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Flyer Financial Technologies has secured a $45 million strategic investment led by Primus Capital to expand its trading and connectivity platform for wealth management firms. \n The post  FlyerFT Secures $45 Million Investment To Expand Wealth Management Trading Infrastructure  ap",
+   "audience": "General / mixed",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "events": [
+    {
+     "date": "2026-11-30",
+     "amount": "$45 Million",
+     "round": "",
+     "title": "FlyerFT Secures $45 Million Investment To Expand Wealth Management Trading Infrastructure",
+     "link": "https://pulse2.com/flyerft-secures-45-million-investment-to-expand-wealth-management-trading-infrastructure/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "r4-capital": {
+   "name": "R4 Capital",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "PropTech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "R4 Capital has completed the final close of R4 California Housing Partners X with $234.5 million in investor capital, marking its largest California-only equity fund to date. \n The post  R4 Capital Closes Record $234.5 Million California Affordable Housing Fund  appeared first on",
+   "audience": "General / mixed",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "events": [
+    {
+     "date": "2026-11-30",
+     "amount": "$234.5 Million",
+     "round": "",
+     "title": "R4 Capital Closes Record $234.5 Million California Affordable Housing Fund",
+     "link": "https://pulse2.com/r4-capital-closes-record-234-5-million-california-affordable-housing-fund/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "allink-biotherapeutics": {
+   "name": "Allink Biotherapeutics",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": true,
+   "stage": "emerging",
+   "summary": "Allink Biotherapeutics has raised more than $70 million in Series B financing to advance its clinical-stage antibody-drug conjugates and develop additional therapeutic programs. SDIC Unity Capital led the round, joined by new investors Huagai Capital and TEDAVC. Existing investor",
+   "audience": "Healthcare providers & patients",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "events": [
+    {
+     "date": "2026-11-30",
+     "amount": "$70 Million",
+     "round": "Series B",
+     "title": "Allink Biotherapeutics Raises Over $70 Million To Advance Cancer Drug Pipeline",
+     "link": "https://pulse2.com/allink-biotherapeutics-raises-over-70-million-to-advance-cancer-drug-pipeline/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "ripik-ai": {
+   "name": "Ripik.ai",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Ripik.ai, a Delhi NCR-based physical AI startup, has raised $14 Mn (about ₹130 Cr) in Series B round led by…",
+   "audience": "General / mixed",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "events": [
+    {
+     "date": "2026-11-30",
+     "amount": "$14 Mn",
+     "round": "Series B",
+     "title": "Ripik.ai Raises $14 Mn To Bring AI Intelligence To Factory Floors",
+     "link": "https://inc42.com/buzz/ripik-ai-raises-14-mn-to-bring-ai-intelligence-to-factory-floors/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "coindcx-cofounder-s-astrobase": {
+   "name": "CoinDCX Cofounder’s Astrobase",
+   "country": "India",
+   "region": "Asia",
+   "category": "Scientific discovery",
+   "sector": "SpaceTech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Bengaluru-based spacetech startup Astrobase Space Technologies has raised $75 Mn (about ₹700 Cr) in a Series A funding round led…",
+   "audience": "General / mixed",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "events": [
+    {
+     "date": "2026-11-30",
+     "amount": "$75 Mn",
+     "round": "Series A",
+     "title": "CoinDCX Cofounder’s Astrobase Raises $75 Mn To Build Reusable Rockets",
+     "link": "https://inc42.com/buzz/coindcx-cofounders-astrobase-raises-75-mn-to-build-reusable-rockets/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "kepler-s-430-million-usd-series-d-launches-canadian-space-t": {
+   "name": "Kepler’s $430-million USD Series D launches Canadian space t",
+   "country": "Canada",
+   "region": "North America",
+   "category": "Scientific discovery",
+   "sector": "SpaceTech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Private investors and Crown corps back newly minted unicorn in landmark Canadian space and defence tech fundraise. \n The post  Kepler’s $430-million USD Series D launches Canadian space tech into a new orbit  first appeared on  BetaKit .",
+   "audience": "Government & public sector",
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "events": [
+    {
+     "date": "2026-11-30",
+     "amount": "$430",
+     "round": "Series D",
+     "title": "Kepler’s $430-million USD Series D launches Canadian space tech into a new orbit",
+     "link": "https://betakit.com/keplers-430-million-usd-series-d-launches-canadian-space-tech-into-a-new-orbit/",
+     "source": "BetaKit"
+    }
+   ]
+  },
+  "anthropic-s-blockbuster-ipo-hasn-t-eased-ai-bubble-fears-i": {
+   "name": "Anthropic’s blockbuster IPO hasn’t eased AI bubble fears – i",
+   "country": "Unknown",
+   "region": "Oceania",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Anthropic’s $1.8T debut feeds the AI gold rush—and the debt trap beneath it.",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "events": [
+    {
+     "date": "2026-12-01",
+     "amount": "$1.8",
+     "round": "Debt",
+     "title": "Anthropic’s blockbuster IPO hasn’t eased AI bubble fears – it’s raised the stakes",
+     "link": "https://www.startupdaily.net/advice/opinion/anthropics-blockbuster-ipo-hasnt-eased-ai-bubble-fears-its-raised-the-stakes/",
+     "source": "Startup Daily"
     }
    ]
   }
