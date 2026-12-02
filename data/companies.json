@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T03:32:22+00:00",
+ "updated": "2026-12-02T11:33:51+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -62733,6 +62733,446 @@
      "round": "Debt",
      "title": "Anthropic’s blockbuster IPO hasn’t eased AI bubble fears – it’s raised the stakes",
      "link": "https://www.startupdaily.net/advice/opinion/anthropics-blockbuster-ipo-hasnt-eased-ai-bubble-fears-its-raised-the-stakes/",
+     "source": "Startup Daily"
+    }
+   ]
+  },
+  "khosla-ventures-files-to": {
+   "name": "Khosla Ventures files to",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Khosla Ventures is raising three new venture funds, according to SEC filings.",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "events": [
+    {
+     "date": "2026-12-01",
+     "amount": "$6B",
+     "round": "",
+     "title": "Khosla Ventures files to raise more than $6B across three new funds",
+     "link": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
+     "source": "TechCrunch Venture"
+    }
+   ]
+  },
+  "cenotian": {
+   "name": "Cenotian",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Time freedom",
+   "sector": "Robotics",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Cenotian has raised $48 million in pre-seed funding to help machine builders and manufacturers finance industrial automation projects. Plural led the round, which combines equity and debt. Revent, Pareto, 2100, Ameet Patel, Daniel Hatkoff of Pitzi and Andreas Klinger of Prototype",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "events": [
+    {
+     "date": "2026-12-02",
+     "amount": "$48 Million",
+     "round": "Pre-Seed",
+     "title": "Cenotian Raises $48 Million To Finance Industrial Robotics Deployments",
+     "link": "https://pulse2.com/cenotian-raises-48-million-to-finance-industrial-robotics-deployments/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "petual": {
+   "name": "Petual",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Security & trust",
+   "sector": "LegalTech",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Petual has raised $25 million in a Series A round led by ICONIQ to expand its software for internal audit and Sarbanes-Oxley compliance teams. Existing investors Andreessen Horowitz, First Round Capital and Cowboy Ventures participated. The round follows a $20 million seed financ",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "events": [
+    {
+     "date": "2026-12-02",
+     "amount": "$25 Million",
+     "round": "Series A",
+     "title": "Petual Raises $25 Million To Expand AI-Powered Internal Audit Testing",
+     "link": "https://pulse2.com/petual-raises-25-million-to-expand-ai-powered-internal-audit-testing/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "mwm": {
+   "name": "MWM",
+   "country": "France",
+   "region": "Europe",
+   "category": "Professional excellence",
+   "sector": "Consumer Apps",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "established",
+   "summary": "MWM has secured $150 million in financing from Agila Capital and a syndicate of banks to pursue more and larger consumer app acquisitions and develop its MWM AI platform. As part of the transaction, founder and CEO Jean-Baptiste Hironde, the leadership team and employees regained",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "events": [
+    {
+     "date": "2026-12-02",
+     "amount": "$150 Million",
+     "round": "",
+     "title": "MWM Secures $150 Million To Buy Consumer Apps As Founder And Employees Regain Control",
+     "link": "https://pulse2.com/mwm-secures-150-million-to-buy-consumer-apps-as-founder-and-employees-regain-control/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "reonic": {
+   "name": "Reonic",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Reonic has raised more than €40 million in Series B funding to develop its AI software for installers and expand internationally. Lazard Elaia Capital led the round alongside Acton Capital and Rabo Investments. The financing brings Reonic’s total funding to €57 million, including",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "events": [
+    {
+     "date": "2026-12-02",
+     "amount": "€40 Million",
+     "round": "Series B",
+     "title": "Reonic Raises More Than €40 Million To Expand AI Software For Installers",
+     "link": "https://pulse2.com/reonic-raises-more-than-e40-million-to-expand-ai-software-for-installers/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "north-river-partners-and-crestline-investors-provide-37-mil": {
+   "name": "North River Partners And Crestline Investors Provide $37 Mil",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "PropTech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "North River Partners and Crestline Investors have closed a $37 million bridge loan for Prime Carolina Coast, a 138-unit independent living community in Conway, South Carolina. The loan replaces the property’s construction financing and supports continued leasing. The newly develo",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "events": [
+    {
+     "date": "2026-12-02",
+     "amount": "$37 Million",
+     "round": "Bridge",
+     "title": "North River Partners And Crestline Investors Provide $37 Million To Refinance Myrtle Beach-Area Senior Community",
+     "link": "https://pulse2.com/north-river-partners-and-crestline-investors-provide-37-million-to-refinance-myrtle-beach-area-senior-community/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "captura": {
+   "name": "Captura",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Climate & sustainability",
+   "sector": "Climate / Energy",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Captura has closed an oversubscribed Series B financing round with more than $20 million in total commitments. Equinor Ventures led the round, which included a previously announced $12.5 million initial close. Aviva Investors and Azimut joined as new investors at the final close.",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "events": [
+    {
+     "date": "2026-12-02",
+     "amount": "$20 Million",
+     "round": "Series B",
+     "title": "Captura Raises Over $20 Million In Series B To Expand Electrochemical Manufacturing",
+     "link": "https://pulse2.com/captura-raises-over-20-million-in-series-b-to-expand-electrochemical-manufacturing/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "hardshell": {
+   "name": "Hardshell",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Enterprise SaaS",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Hardshell has raised $5 million in seed funding to help enterprises use sensitive and regulated information in AI systems while maintaining control over their data. Moonshots Capital and Good Growth Capital co-led the round, with participation from VTC Ventures, CAV Angels, Front",
+   "audience": "Enterprises",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "events": [
+    {
+     "date": "2026-12-01",
+     "amount": "$5 Million",
+     "round": "Seed",
+     "title": "Hardshell Raises $5 Million To Secure Enterprise AI Data",
+     "link": "https://pulse2.com/hardshell-raises-5-million-to-secure-enterprise-ai-data/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "nuvacore-finalizes-over-200-million-series-a-at-target-valu": {
+   "name": "Nuvacore Finalizes Over $200 Million Series A At Target Valu",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Infrastructure & tools",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Nuvacore is finalizing a Series A financing of more than $200 million to accelerate development of its CPU technology for AI data centers. Coatue is leading the proposed round, with planned strategic participation from Arm. The financing would value Nuvacore above $2.2 billion up",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "events": [
+    {
+     "date": "2026-12-01",
+     "amount": "$200 Million",
+     "round": "Series A",
+     "title": "Nuvacore Finalizes Over $200 Million Series A At Target Valuation Above $2.2 Billion",
+     "link": "https://pulse2.com/nuvacore-finalizes-over-200-million-series-a-at-target-valuation-above-2-2-billion/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "renerva": {
+   "name": "Renerva",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": true,
+   "stage": "unspecified",
+   "summary": "Renerva has closed a $1.5 million financing to support a planned FDA submission and continued clinical evaluation of Terminus, its experimental nerve capping device. \n The post  Renerva Raises $1.5 Million Ahead Of Planned Nerve Device FDA Submission  appeared first on  Pulse 2.0",
+   "audience": "Healthcare providers & patients",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "events": [
+    {
+     "date": "2026-12-01",
+     "amount": "$1.5 Million",
+     "round": "",
+     "title": "Renerva Raises $1.5 Million Ahead Of Planned Nerve Device FDA Submission",
+     "link": "https://pulse2.com/renerva-raises-1-5-million-ahead-of-planned-nerve-device-fda-submission/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "quantized-technologies": {
+   "name": "Quantized Technologies",
+   "country": "Canada",
+   "region": "North America",
+   "category": "Scientific discovery",
+   "sector": "Enterprise SaaS",
+   "is_ai": false,
+   "research_based": true,
+   "stage": "new",
+   "summary": "University of Calgary spinout is trying to build a network to connect quantum computers. \n The post  Quantized Technologies raises $5.5 million USD to help create a quantum internet  first appeared on  BetaKit .",
+   "audience": "Researchers & scientists",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "events": [
+    {
+     "date": "2026-12-01",
+     "amount": "$5.5 Million",
+     "round": "Seed",
+     "title": "Quantized Technologies Raises $5.5 Million For Quantum Networking Infrastructure",
+     "link": "https://pulse2.com/quantized-technologies-raises-5-5-million-for-quantum-networking-infrastructure/",
+     "source": "Pulse 2.0"
+    },
+    {
+     "date": "2026-12-01",
+     "amount": "$5.5 million",
+     "round": "",
+     "title": "Quantized Technologies raises $5.5 million USD to help create a quantum internet",
+     "link": "https://betakit.com/quantized-technologies-raises-5-5-million-to-help-create-a-quantum-internet/",
+     "source": "BetaKit"
+    }
+   ]
+  },
+  "secret-alchemist": {
+   "name": "Secret Alchemist",
+   "country": "India",
+   "region": "Asia",
+   "category": "Entrepreneurship",
+   "sector": "E-commerce / Retail",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "D2C perfume brand Secret Alchemist has raised $6 Mn (about ₹55.8 Cr) in a funding round led by existing investors…",
+   "audience": "SMBs & merchants",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "events": [
+    {
+     "date": "2026-12-02",
+     "amount": "$6 Mn",
+     "round": "",
+     "title": "D2C Perfume Brand Secret Alchemist Raises $6 Mn To Expand Distribution",
+     "link": "https://inc42.com/buzz/d2c-perfume-brand-secret-alchemist-raises-6-mn-to-expand-distribution/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "baaz": {
+   "name": "Baaz",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "EV startup Baaz has raised $5 Mn (about ₹45 Cr) in the first close of its Series B funding round…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "events": [
+    {
+     "date": "2026-12-02",
+     "amount": "$5 Mn",
+     "round": "Series B",
+     "title": "Baaz Raises $5 Mn To Expand Into Mumbai, Bengaluru",
+     "link": "https://inc42.com/buzz/baaz-bikes-raises-5-mn-to-expand-into-mumbai-bengaluru/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "ixana": {
+   "name": "Ixana",
+   "country": "Unknown",
+   "region": "Asia",
+   "category": "Connection & community",
+   "sector": "Semiconductors",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Semiconductor startup Ixana, which is building human body-based wireless communication chips, says that it has raised $16 Mn in equity…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "events": [
+    {
+     "date": "2026-12-01",
+     "amount": "$16 Mn",
+     "round": "",
+     "title": "Ixana Nets $16 Mn To Build A New Wireless Layer For Wearables",
+     "link": "https://inc42.com/buzz/ixana-nets-16-mn-to-build-a-new-wireless-layer-for-wearables/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "scry-bio": {
+   "name": "Scry Bio",
+   "country": "Canada",
+   "region": "North America",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Toronto biotech startup is programming DNA to detect materials in biological samples. \n The post  Scry Bio raises $7.4 million USD to make useful “computers” out of DNA    first appeared on  BetaKit .",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "events": [
+    {
+     "date": "2026-12-01",
+     "amount": "$7.4 million",
+     "round": "",
+     "title": "Scry Bio raises $7.4 million USD to make useful “computers” out of DNA",
+     "link": "https://betakit.com/scry-bio-raises-7-4-million-usd-to-make-useful-computers-out-of-dna/",
+     "source": "BetaKit"
+    }
+   ]
+  },
+  "gaiia-adds-22-5-million-usd-in-series-b-funding-as-it-aims": {
+   "name": "Gaiia adds $22.5 million USD in Series B funding as it aims ",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Connection & community",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": true,
+   "stage": "emerging",
+   "summary": "Québec City-based Oxio spinout found large communications service providers came calling quicker than expected. \n The post  Gaiia adds $22.5 million USD in Series B funding as it aims to build “one-stop shop” for telecom providers  first appeared on  BetaKit .",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "events": [
+    {
+     "date": "2026-12-01",
+     "amount": "$22.5 million",
+     "round": "Series B",
+     "title": "Gaiia adds $22.5 million USD in Series B funding as it aims to build “one-stop shop” for telecom providers",
+     "link": "https://betakit.com/gaiia-adds-22-5-million-usd-in-series-b-funding-as-it-aims-to-build-one-stop-shop-for-telecom-providers/",
+     "source": "BetaKit"
+    }
+   ]
+  },
+  "kiwi-proptech-builds-record-a-183-million-series-c": {
+   "name": "Kiwi proptech builds record A$183 million Series C",
+   "country": "New Zealand",
+   "region": "Oceania",
+   "category": "Life management",
+   "sector": "PropTech",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Re-Leased  banks US$120m to kill commercial property paperwork with AI and hire 100 more people.",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "events": [
+    {
+     "date": "2026-12-02",
+     "amount": "A$183 million",
+     "round": "Series C",
+     "title": "Kiwi proptech builds record A$183 million Series C",
+     "link": "https://www.startupdaily.net/topic/funding/kiwi-proptech-builds-record-a183-million-series-c/",
+     "source": "Startup Daily"
+    }
+   ]
+  },
+  "canva-alumni-grab-vinod-khosla-s-attention-for-20-million-s": {
+   "name": "Canva alumni grab Vinod Khosla’s attention for $20 million S",
+   "country": "Unknown",
+   "region": "Oceania",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Canva alumni bag $20m from Khosla to fix the AI billing mess with Wield’s monetisation stack—watch the pricing wars start.",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "events": [
+    {
+     "date": "2026-12-01",
+     "amount": "$20 million",
+     "round": "Seed",
+     "title": "Canva alumni grab Vinod Khosla’s attention for $20 million Seed round",
+     "link": "https://www.startupdaily.net/topic/funding/canva-alumni-grab-vinod-khoslas-attention-for-20-million-seed-round/",
      "source": "Startup Daily"
     }
    ]
