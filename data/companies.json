@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:33:51+00:00",
+ "updated": "2026-12-03T15:36:10+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -63173,6 +63173,438 @@
      "round": "Seed",
      "title": "Canva alumni grab Vinod Khosla’s attention for $20 million Seed round",
      "link": "https://www.startupdaily.net/topic/funding/canva-alumni-grab-vinod-khoslas-attention-for-20-million-seed-round/",
+     "source": "Startup Daily"
+    }
+   ]
+  },
+  "outset": {
+   "name": "Outset",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Outset has raised $80 million in a Series C round led by Scale Venture Partners to expand its AI-moderated customer research and simulation tools. Dropbox Ventures, Figma Ventures and HubSpot Ventures made strategic investments tied to existing customer relationships. The round c",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "events": [
+    {
+     "date": "2026-12-03",
+     "amount": "$80 Million",
+     "round": "Series C",
+     "title": "Outset Raises $80 Million To Expand AI Customer Research And Simulations",
+     "link": "https://pulse2.com/outset-raises-80-million-to-expand-ai-customer-research-and-simulations/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "rangeview": {
+   "name": "Rangeview",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Climate / Energy",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Rangeview has raised $43 million in a Series A round led by Sequoia Capital to expand production at its El Segundo, California, foundry and begin developing a second, larger facility. The company makes precision metal castings for aerospace, energy and defense customers. It plans",
+   "audience": "Government & public sector",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "events": [
+    {
+     "date": "2026-12-03",
+     "amount": "$43 Million",
+     "round": "Series A",
+     "title": "Rangeview Raises $43 Million To Expand U.S. Metal Casting Capacity",
+     "link": "https://pulse2.com/rangeview-raises-43-million-to-expand-u-s-metal-casting-capacity/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "narrative": {
+   "name": "Narrative",
+   "country": "USA",
+   "region": "North America",
+   "category": "Security & trust",
+   "sector": "Fintech",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Narrative has emerged from stealth with $30 million in total funding led by Threshold Ventures and Slow Ventures. The New York company builds AI software for risk and compliance teams at banks, fintechs and other regulated businesses. It plans to use the funding to expand within ",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "events": [
+    {
+     "date": "2026-12-03",
+     "amount": "$30 Million",
+     "round": "",
+     "title": "Narrative Raises $30 Million To Build AI For Risk And Compliance Teams",
+     "link": "https://pulse2.com/narrative-raises-30-million-to-build-ai-for-risk-and-compliance-teams/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "nvidia-backs-british-ai-startup-hiverge-in-37-million-round": {
+   "name": "NVIDIA backs British AI startup Hiverge in €37 million round",
+   "country": "UK",
+   "region": "Europe",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Hiverge, a British AI company building a discovery engine that supercharges algorithms for complex problems across science and industry, has raised €37 million ($40 million) in funding to expand the team and commercial capabilities, accelerate platform development; the Hive, and ",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "events": [
+    {
+     "date": "2026-12-03",
+     "amount": "€37 million",
+     "round": "",
+     "title": "NVIDIA backs British AI startup Hiverge in €37 million round to accelerate algorithm discovery",
+     "link": "https://www.eu-startups.com/2026/12/nvidia-backs-british-ai-startup-hiverge-in-e37-million-round-to-accelerate-algorithm-discovery/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "zu-rich-s-planted": {
+   "name": "Zürich’s Planted",
+   "country": "Switzerland",
+   "region": "Europe",
+   "category": "Food & agriculture",
+   "sector": "FoodTech / AgTech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Planted, a Zürich-based FoodTech company making plant-based meat from natural ingredients, has secured €20 million in venture debt from the European Investment Bank (EIB).  This financing will support the expansion of fermentation capacity at its plant in Memmingen, Bavaria, and ",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "events": [
+    {
+     "date": "2026-12-03",
+     "amount": "€20 million",
+     "round": "Debt",
+     "title": "Zürich’s Planted secures €20 million from EIB to expand production in Germany and create over 100 jobs",
+     "link": "https://www.eu-startups.com/2026/12/zurichs-planted-secures-e20-million-from-eib-to-expand-production-in-germany-and-create-over-100-jobs/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "aikido-security": {
+   "name": "Aikido Security",
+   "country": "Belgium",
+   "region": "Europe",
+   "category": "Security & trust",
+   "sector": "Cybersecurity",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Aikido Security, a Belgian cybersecurity startup, has raised €342 million ($370 million) in Series C funding at a €3.6 billion ($4 billion) valuation – allegedly making it Europe’s most valuable private cybersecurity company. The pre-emptive round was led by existing investor PSG",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "events": [
+    {
+     "date": "2026-12-03",
+     "amount": "€342 million",
+     "round": "Series C",
+     "title": "Cybersecurity unicorn Aikido Security raises €342 million at a €3.6 billion valuation",
+     "link": "https://www.eu-startups.com/2026/12/belgian-cybersecurity-unicorn-aikido-security-raises-e342-million-at-a-e3-6-billion-valuation/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "nhs-doctor-and-ex-palantir-engineer-s-assuric": {
+   "name": "NHS doctor and ex-Palantir engineer’s Assuric",
+   "country": "UK",
+   "region": "Europe",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Assuric, a London-based agentic compliance platform for HealthTech and healthcare, today announced a €2.39 million (£2 million) Seed round to help healthcare adopt AI at speed, without compromising safety and security. The round was led by Eka Ventures, with participation from Fo",
+   "audience": "Healthcare providers & patients",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "events": [
+    {
+     "date": "2026-12-03",
+     "amount": "€2.29 million",
+     "round": "Seed",
+     "title": "NHS doctor and ex-Palantir engineer’s Assuric raises €2.29 million to accelerate safe AI adoption in healthcare",
+     "link": "https://www.eu-startups.com/2026/12/nhs-doctor-and-ex-palantir-engineers-assuric-raises-e2-29-million-to-accelerate-safe-ai-adoption-in-healthcare/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "finnish-medtech-askel-healthcare": {
+   "name": "Finnish MedTech Askel Healthcare",
+   "country": "Finland",
+   "region": "Europe",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Askel Healthcare, a Finnish MedTech company developing a biodegradable knee cartilage repair implant, has closed its Series A funding round at €10 million. The round was cornerstone-funded by the European Innovation Council (EIC) Fund and led by a consortium of experienced privat",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "events": [
+    {
+     "date": "2026-12-03",
+     "amount": "€10 million",
+     "round": "Series A",
+     "title": "Finnish MedTech Askel Healthcare raises €10 million to advance biodegradable knee cartilage repair implant",
+     "link": "https://www.eu-startups.com/2026/12/female-led-finnish-medtech-askel-healthcare-raises-e10-million-to-advance-biodegradable-knee-cartilage-repair-implant/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "suprema": {
+   "name": "Suprema",
+   "country": "Italy",
+   "region": "Europe",
+   "category": "Scientific discovery",
+   "sector": "Deep Tech",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Suprema, a Rome-based startup producing high-temperature superconducting (HTS) tape, has raised €25 million in an oversubscribed Seed round. The round was co-led by DeepTech investor Vsquared Ventures and Balderton Capital. It also saw backing from US firms Logos and 201, alongsi",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "events": [
+    {
+     "date": "2026-12-03",
+     "amount": "€25 million",
+     "round": "Seed",
+     "title": "Suprema raises €25 million to scale superconducting tape production for fusion, power grids and AI data centres",
+     "link": "https://www.eu-startups.com/2026/12/italys-suprema-raises-e25-million-to-scale-production-of-superconducting-tape-critical-to-fusion-energy-power-grids-and-ai-data-centres/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "with-4-million-in-funding-france-s-initiativ-prepares-to-l": {
+   "name": "With €4 million in funding, France’s Initiativ prepares to l",
+   "country": "Unknown",
+   "region": "Europe",
+   "category": "Climate & sustainability",
+   "sector": "Fintech",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Initiativ, a Parisian FinTech founded by commodities trading and financial markets veterans, has today announced it has raised €4 million in a Seed funding round as it prepares to launch InEx, an exchange built for the AI economy, designed to modernise energy and carbon trading. ",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "events": [
+    {
+     "date": "2026-12-02",
+     "amount": "€4 million",
+     "round": "Seed",
+     "title": "With €4 million in funding, France’s Initiativ prepares to launch its next-generation commodities exchange",
+     "link": "https://www.eu-startups.com/2026/12/with-e4-million-in-funding-frances-initiativ-prepares-to-launch-its-next-generation-commodities-exchange/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "10m-funding-boosts-finnish-startup-s-push-to-treat-knee-car": {
+   "name": "€10M funding boosts Finnish startup’s push to treat knee car",
+   "country": "Finland",
+   "region": "Europe",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Tampere-based medical technology company Askel Healthcare has raised €10 million in the first close of its Series A funding round, cornerstone-funded by the European Innovation Council (EIC) Fund and led by a consortium of private medtech investors. Founded in 2017, the company d",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "events": [
+    {
+     "date": "2026-12-03",
+     "amount": "€10M",
+     "round": "Series A",
+     "title": "€10M funding boosts Finnish startup’s push to treat knee cartilage damage",
+     "link": "https://arcticstartup.com/askel-healthcare-raises-e10m-series-a/",
+     "source": "ArcticStartup"
+    }
+   ]
+  },
+  "peergrade-and-eduflow-founders": {
+   "name": "Peergrade and Eduflow founders",
+   "country": "Denmark",
+   "region": "Europe",
+   "category": "Professional excellence",
+   "sector": "Enterprise SaaS",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Copenhagen-based AI startup Agentwork has raised €4.1 million in total funding, with Maki.vc and PSV Tech leading the investment, alongside angel investors including Tommy Ahlers, Lasse Espeholt, Neil Murray and Bjarke Klinge Staun. Founded by the entrepreneurs behind Peergrade a",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "events": [
+    {
+     "date": "2026-12-02",
+     "amount": "€4.1 million",
+     "round": "Angel",
+     "title": "Peergrade and Eduflow founders raise €4.1 million to turn company knowledge into AI-powered workflows",
+     "link": "https://arcticstartup.com/agentwork-raises-e4-1m/",
+     "source": "ArcticStartup"
+    }
+   ]
+  },
+  "travelstack": {
+   "name": "Travelstack",
+   "country": "India",
+   "region": "Asia",
+   "category": "Entertainment & play",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Travel tech company Travelstack Tech has netted ₹298.2 Cr from anchor investors ahead of opening its IPO for bidding tomorrow…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "events": [
+    {
+     "date": "2026-12-03",
+     "amount": "₹298",
+     "round": "",
+     "title": "Travelstack Raises ₹298 Cr From Anchor Investors Ahead Of IPO",
+     "link": "https://inc42.com/buzz/travelstack-raises-%e2%82%b9298-cr-from-anchor-investors-ahead-of-ipo/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "isomorph": {
+   "name": "Isomorph",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "AI governance startup Isomorph has raised $3.5 Mn (about ₹33 Cr) in a seed funding round led by RTP Global…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "events": [
+    {
+     "date": "2026-12-03",
+     "amount": "$3.5 Mn",
+     "round": "Seed",
+     "title": "AI Startup Isomorph Nets $3.5 Mn To Accelerate GTM Efforts",
+     "link": "https://inc42.com/buzz/ai-startup-isomorph-nets-3-5-mn-to-accelerate-gtm-efforts/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "former-nazara-absolute-sports-execs-gaming-startup-metamob": {
+   "name": "Former Nazara, Absolute Sports Execs’ Gaming Startup MetaMob",
+   "country": "India",
+   "region": "Asia",
+   "category": "Entertainment & play",
+   "sector": "Gaming / Media",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Gaming startup MetaMob Studios, founded by former Nazara Technologies and Absolute Sports executives, has raised $5.7 Mn (about ₹53 Cr)…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "events": [
+    {
+     "date": "2026-12-03",
+     "amount": "$5.7 Mn",
+     "round": "",
+     "title": "Exclusive: Former Nazara, Absolute Sports Execs’ Gaming Startup MetaMob Raises $5.7 Mn",
+     "link": "https://inc42.com/buzz/exclusive-former-nazara-absolute-sports-execs-gaming-startup-metamob-raises-5-7-mn/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "anubal-fusion": {
+   "name": "Anubal Fusion",
+   "country": "India",
+   "region": "Asia",
+   "category": "Scientific discovery",
+   "sector": "Deep Tech",
+   "is_ai": false,
+   "research_based": true,
+   "stage": "unspecified",
+   "summary": "Deeptech startup Anubal Fusion, which is building laser-driven nuclear fusion tech, has raised ₹25 Cr ($2.6 Mn) in a funding…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "events": [
+    {
+     "date": "2026-12-03",
+     "amount": "₹25",
+     "round": "",
+     "title": "Anubal Fusion Bags ₹25 Cr To Advance Nuclear Fusion R&D",
+     "link": "https://inc42.com/buzz/anubal-fusion-bags-%e2%82%b925-cr-to-advance-nuclear-fusion-rd/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "farmart": {
+   "name": "FarMart",
+   "country": "India",
+   "region": "Asia",
+   "category": "Food & agriculture",
+   "sector": "FoodTech / AgTech",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Agritech startup FarMart has raised $35 Mn (₹325.3 Cr) in a Series C funding round led by Impact Fund Denmark…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "events": [
+    {
+     "date": "2026-12-03",
+     "amount": "$35 Mn",
+     "round": "Series C",
+     "title": "FarMart Nets $35 Mn To Scale AI Stack",
+     "link": "https://inc42.com/buzz/farmart-nets-35-mn-to-scale-ai-stack/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "exergenics": {
+   "name": "Exergenics",
+   "country": "Australia",
+   "region": "Oceania",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Melbourne’s Exergenics cashes in with $25m buyout from Sweden's Munters Group.",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "events": [
+    {
+     "date": "2026-12-03",
+     "amount": "$25",
+     "round": "",
+     "title": "Melbourne software startup Exergenics gets Muntersed in cool $25 acquisition",
+     "link": "https://www.startupdaily.net/topic/business/melbourne-software-startup-exergenics-get-muntersed-in-cool-25-acquisition-deal/",
      "source": "Startup Daily"
     }
    ]
