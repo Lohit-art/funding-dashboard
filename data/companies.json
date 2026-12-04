@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:36:10+00:00",
+ "updated": "2026-12-04T21:21:50+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -63498,10 +63498,10 @@
    "is_ai": true,
    "research_based": false,
    "stage": "new",
-   "summary": "AI governance startup Isomorph has raised $3.5 Mn (about ₹33 Cr) in a seed funding round led by RTP Global…",
-   "audience": "General / mixed",
+   "summary": "Isomorph has raised $3.5 million in seed funding to help enterprises deploy, secure and maintain applications and AI agents built by their employees. RTP Global led the round, with participation from TechU Ventures and angel investors including Shaadi.com founder Anupam Mittal an",
+   "audience": "Enterprises",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "events": [
     {
      "date": "2026-12-03",
@@ -63510,6 +63510,14 @@
      "title": "AI Startup Isomorph Nets $3.5 Mn To Accelerate GTM Efforts",
      "link": "https://inc42.com/buzz/ai-startup-isomorph-nets-3-5-mn-to-accelerate-gtm-efforts/",
      "source": "Inc42"
+    },
+    {
+     "date": "2026-12-04",
+     "amount": "$3.5 Million",
+     "round": "Seed",
+     "title": "Isomorph Raises $3.5 Million To Govern Employee-Built Apps Inside Enterprise Clouds",
+     "link": "https://pulse2.com/isomorph-raises-3-5-million-to-govern-employee-built-apps-inside-enterprise-clouds/",
+     "source": "Pulse 2.0"
     }
    ]
   },
@@ -63606,6 +63614,222 @@
      "title": "Melbourne software startup Exergenics gets Muntersed in cool $25 acquisition",
      "link": "https://www.startupdaily.net/topic/business/melbourne-software-startup-exergenics-get-muntersed-in-cool-25-acquisition-deal/",
      "source": "Startup Daily"
+    }
+   ]
+  },
+  "t-rowe-price": {
+   "name": "T. Rowe Price",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "events": [
+    {
+     "date": "2026-12-04",
+     "amount": "$880M",
+     "round": "",
+     "title": "T. Rowe Price raises $880M for late-stage startups",
+     "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+     "source": "TechCrunch Venture"
+    }
+   ]
+  },
+  "splitero-passes-1-billion-in-homeowner-funding-and": {
+   "name": "Splitero Passes $1 Billion In Homeowner Funding And",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Splitero has deployed more than $1 billion to nearly 10,000 homeowners since its 2021 launch and completed a $299.2 million securitization to support further home equity investments. \n The post  Splitero Passes $1 Billion In Homeowner Funding And Closes $299.2 Million Securitizat",
+   "audience": "Consumers",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "events": [
+    {
+     "date": "2026-12-04",
+     "amount": "$1 Billion",
+     "round": "",
+     "title": "Splitero Passes $1 Billion In Homeowner Funding And Closes $299.2 Million Securitization",
+     "link": "https://pulse2.com/splitero-passes-1-billion-in-homeowner-funding-and-closes-299-2-million-securitization/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "vantis-vascular": {
+   "name": "Vantis Vascular",
+   "country": "USA",
+   "region": "North America",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Vantis Vascular has closed a $20 million Series C financing to expand commercialization of CrossFAST, its integrated microcatheter delivery system, and support ongoing product development. The San Jose, California-based medical device company develops tools for interventional car",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "events": [
+    {
+     "date": "2026-12-04",
+     "amount": "$20 Million",
+     "round": "Series C",
+     "title": "Vantis Vascular Closes $20 Million Series C To Expand CrossFAST Commercialization",
+     "link": "https://pulse2.com/vantis-vascular-closes-20-million-series-c-to-expand-crossfast-commercialization/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "nanos": {
+   "name": "Nanos",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Nanos has closed an $8.6 million seed financing round to develop a delivery platform designed to make medicines and supplements easier to administer to pets. Align Ventures led the round, with participation from Imaginary Ventures and Leap Venture Studio, a partnership between Ma",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "events": [
+    {
+     "date": "2026-12-04",
+     "amount": "$8.6 Million",
+     "round": "Seed",
+     "title": "Nanos Raises $8.6 Million To Develop Fast-Dissolving Pet Health Products",
+     "link": "https://pulse2.com/nanos-raises-8-6-million-to-develop-fast-dissolving-pet-health-products/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "neosci-ventures": {
+   "name": "NeoSci Ventures",
+   "country": "Singapore",
+   "region": "Asia",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "NeoSci Ventures has reached a first close of S$70 million (US$53 million) for its inaugural institutional venture fund. The firm, which operates in Singapore, Taiwan and the United States, will invest globally in therapeutics and in technologies that apply AI, data and scientific",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "events": [
+    {
+     "date": "2026-12-04",
+     "amount": "$70 Million",
+     "round": "",
+     "title": "NeoSci Ventures Raises S$70 Million (US$53 Million) At First Close Of Debut Biotech Fund",
+     "link": "https://pulse2.com/neosci-ventures-raises-s70-million-us53-million-at-first-close-of-debut-biotech-fund/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "govai-reaches-18-million-in-total-funding-and-launches-ai-a": {
+   "name": "GovAI Reaches $18 Million In Total Funding And Launches AI A",
+   "country": "Canada",
+   "region": "North America",
+   "category": "Time freedom",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "GovAI has raised $18 million in total funding, including a $10 million Series A led by Inovia Capital. Spider, FCVC, Garage and nearly all of the company’s earlier investors participated. The Waterloo, Ontario-based company also launched three AI agents for local government staff",
+   "audience": "Government & public sector",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "events": [
+    {
+     "date": "2026-12-04",
+     "amount": "$18 Million",
+     "round": "Series A",
+     "title": "GovAI Reaches $18 Million In Total Funding And Launches AI Agents For Local Governments",
+     "link": "https://pulse2.com/govai-reaches-18-million-in-total-funding-and-launches-ai-agents-for-local-governments/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "relief-cardiovascular": {
+   "name": "Relief Cardiovascular",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Relief Cardiovascular has closed an oversubscribed $62 million Series B led by EQT Life Sciences. The Irvine, California-based medical device company will use the funding to launch a feasibility study in the U.S. and Europe and prepare for a pivotal study of its investigational t",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "events": [
+    {
+     "date": "2026-12-04",
+     "amount": "$62 Million",
+     "round": "Series B",
+     "title": "Relief Cardiovascular Closes $62 Million Series B To Advance Heart Failure Device",
+     "link": "https://pulse2.com/relief-cardiovascular-closes-62-million-series-b-to-advance-heart-failure-device/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "gaurav-munjal-s-new-consumer-ai-startup-magic": {
+   "name": "Gaurav Munjal’s New Consumer AI Startup Magic",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Consumer Apps",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Unacademy cofounder Gaurav Munjal has secured $11 Mn (about ₹102 Cr) for his new consumer AI venture Magic Inc at…",
+   "audience": "Consumers",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "events": [
+    {
+     "date": "2026-12-04",
+     "amount": "$11 Mn",
+     "round": "",
+     "title": "Gaurav Munjal’s New Consumer AI Startup Magic Raises $11 Mn At $55 Mn Valuation",
+     "link": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "mysa": {
+   "name": "Mysa",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Time freedom",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "St. John’s technology firm has fuelled up to expand its footprint with new products. \n The post  Mysa secures $21 million after surpassing one million smart thermostats sold  first appeared on  BetaKit .",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "events": [
+    {
+     "date": "2026-12-04",
+     "amount": "$21 million",
+     "round": "",
+     "title": "Mysa secures $21 million after surpassing one million smart thermostats sold",
+     "link": "https://betakit.com/mysa-secures-21-million-after-surpassing-one-million-smart-thermostats-sold/",
+     "source": "BetaKit"
     }
    ]
   }
