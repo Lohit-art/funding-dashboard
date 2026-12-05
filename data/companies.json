@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:21:50+00:00",
+ "updated": "2026-12-05T21:07:41+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -63626,10 +63626,10 @@
    "is_ai": false,
    "research_based": false,
    "stage": "established",
-   "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+   "summary": "T. Rowe Price has closed its Private Opportunities Fund with approximately $880 million in commitments. The oversubscribed fund, the firm’s first dedicated late-stage private investment vehicle, exceeded its fundraising target with commitments from new and existing clients global",
    "audience": "General / mixed",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-05",
    "events": [
     {
      "date": "2026-12-04",
@@ -63638,6 +63638,14 @@
      "title": "T. Rowe Price raises $880M for late-stage startups",
      "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
      "source": "TechCrunch Venture"
+    },
+    {
+     "date": "2026-12-05",
+     "amount": "$880 Million",
+     "round": "Growth",
+     "title": "T. Rowe Price Closes $880 Million Debut Late-Stage Venture And Growth Fund",
+     "link": "https://pulse2.com/t-rowe-price-closes-880-million-debut-late-stage-venture-and-growth-fund/",
+     "source": "Pulse 2.0"
     }
    ]
   },
@@ -63830,6 +63838,30 @@
      "title": "Mysa secures $21 million after surpassing one million smart thermostats sold",
      "link": "https://betakit.com/mysa-secures-21-million-after-surpassing-one-million-smart-thermostats-sold/",
      "source": "BetaKit"
+    }
+   ]
+  },
+  "untethered-ventures": {
+   "name": "Untethered Ventures",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Untethered Ventures has closed its inaugural fund at €40 million to invest in early-stage startups applying AI and other emerging technologies to healthcare and life sciences. The European Investment Fund anchored the fund through EquiFund II. Other backers include family offices",
+   "audience": "Consumers",
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05",
+   "events": [
+    {
+     "date": "2026-12-05",
+     "amount": "€40 Million",
+     "round": "Angel",
+     "title": "Untethered Ventures Closes €40 Million Debut Fund For Healthcare And Life Sciences Startups",
+     "link": "https://pulse2.com/untethered-ventures-closes-e40-million-debut-fund-for-healthcare-and-life-sciences-startups/",
+     "source": "Pulse 2.0"
     }
    ]
   }
