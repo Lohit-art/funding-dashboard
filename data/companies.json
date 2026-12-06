@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:07:41+00:00",
+ "updated": "2026-12-06T21:04:39+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -63861,6 +63861,54 @@
      "round": "Angel",
      "title": "Untethered Ventures Closes €40 Million Debut Fund For Healthcare And Life Sciences Startups",
      "link": "https://pulse2.com/untethered-ventures-closes-e40-million-debut-fund-for-healthcare-and-life-sciences-startups/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "discovery-loop": {
+   "name": "Discovery Loop",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Discovery Loop has closed an oversubscribed $1.2 billion seed round led by Radical Ventures and Khosla Ventures. Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet also participated, alongside more than 200 individual investors. They include Geoffrey Hinton, Yann LeCun, Jenn",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06",
+   "events": [
+    {
+     "date": "2026-12-06",
+     "amount": "$1.2 Billion",
+     "round": "Seed",
+     "title": "Discovery Loop Raises $1.2 Billion Seed Round To Build AI For Science And Engineering",
+     "link": "https://pulse2.com/discovery-loop-raises-1-2-billion-seed-round-to-build-ai-for-science-and-engineering/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "method-security": {
+   "name": "Method Security",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Security & trust",
+   "sector": "Cybersecurity",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Method Security has raised $140 million in a Series B round at a $1.4 billion valuation. Elad Gil and Thrive Capital led the financing. The company will use the funding to develop its cybersecurity platform and expand the teams that work directly with customers on deployments. \n ",
+   "audience": "Government & public sector",
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06",
+   "events": [
+    {
+     "date": "2026-12-06",
+     "amount": "$140 Million",
+     "round": "Series B",
+     "title": "Method Security Raises $140 Million At $1.4 Billion Valuation To Scale Cyber Defense Platform",
+     "link": "https://pulse2.com/method-security-raises-140-million-at-1-4-billion-valuation-to-scale-cyber-defense-platform/",
      "source": "Pulse 2.0"
     }
    ]
