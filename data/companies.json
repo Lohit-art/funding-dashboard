@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:46:37+00:00",
+ "updated": "2026-12-08T23:54:18+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -64270,6 +64270,198 @@
      "title": "Brain health biotech raises $1.3 million pre-seed",
      "link": "https://www.startupdaily.net/other/brain-health-biotech-raises-1-3-million-pre-seed/",
      "source": "Startup Daily"
+    }
+   ]
+  },
+  "ex-meta-engineers": {
+   "name": "Ex-Meta Engineers",
+   "country": "UK",
+   "region": "Europe",
+   "category": "Connection & community",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "ContextPath, a London-based startup founded by two former Meta engineers who helped build WhatsApp Business Messaging, has raised $6.5 million in its first outside funding round, it tells Crunchbase News exclusively. The startup is making its public debut with software designed t",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "events": [
+    {
+     "date": "2026-12-08",
+     "amount": "$6.5M",
+     "round": "",
+     "title": "Exclusive: Ex-Meta Engineers Raise $6.5M To Help AI Keep Up with Changes At Work",
+     "link": "https://news.crunchbase.com/ai/contextpath-enterprise-ai-sabir-alizada-majdi-haouech-meta/",
+     "source": "Crunchbase News"
+    }
+   ]
+  },
+  "northwell-health": {
+   "name": "Northwell Health",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Northwell Health has received a $2.5 million, five-year federal grant to create a street medicine residency rotation on Long Island. The Health Resources and Services Administration award will allow physicians training in internal medicine, family medicine and pediatrics to care ",
+   "audience": "Healthcare providers & patients",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "events": [
+    {
+     "date": "2026-12-08",
+     "amount": "$2.5 Million",
+     "round": "Grant",
+     "title": "Northwell Health Secures $2.5 Million Grant To Train Street Medicine Clinicians",
+     "link": "https://pulse2.com/northwell-health-secures-2-5-million-grant-to-train-street-medicine-clinicians/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "incred": {
+   "name": "InCred",
+   "country": "India",
+   "region": "Asia",
+   "category": "Financial independence",
+   "sector": "Fintech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Ahead of opening its IPO, fintech unicorn InCred Holdings has raised ₹445.2 Cr from anchor investors by allotting 3.43 Cr…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "events": [
+    {
+     "date": "2026-12-08",
+     "amount": "₹445",
+     "round": "",
+     "title": "InCred Raises ₹445 Cr From Anchor Investors Ahead Of IPO",
+     "link": "https://inc42.com/buzz/incred-raises-%e2%82%b9445-cr-from-anchor-investors-ahead-of-ipo/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "slice": {
+   "name": "slice",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Small finance bank (SFB) slice has raised $100 Mn (about ₹925.6 Cr) in a round led by Goodwater Capital and…",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "events": [
+    {
+     "date": "2026-12-08",
+     "amount": "$100 Mn",
+     "round": "",
+     "title": "slice Raises $100 Mn At $570 Mn Valuation To Build AI-Native Bank",
+     "link": "https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "sachin-bansal-s-navi": {
+   "name": "Sachin Bansal’s Navi",
+   "country": "Unknown",
+   "region": "Asia",
+   "category": "Financial independence",
+   "sector": "Fintech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Sachin Bansal-led fintech startup Navi has raised an additional $100 Mn in a Series B funding round led by Elevation…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "events": [
+    {
+     "date": "2026-12-08",
+     "amount": "$100 Mn",
+     "round": "Series B",
+     "title": "Sachin Bansal’s Navi Bags $100 Mn From Elevation Capital, Prosus",
+     "link": "https://inc42.com/buzz/sachin-bansals-navi-bags-100-mn-from-elevation-capital-prosus/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "shravin-bharti-mittal-s-unbound": {
+   "name": "Shravin Bharti Mittal’s Unbound",
+   "country": "Unknown",
+   "region": "Asia",
+   "category": "Financial independence",
+   "sector": "Fintech",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Growth investment firm Unbound, founded by Bharti Global MD Shravin Bharti Mittal, has closed its third fund at $200 Mn…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "events": [
+    {
+     "date": "2026-12-08",
+     "amount": "$200 Mn",
+     "round": "Growth",
+     "title": "Shravin Bharti Mittal’s Unbound Closes $200 Mn Fund III For AI, Fintech Bets",
+     "link": "https://inc42.com/buzz/shravin-bharti-mittals-unbound-closes-200-mn-fund-iii-for-ai-fintech-bets/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "firstclub-eyes-100-mn-round-at-over-500-mn-valuation-nave": {
+   "name": "Firstclub Eyes $100 Mn Round At Over $500 Mn Valuation, Nave",
+   "country": "Unknown",
+   "region": "Asia",
+   "category": "Food & agriculture",
+   "sector": "FoodTech / AgTech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Quality grocery and quick commerce startup Firstclub is in talks to raise around $100 Mn at a valuation of over…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "events": [
+    {
+     "date": "2026-12-08",
+     "amount": "$100 Mn",
+     "round": "",
+     "title": "Exclusive: Firstclub Eyes $100 Mn Round At Over $500 Mn Valuation, Naver Set To Invest",
+     "link": "https://inc42.com/buzz/exclusive-firstclub-eyes-100-mn-round-doubles-valuation-to-500-mn-plus-naver-to-join/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "canadian-led-loombotic": {
+   "name": "Canadian-led Loombotic",
+   "country": "Canada",
+   "region": "North America",
+   "category": "Time freedom",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Backers include Root Ventures, Stripe’s Patrick Collison, YC’s Paul Graham, and the co-founders of Moltbook. \n The post  Canadian-led Loombotic nabs $5 million USD to automate wire harness manufacturing  first appeared on  BetaKit .",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "events": [
+    {
+     "date": "2026-12-08",
+     "amount": "$5 million",
+     "round": "",
+     "title": "Canadian-led Loombotic nabs $5 million USD to automate wire harness manufacturing",
+     "link": "https://betakit.com/canadian-led-loombotic-nabs-5-million-usd-to-automate-wire-harness-manufacturing/",
+     "source": "BetaKit"
     }
    ]
   }
