@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:04:39+00:00",
+ "updated": "2026-12-08T02:46:37+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -63910,6 +63910,366 @@
      "title": "Method Security Raises $140 Million At $1.4 Billion Valuation To Scale Cyber Defense Platform",
      "link": "https://pulse2.com/method-security-raises-140-million-at-1-4-billion-valuation-to-scale-cyber-defense-platform/",
      "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "blue-origin": {
+   "name": "Blue Origin",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Financial independence",
+   "sector": "Fintech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Blue Origin raised more than $10 billion in an oversubscribed Series A led by Coatue and Jeff Bezos. The round, Blue Origin’s first external financing, valued the company at more than $140 billion. Blue Origin remains privately held. Amazon, NVIDIA and OpenAI joined the round. Ot",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "events": [
+    {
+     "date": "2026-12-07",
+     "amount": "$10 Billion",
+     "round": "Series A",
+     "title": "Blue Origin Raises Over $10 Billion In First External Funding Round At A Valuation Topping $140 Billion",
+     "link": "https://pulse2.com/blue-origin-raises-over-10-billion-in-first-external-funding-round-at-a-valuation-topping-140-billion/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "quandela": {
+   "name": "Quandela",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Scientific discovery",
+   "sector": "Semiconductors",
+   "is_ai": false,
+   "research_based": true,
+   "stage": "unspecified",
+   "summary": "Quandela has raised €130 million to develop fault-tolerant quantum computers, expand semiconductor production and deploy more systems internationally. New investors include ALC Capital, Firgun Ventures, Equans, Habert Dassault Finance, King William Street and 574 Invest. Existing",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "events": [
+    {
+     "date": "2026-12-07",
+     "amount": "€130 Million",
+     "round": "",
+     "title": "Quandela Raises €130 Million To Build Fault-Tolerant Quantum Computers",
+     "link": "https://pulse2.com/quandela-raises-e130-million-to-build-fault-tolerant-quantum-computers/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "pbt": {
+   "name": "PBT",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "PBT Land and Minerals has completed the combination of Permian Basin Royalty Trust, US Land Guild and mineral interests and land operations contributed by Blackbeard Holdings and its affiliates. The deal was valued at approximately $2.3 billion based on the trust units’ November ",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "events": [
+    {
+     "date": "2026-12-07",
+     "amount": "$2.3 Billion",
+     "round": "",
+     "title": "PBT Land And Minerals Completes $2.3 Billion Permian Basin Combination",
+     "link": "https://pulse2.com/pbt-land-and-minerals-completes-2-3-billion-permian-basin-combination/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "janus-henderson": {
+   "name": "Janus Henderson",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Financial independence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Janus Henderson Investors has launched a residential whole loan platform and secured $245 million in commitments at the first close of its Private Mortgage Opportunities Fund. The Guardian Life Insurance Company of America and other institutional investors backed the fund, the fi",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "events": [
+    {
+     "date": "2026-12-07",
+     "amount": "$245 Million",
+     "round": "",
+     "title": "Janus Henderson Raises $245 Million At First Close Of Private Mortgage Fund",
+     "link": "https://pulse2.com/janus-henderson-raises-245-million-at-first-close-of-private-mortgage-fund/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "agxeed": {
+   "name": "AgXeed",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Food & agriculture",
+   "sector": "Robotics",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "AgXeed has raised €20 million to expand internationally and develop the software that farmers use to manage its autonomous field robots. Navus, Invest-NL and Astanor participated in the financing, according to a LinkedIn post announcing the round. AgXeed plans to work with farmer",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "events": [
+    {
+     "date": "2026-12-07",
+     "amount": "€20 Million",
+     "round": "",
+     "title": "AgXeed Raises €20 Million To Expand Autonomous Farming",
+     "link": "https://pulse2.com/agxeed-raises-e20-million-to-expand-autonomous-farming/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "newtwen": {
+   "name": "Newtwen",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Climate / Energy",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Newtwen has raised €7.5 million in an oversubscribed Series A led by Future Energy Ventures, marking the investor’s first deal in Italy. Orano Venture Fund, managed by Supernova, joined the round alongside existing investors Join Capital and CDP Venture Capital’s Fondo Accelerato",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "events": [
+    {
+     "date": "2026-12-07",
+     "amount": "€7.5 Million",
+     "round": "Series A",
+     "title": "Newtwen Raises €7.5 Million To Bring Real-Time Simulation To Microcontrollers",
+     "link": "https://pulse2.com/newtwen-raises-e7-5-million-to-bring-real-time-simulation-to-microcontrollers/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "arkle-energy": {
+   "name": "ARKLE Energy",
+   "country": "India",
+   "region": "Asia",
+   "category": "Climate & sustainability",
+   "sector": "Climate / Energy",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Hyderabad-based deeptech startup ARKLE Energy has raised ₹20 Cr ($2.2 Mn) in a seed funding round co-led by Gruhas and…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "events": [
+    {
+     "date": "2026-12-08",
+     "amount": "₹20",
+     "round": "Seed",
+     "title": "ARKLE Energy Nets ₹20 Cr To Expand Battery Production",
+     "link": "https://inc42.com/buzz/arkle-energy-nets-%e2%82%b920-cr-to-expand-battery-production/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "mela-ventures-announces-first": {
+   "name": "Mela Ventures Announces First",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Deeptech focused VC firm Mela Ventures announced the first close of its second fund, MV Core Tech Fund II, at…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "events": [
+    {
+     "date": "2026-12-08",
+     "amount": "₹440",
+     "round": "",
+     "title": "Mela Ventures Announces First Close Of Fund II At ₹440 Cr",
+     "link": "https://inc42.com/buzz/mela-ventures-announces-first-close-of-fund-ii-at-%e2%82%b9440-cr/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "healthkois-marks-first": {
+   "name": "HealthKois Marks First",
+   "country": "India",
+   "region": "Asia",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Healthcare-focused investment platform HealthKois has secured $80 Mn (about ₹740 Cr) in the first close of HealthKois Fund III, backed…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "events": [
+    {
+     "date": "2026-12-07",
+     "amount": "$250 Mn",
+     "round": "",
+     "title": "HealthKois Marks First Close Of $250 Mn Healthcare Fund At $80 Mn",
+     "link": "https://inc42.com/buzz/healthkois-marks-first-close-of-250-mn-healthcare-fund-at-80-mn/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "lenskart-backs-ai-customer-engagement-startup-comify": {
+   "name": "Lenskart Backs AI Customer Engagement Startup Comify",
+   "country": "Unknown",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "E-commerce / Retail",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Eyewear retailer Lenskart has backed AI-based customer engagement startup Comify in its maiden funding round as it looks to expand…",
+   "audience": "SMBs & merchants",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "events": [
+    {
+     "date": "2026-12-07",
+     "amount": "",
+     "round": "",
+     "title": "Lenskart Backs AI Customer Engagement Startup Comify",
+     "link": "https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "sauce-vc": {
+   "name": "Sauce VC",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Consumer Apps",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Consumer-focused VC firm Sauce VC has raised ₹660 Cr for its fourth seed-stage fund, exceeding its initial target corpus of …",
+   "audience": "Consumers",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "events": [
+    {
+     "date": "2026-12-07",
+     "amount": "₹660",
+     "round": "Seed",
+     "title": "Sauce VC Closes Fourth Seed Fund At ₹660 Cr",
+     "link": "https://inc42.com/buzz/sauce-vc-closes-fourth-seed-fund-at-%e2%82%b9660-cr/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "namma-yatri-parent-moving-tech": {
+   "name": "Namma Yatri Parent Moving Tech",
+   "country": "India",
+   "region": "Asia",
+   "category": "Mobility & logistics",
+   "sector": "Mobility / Logistics",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Bengaluru-based Moving Tech Innovations, the parent company of ride-hailing platform Namma Yatri, has raised ₹27 Cr (about $3.1Mn) in a…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "events": [
+    {
+     "date": "2026-12-07",
+     "amount": "₹27",
+     "round": "",
+     "title": "Namma Yatri Parent Moving Tech Raises ₹27 Cr To Expand Mobility Network",
+     "link": "https://inc42.com/buzz/namma-yatri-parent-moving-tech-raises-%e2%82%b927-cr-to-expand-mobility-network/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "pathnsitu": {
+   "name": "PathnSitu",
+   "country": "India",
+   "region": "Asia",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Hyderabad-based cancer diagnostics startup PathnSitu Biotechnologies has raised ₹105 Cr (about $11.3 Mn) in its first institutional funding round led…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "events": [
+    {
+     "date": "2026-12-07",
+     "amount": "₹105",
+     "round": "",
+     "title": "Cancer Diagnostics Startup PathnSitu Raises ₹105 Cr To Expand Globally",
+     "link": "https://inc42.com/buzz/cancer-diagnostics-startup-pathnsitu-raises-%e2%82%b9105-cr-to-expand-globally/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "nord-quantique": {
+   "name": "Nord Quantique",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Security & trust",
+   "sector": "Cybersecurity",
+   "is_ai": false,
+   "research_based": true,
+   "stage": "emerging",
+   "summary": "As encryption threats grow, Québec quantum company lands industry partner in Bell Ventures. \n The post  Quantum unicorn Nord Quantique closes Series A round at $64 million USD  first appeared on  BetaKit .",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "events": [
+    {
+     "date": "2026-12-07",
+     "amount": "$64 million",
+     "round": "Series A",
+     "title": "Quantum unicorn Nord Quantique closes Series A round at $64 million USD",
+     "link": "https://betakit.com/quantum-unicorn-nord-quantique-closes-series-a-round-at-64-million-usd/",
+     "source": "BetaKit"
+    }
+   ]
+  },
+  "brain-health-biotech": {
+   "name": "Brain health biotech",
+   "country": "Unknown",
+   "region": "Oceania",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Preview Health bags $1.3m to sell blood-based brain biomarkers to US drugmakers.",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "events": [
+    {
+     "date": "2026-12-08",
+     "amount": "$1.3 million",
+     "round": "Pre-Seed",
+     "title": "Brain health biotech raises $1.3 million pre-seed",
+     "link": "https://www.startupdaily.net/other/brain-health-biotech-raises-1-3-million-pre-seed/",
+     "source": "Startup Daily"
     }
    ]
   }
