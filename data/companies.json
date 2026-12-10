@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:54:18+00:00",
+ "updated": "2026-12-10T03:56:17+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -5059,17 +5059,17 @@
   },
   "karta": {
    "name": "Karta",
-   "country": "Unknown",
+   "country": "USA",
    "region": "North America",
    "category": "Financial independence",
    "sector": "Other",
-   "is_ai": false,
+   "is_ai": true,
    "research_based": false,
    "stage": "emerging",
-   "summary": "Karta announced that it has raised $140 million in new financing, including a $15 million Series A round and a $125 million credit facility. The Series A round was led by Galaxy Ventures, with participation from Illuminate, Canary, Clocktower Ventures, and other investors. The $1",
+   "summary": "Karta, a Miami-based financial technology company providing U.S.-issued credit cards and AI-powered concierge services to affluent international customers, has raised $50 million in Series B funding led by Norwest. The financing will support the company's expansion across Europe,",
    "audience": "Consumers",
    "first_seen": "2026-06-21",
-   "last_seen": "2026-06-21",
+   "last_seen": "2026-12-09",
    "events": [
     {
      "date": "2026-06-21",
@@ -5077,6 +5077,14 @@
      "round": "Series A",
      "title": "Karta Raises $140 Million To Bring U.S. Credit Cards To Global Travelers",
      "link": "https://pulse2.com/karta-raises-140-million-to-bring-u-s-credit-cards-to-global-travelers/",
+     "source": "Pulse 2.0"
+    },
+    {
+     "date": "2026-12-09",
+     "amount": "$50 Million",
+     "round": "Series B",
+     "title": "Karta Raises $50 Million Series B Led By Norwest To Expand Borderless Credit Cards And AI Concierge Services",
+     "link": "https://pulse2.com/karta-raises-50-million-series-b-led-by-norwest-to-expand-borderless-credit-cards-and-ai-concierge-services/",
      "source": "Pulse 2.0"
     }
    ]
@@ -36161,11 +36169,11 @@
    "sector": "Other",
    "is_ai": false,
    "research_based": false,
-   "stage": "unspecified",
-   "summary": "LGT Capital Partners has raised €850 million for Crown Europe Small Buyouts VII, exceeding the fund's €800 million target. \n The post  LGT Capital Partners Raises €850 Million For Crown Europe Small Buyouts VII  appeared first on  Pulse 2.0 .",
+   "stage": "established",
+   "summary": "LGT Capital Partners has raised more than $600 million in investor commitments for Crown Impact II, a private equity impact co-investment fund focused on established businesses across Europe and North America. The fundraising builds on the firm's previous Crown Impact vehicle, wh",
    "audience": "General / mixed",
    "first_seen": "2026-09-09",
-   "last_seen": "2026-09-09",
+   "last_seen": "2026-12-09",
    "events": [
     {
      "date": "2026-09-09",
@@ -36173,6 +36181,14 @@
      "round": "",
      "title": "LGT Capital Partners Raises €850 Million For Crown Europe Small Buyouts VII",
      "link": "https://pulse2.com/lgt-capital-partners-raises-e850-million-for-crown-europe-small-buyouts-vii/",
+     "source": "Pulse 2.0"
+    },
+    {
+     "date": "2026-12-09",
+     "amount": "$600 Million",
+     "round": "Growth",
+     "title": "LGT Capital Partners Raises More Than $600 Million For Crown Impact II Private Equity Fund",
+     "link": "https://pulse2.com/lgt-capital-partners-raises-more-than-600-million-for-crown-impact-ii-private-equity-fund/",
      "source": "Pulse 2.0"
     }
    ]
@@ -64462,6 +64478,462 @@
      "title": "Canadian-led Loombotic nabs $5 million USD to automate wire harness manufacturing",
      "link": "https://betakit.com/canadian-led-loombotic-nabs-5-million-usd-to-automate-wire-harness-manufacturing/",
      "source": "BetaKit"
+    }
+   ]
+  },
+  "scale-asia-ventures": {
+   "name": "Scale Asia Ventures",
+   "country": "USA",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Semiconductors",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Scale Asia Ventures has closed its oversubscribed second early-stage fund at $45 million to back Silicon Valley startups building AI computing infrastructure and applications. Limited partners committed a separate $100 million for follow-on investments in later rounds across the ",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "events": [
+    {
+     "date": "2026-12-09",
+     "amount": "$45 Million",
+     "round": "",
+     "title": "Scale Asia Ventures Closes $45 Million Fund II With $100 Million In Separate Follow-On Commitments",
+     "link": "https://pulse2.com/scale-asia-ventures-45-million-fund-ii-with-100-million-in-separate-follow-on-commitments/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "opius-distillery": {
+   "name": "Opius Distillery",
+   "country": "Belgium",
+   "region": "Europe",
+   "category": "Food & agriculture",
+   "sector": "FoodTech / AgTech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Opius Distillery, a Ghent, Belgium-based producer of premium non-alcoholic elixirs, has closed a $3.3 million (€3 million) seed financing round to accelerate expansion across the United States and Europe. The investment was led by Albert Baladi, former Global CEO of Beam Suntory,",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "events": [
+    {
+     "date": "2026-12-09",
+     "amount": "$3.3 Million",
+     "round": "Seed",
+     "title": "Opius Distillery Raises $3.3 Million Seed Funding To Expand Non-Alcoholic Spirits",
+     "link": "https://pulse2.com/opius-distillery-raises-3-3-million-seed-funding-to-expand-non-alcoholic-spirits/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "amca": {
+   "name": "Amca",
+   "country": "USA",
+   "region": "North America",
+   "category": "Mobility & logistics",
+   "sector": "Mobility / Logistics",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Amca, a Los Angeles-based engineering and manufacturing company focused on critical industrial and defense supply chains, has raised $960 million in Series C financing, consisting of $660 million in equity and $300 million in debt. The financing brings the company's total funding",
+   "audience": "Government & public sector",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "events": [
+    {
+     "date": "2026-12-09",
+     "amount": "$960 Million",
+     "round": "Series C",
+     "title": "Amca Raises $960 Million Series C Financing To Rebuild U.S. Defense And Industrial Supply Chains",
+     "link": "https://pulse2.com/amca-raises-960-million-series-c-financing-to-rebuild-u-s-defense-and-industrial-supply-chains/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "triton-partners": {
+   "name": "Triton Partners",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Triton Partners has completed the final close of Triton Smaller Mid-Cap Fund III at its €1.35 billion hard cap, exceeding the original €1 billion fundraising target. The oversubscribed fund will focus on control investments in European middle-market businesses operating across bu",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "events": [
+    {
+     "date": "2026-12-09",
+     "amount": "€1.35 Billion",
+     "round": "",
+     "title": "Triton Partners Closes Smaller Mid-Cap Fund III At €1.35 Billion Hard Cap Above €1 Billion Target",
+     "link": "https://pulse2.com/triton-partners-closes-smaller-mid-cap-fund-iii-at-e1-35-billion-hard-cap-above-e1-billion-target/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "amadeus-protocol": {
+   "name": "Amadeus Protocol",
+   "country": "Unknown",
+   "region": "Europe",
+   "category": "Time freedom",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Amadeus Protocol has raised $8 million in pre-seed and seed funding. The company is building blockchain infrastructure designed for autonomous AI agents, initially focused on agentic finance. Its tech...",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "events": [
+    {
+     "date": "2026-12-09",
+     "amount": "$8M",
+     "round": "Pre-Seed",
+     "title": "Amadeus Protocol raises $8M to build blockchain infrastructure for agentic finance",
+     "link": "https://tech.eu/2026/12/09/amadeus-protocol-raises-8m-to-build-blockchain-infrastructure-for-agentic-finance/",
+     "source": "Tech.eu"
+    }
+   ]
+  },
+  "mistral-backer-adasa-capital": {
+   "name": "Mistral backer Adasa Capital",
+   "country": "France",
+   "region": "Europe",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "An ex-Goldman Sachs and Meta executive has raised $86m for his investment firm, which he says has made a multi-million-dollar investment in French AI darling Mistral, as it looks to challenge the exis...",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "events": [
+    {
+     "date": "2026-12-09",
+     "amount": "$86M",
+     "round": "",
+     "title": "Mistral backer Adasa Capital raises $86M as investment firm challenges traditional VC model",
+     "link": "https://tech.eu/2026/12/09/mistral-backer-adasa-capital-raises-over-80m-as-it-challenges-traditional-vc-model/",
+     "source": "Tech.eu"
+    }
+   ]
+  },
+  "bigged": {
+   "name": "Bigged",
+   "country": "Unknown",
+   "region": "Europe",
+   "category": "Entrepreneurship",
+   "sector": "Gaming / Media",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Bigged, an AI startup developing advertisingtechnology for e-commerce brands, has raised $1 million in a pre-seed fundinground led by super{set}.Bigged applies quantitative modellingtechniques used in...",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "events": [
+    {
+     "date": "2026-12-09",
+     "amount": "$1M",
+     "round": "Pre-Seed",
+     "title": "Bigged raises $1M to bring quantitative trading techniques to social media advertising",
+     "link": "https://tech.eu/2026/12/09/bigged-raises-1m-to-bring-quantitative-trading-techniques-to-social-media-advertising/",
+     "source": "Tech.eu"
+    }
+   ]
+  },
+  "dig-ventures-backs-encore-s-6m-round-to-advance-ai-driven-s": {
+   "name": "DIG Ventures backs Encore's €6M round to advance AI-driven s",
+   "country": "Unknown",
+   "region": "Europe",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Encore, a software developmentinfrastructure company, has raised an additional €6 million in a funding roundled by DIG Ventures, with participation from existing investors. The investmentbrings the co...",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "events": [
+    {
+     "date": "2026-12-09",
+     "amount": "€6M",
+     "round": "",
+     "title": "DIG Ventures backs Encore's €6M round to advance AI-driven software development",
+     "link": "https://tech.eu/2026/12/09/dig-ventures-backs-encores-eur6m-round-to-advance-ai-driven-software-development/",
+     "source": "Tech.eu"
+    }
+   ]
+  },
+  "rivan-industries": {
+   "name": "Rivan Industries",
+   "country": "UK",
+   "region": "Europe",
+   "category": "Climate & sustainability",
+   "sector": "Climate / Energy",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "A UK startup which builds solar-powered plants to make synthetic natural gas today said it has raised $100m in a funding round.London-based Rivan Industries is looking to give a lift to the UK’s energ...",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "events": [
+    {
+     "date": "2026-12-09",
+     "amount": "$100M",
+     "round": "",
+     "title": "Rivan Industries raises $100M",
+     "link": "https://tech.eu/2026/12/09/rivan-industries-raises-100m/",
+     "source": "Tech.eu"
+    }
+   ]
+  },
+  "venture-kick-backs-fusionality-with-160k-to-advance-integra": {
+   "name": "Venture Kick backs Fusionality with €160K to advance integra",
+   "country": "Unknown",
+   "region": "Europe",
+   "category": "Scientific discovery",
+   "sector": "Deep Tech",
+   "is_ai": false,
+   "research_based": true,
+   "stage": "unspecified",
+   "summary": "Fusionality, an EPFL spin-off developing measurement, control and datasystems for nuclear fusion, has secured €160,000 (CHF 150,000) from Venture Kick. The additional funding follows the company's €3....",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "events": [
+    {
+     "date": "2026-12-09",
+     "amount": "€160K",
+     "round": "",
+     "title": "Venture Kick backs Fusionality with €160K to advance integrated control systems for nuclear fusion",
+     "link": "https://tech.eu/2026/12/09/venture-kick-backs-fusionality-with-eur160k-to-advance-integrated-control-systems-for-nuclear-fusion/",
+     "source": "Tech.eu"
+    }
+   ]
+  },
+  "danish-online-fraud-stopper-fraxis": {
+   "name": "Danish online fraud stopper FRAXIS",
+   "country": "Denmark",
+   "region": "Europe",
+   "category": "Security & trust",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "A Danish startup which aims to detect online fraud proactively has raised €1m in funding, it said today.FRAXIS has raised the pre-seed funding from Danish early-stage VC PSV Tech, Denmark’s Technical ...",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "events": [
+    {
+     "date": "2026-12-09",
+     "amount": "€1M",
+     "round": "Pre-Seed",
+     "title": "Danish online fraud stopper FRAXIS raises €1M",
+     "link": "https://tech.eu/2026/12/09/danish-online-fraud-stopper-fraxis-raises-1m/",
+     "source": "Tech.eu"
+    }
+   ]
+  },
+  "trame-labs-vision-for-ai-driven-finance-teams": {
+   "name": "Trame Labs' vision for AI-driven finance teams",
+   "country": "Unknown",
+   "region": "Europe",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Trame Labs, astartup developing AI-powered infrastructure for finance teams, has raised $4million in a funding round led by SISTAFUND, with participation from Passion Capital and Arāya Ventures.Launch...",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "events": [
+    {
+     "date": "2026-12-09",
+     "amount": "$4M",
+     "round": "",
+     "title": "Trame Labs' vision for AI-driven finance teams attracts $4M in funding",
+     "link": "https://tech.eu/2026/12/09/trame-labs-vision-for-ai-driven-finance-teams-attracts-4m-in-funding/",
+     "source": "Tech.eu"
+    }
+   ]
+  },
+  "ai-data-infrastructure-startup-burger-index": {
+   "name": "AI data infrastructure startup Burger Index",
+   "country": "Unknown",
+   "region": "Europe",
+   "category": "Infrastructure & tools",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Burger Index, an AIdata infrastructure startup, has raised $4 million in a seed funding round ledby Vision Ventures, with participation from Sparking Capital and Optiscape.Founded by Wassim Berro and ...",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "events": [
+    {
+     "date": "2026-12-09",
+     "amount": "$4M",
+     "round": "Seed",
+     "title": "AI data infrastructure startup Burger Index secures $4M in seed funding",
+     "link": "https://tech.eu/2026/12/09/ai-data-infrastructure-startup-burger-index-secures-4m-in-seed-funding/",
+     "source": "Tech.eu"
+    }
+   ]
+  },
+  "curium": {
+   "name": "Curium",
+   "country": "India",
+   "region": "Asia",
+   "category": "Entrepreneurship",
+   "sector": "E-commerce / Retail",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "AI startup Curium has emerged from stealth and announced a fund raise of $9 Mn (₹83.3 Cr) in a seed…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "events": [
+    {
+     "date": "2026-12-09",
+     "amount": "$9 Mn",
+     "round": "Seed",
+     "title": "Curium Raises $9 Mn To Aid Brands Improve Their Visibility On AI Platforms",
+     "link": "https://inc42.com/buzz/curium-raises-9-mn-to-aid-brands-improve-their-visibility-on-ai-platforms/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "earthen": {
+   "name": "EarthEn",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Climate / Energy",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Thermal energy storage startup EarthEn Energy has raised $4.2 Mn (about ₹38.87 Cr) in a seed funding round led by…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "events": [
+    {
+     "date": "2026-12-09",
+     "amount": "$4.2 Mn",
+     "round": "Seed",
+     "title": "EarthEn Raises $4.2 Mn Seed Funding To Scale Thermal Energy Storage Solutions",
+     "link": "https://inc42.com/buzz/earthen-raises-4-2-mn-seed-funding-to-scale-thermal-energy-storage-solutions/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "the-mega-funding-feast-2026-s-new-fund-launches-more": {
+   "name": "The Mega Funding Feast, 2026’s New Fund Launches & More",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Return Of The Big Cheques  Mega deals are lighting up the Indian startup ecosystem. slice and Navi raised $100 Mn…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "events": [
+    {
+     "date": "2026-12-09",
+     "amount": "$100 Mn",
+     "round": "",
+     "title": "The Mega Funding Feast, 2026’s New Fund Launches & More",
+     "link": "https://inc42.com/buzz/the-mega-funding-feast-2026s-new-fund-launches-more/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "mecka": {
+   "name": "Mecka",
+   "country": "USA",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Toronto and NYC-based startup announces $126-million USD fundraise at $1.4-billion USD valuation. \n The post  Physical AI unicorn Mecka raises Series C round, adds research expertise with Taso Labs   first appeared on  BetaKit .",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "events": [
+    {
+     "date": "2026-12-09",
+     "amount": "$126",
+     "round": "Series C",
+     "title": "Physical AI unicorn Mecka raises Series C round, adds research expertise with Taso Labs",
+     "link": "https://betakit.com/physical-ai-unicorn-mecka-raises-series-c-round-adds-research-expertise-with-taso-labs/",
+     "source": "BetaKit"
+    }
+   ]
+  },
+  "aussie-expat-who-sold-his-last-startup-to-aws-aged-25": {
+   "name": "Aussie expat who sold his last startup to AWS, aged 25",
+   "country": "Australia",
+   "region": "Oceania",
+   "category": "Professional excellence",
+   "sector": "Enterprise SaaS",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Brendan Falk just raised A$62m for Hercules, the AI gunning for Salesforce.",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "events": [
+    {
+     "date": "2026-12-10",
+     "amount": "$62m",
+     "round": "Series A",
+     "title": "Aussie expat who sold his last startup to AWS, aged 25, raises $62m Series A for his Salesforce rival, Hercules",
+     "link": "https://www.startupdaily.net/topic/funding/aussie-expat-who-sold-his-last-startup-to-aws-aged-25-raises-62m-series-a-for-his-salesforce-rival-hercules/",
+     "source": "Startup Daily"
+    }
+   ]
+  },
+  "former-iselect-execs": {
+   "name": "Former iSelect execs",
+   "country": "Unknown",
+   "region": "Oceania",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Konkrd grabs $2.9m to let AI gut-check health cover, switch policies and stalk buried exclusions—see if your insurer is fleecing you.",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "events": [
+    {
+     "date": "2026-12-09",
+     "amount": "$2.9 million",
+     "round": "",
+     "title": "Former iSelect execs raise $2.9 million for AI health insurance broker",
+     "link": "https://www.startupdaily.net/topic/funding/former-iselect-execs-raise-2-9-million-for-ai-health-insurance-broker/",
+     "source": "Startup Daily"
     }
    ]
   }
