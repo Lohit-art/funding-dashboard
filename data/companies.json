@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:56:17+00:00",
+ "updated": "2026-12-11T06:23:20+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -10371,17 +10371,17 @@
   },
   "ninjacart": {
    "name": "Ninjacart",
-   "country": "Unknown",
+   "country": "India",
    "region": "Asia",
    "category": "Food & agriculture",
    "sector": "FoodTech / AgTech",
    "is_ai": false,
    "research_based": false,
    "stage": "unspecified",
-   "summary": "B2B agritech soonicorn Ninjacart has raised $6 Mn in the first tranche of a larger funding round. This tranche was…",
+   "summary": "Ecommerce major Flipkart is set to double down on agritech soonicorn Ninjacart, investing ₹57.3 Cr ($6.2 Mn) in the startup’s…",
    "audience": "Enterprises",
    "first_seen": "2026-07-02",
-   "last_seen": "2026-07-02",
+   "last_seen": "2026-12-10",
    "events": [
     {
      "date": "2026-07-02",
@@ -10389,6 +10389,14 @@
      "round": "",
      "title": "Ninjacart Nets $6 Mn From Accel, Nandan Nilekani; Eyes IPO In 2 Years",
      "link": "https://inc42.com/buzz/ninjacart-nets-6-mn-from-accel-nandan-nilekani-eyes-ipo-in-2-years/",
+     "source": "Inc42"
+    },
+    {
+     "date": "2026-12-10",
+     "amount": "$6 Mn",
+     "round": "",
+     "title": "Ninjacart Raises $6 Mn From Flipkart At $700 Mn Valuation",
+     "link": "https://inc42.com/buzz/ninjacart-raises-6-mn-from-flipkart-at-700-mn-valuation/",
      "source": "Inc42"
     }
    ]
@@ -64934,6 +64942,294 @@
      "title": "Former iSelect execs raise $2.9 million for AI health insurance broker",
      "link": "https://www.startupdaily.net/topic/funding/former-iselect-execs-raise-2-9-million-for-ai-health-insurance-broker/",
      "source": "Startup Daily"
+    }
+   ]
+  },
+  "lenora-health": {
+   "name": "Lenora Health",
+   "country": "USA",
+   "region": "North America",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Lenora Health, a New York-based startup that manages health benefits for employers with roughly 250 to 3,000 workers, has raised $7.5 million in a growth round led by Edison Partners.",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "events": [
+    {
+     "date": "2026-12-10",
+     "amount": "$7.5M",
+     "round": "Growth",
+     "title": "Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings",
+     "link": "https://news.crunchbase.com/health-wellness-biotech/operative-lorne-brown-lenora-health-employer-plan-funding/",
+     "source": "Crunchbase News"
+    }
+   ]
+  },
+  "indian-renewable-energy-development-agency": {
+   "name": "Indian Renewable Energy Development Agency",
+   "country": "India",
+   "region": "Asia",
+   "category": "Climate & sustainability",
+   "sector": "Fintech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Indian Renewable Energy Development Agency (IREDA) has secured a $100 million external commercial borrowing facility from State Bank of India's IFSC Banking Unit in GIFT City to support renewable energy financing across India. The five-year, unsecured borrowing facility is benchm",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "events": [
+    {
+     "date": "2026-12-10",
+     "amount": "$100 Million",
+     "round": "",
+     "title": "Indian Renewable Energy Development Agency Secures $100 Million Financing Facility From State Bank Of India",
+     "link": "https://pulse2.com/indian-renewable-energy-development-agency-secures-100-million-financing-facility-from-state-bank-of-india/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "rive": {
+   "name": "Rive",
+   "country": "USA",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Enterprise SaaS",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Rive, a Mountain View, California-based industrial artificial intelligence company, has launched with $12.5 million in seed funding from Norwest, Defy, and Converge. The financing will support expansion of its connected intelligence platform, which integrates engineering knowledg",
+   "audience": "Enterprises",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "events": [
+    {
+     "date": "2026-12-10",
+     "amount": "$12.5 Million",
+     "round": "Seed",
+     "title": "Rive Raises $12.5 Million Seed Funding To Expand Industrial AI Platform",
+     "link": "https://pulse2.com/rive-raises-12-5-million-seed-funding-to-expand-industrial-ai-platform/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "zainar": {
+   "name": "ZaiNar",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "SpaceTech",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "established",
+   "summary": "ZaiNar, a Belmont, California-based company developing spatial intelligence infrastructure for physical AI, has raised $190 million in Series A2 financing at a $3.5 billion post-money valuation. The round was co-led by Steve Jurvetson, a board member of ZaiNar and SpaceX, and IfM",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "events": [
+    {
+     "date": "2026-12-10",
+     "amount": "$190 Million",
+     "round": "Series A2",
+     "title": "ZaiNar Raises $190 Million Series A2 At $3.5 Billion Valuation To Build Spatial Intelligence Infrastructure For Physical AI",
+     "link": "https://pulse2.com/zainar-raises-190-million-series-a2-at-3-5-billion-valuation-to-build-spatial-intelligence-infrastructure-for-physical-ai/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "zoomlogi": {
+   "name": "Zoomlogi",
+   "country": "USA",
+   "region": "North America",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Zoomlogi, a San Francisco-based logistics technology company developing an AI-powered operating system for critical shipments, has emerged from stealth with $28 million in combined seed and Series A funding led by Flare Capital Partners and General Catalyst. The financing include",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "events": [
+    {
+     "date": "2026-12-10",
+     "amount": "$28 Million",
+     "round": "Seed",
+     "title": "Zoomlogi Raises $28 Million Seed And Series A Funding For AI-Powered Healthcare Logistics",
+     "link": "https://pulse2.com/zoomlogi-raises-28-million-seed-and-series-a-funding-for-ai-powered-healthcare-logistics/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "rogo": {
+   "name": "Rogo",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Time freedom",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Rogo, an artificial intelligence platform serving financial institutions, has raised $400 million in Series E funding at a $3.75 billion valuation, while surpassing $100 million in annual recurring revenue (ARR). The financing was co-led by Bessemer Venture Partners and General C",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "events": [
+    {
+     "date": "2026-12-10",
+     "amount": "$400 Million",
+     "round": "Series E",
+     "title": "Rogo Raises $400 Million Series E At $3.75 Billion Valuation And Surpasses $100 Million In Annual Recurring Revenue",
+     "link": "https://pulse2.com/rogo-raises-400-million-series-e-at-3-75-billion-valuation-and-surpasses-100-million-in-annual-recurring-revenue/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "ascertain": {
+   "name": "Ascertain",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Ascertain, a healthcare technology company developing agentic AI for specialty medical practices and health systems, has raised $24 million in strategic financing from Deerfield Management, Alive VC, and Atlas Health Venture. The investment will support expansion of its AI platfo",
+   "audience": "Healthcare providers & patients",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "events": [
+    {
+     "date": "2026-12-10",
+     "amount": "$24 Million",
+     "round": "",
+     "title": "Ascertain Raises $24 Million To Expand Healthcare AI Platform",
+     "link": "https://pulse2.com/ascertain-raises-24-million-to-expand-healthcare-ai-platform/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "zfunds": {
+   "name": "ZFunds",
+   "country": "India",
+   "region": "Asia",
+   "category": "Financial independence",
+   "sector": "Fintech",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Wealthtech startup ZFunds has raised ₹50 Cr (about $5.4 Mn) in a Series A funding round led by existing investor…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "events": [
+    {
+     "date": "2026-12-11",
+     "amount": "₹50",
+     "round": "Series A",
+     "title": "Wealthtech Startup ZFunds Raises ₹50 Cr To Scale AI Tools, Add Insurance",
+     "link": "https://inc42.com/buzz/wealthtech-startup-zfunds-raises-%e2%82%b950-cr-to-scale-ai-tools-add-insurance/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "banking-infrastructure-startup-tbx": {
+   "name": "Banking Infrastructure Startup TBX",
+   "country": "India",
+   "region": "Asia",
+   "category": "Financial independence",
+   "sector": "Fintech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Mumbai-based fintech startup TBX, formerly TransBnk, has raised $30 Mn (about ₹279 Cr) in a Series C funding round led…",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "events": [
+    {
+     "date": "2026-12-11",
+     "amount": "$30 Mn",
+     "round": "Series C",
+     "title": "Banking Infrastructure Startup TBX Raises $30 Mn To Expand Into Middle East, US",
+     "link": "https://inc42.com/buzz/banking-infrastructure-startup-tbx-raises-30-mn-to-expand-into-middle-east-us/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "update-lic-singapore-govt-lead-ipo-bound-prism-s-1-507": {
+   "name": "[Update] LIC & Singapore Govt Lead IPO-Bound PRISM’s ₹1,507 ",
+   "country": "Singapore",
+   "region": "Asia",
+   "category": "Health & longevity",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Update | December 11, 01:43 IST As reported by Inc42 earlier, hospitality giant OYO’s parent PRISM has raised ₹1,507 Cr…",
+   "audience": "Healthcare providers & patients",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "events": [
+    {
+     "date": "2026-12-10",
+     "amount": "₹1,507",
+     "round": "",
+     "title": "[Update] LIC & Singapore Govt Lead IPO-Bound PRISM’s ₹1,507 Cr Anchor Round",
+     "link": "https://inc42.com/buzz/ipo-bound-prism-nets-%e2%82%b91507-cr-from-anchor-investors/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "ipo-bound-atomberg": {
+   "name": "IPO-Bound Atomberg",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Consumer Apps",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Ahead of commencement of the bidding for its public issue tomorrow, consumer appliances maker Atomberg Technologies has raised ₹596.4 Cr…",
+   "audience": "Consumers",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "events": [
+    {
+     "date": "2026-12-10",
+     "amount": "₹596",
+     "round": "",
+     "title": "IPO-Bound Atomberg Nets ₹596 Cr From Anchor Investors",
+     "link": "https://inc42.com/buzz/ipo-bound-atomberg-nets-%e2%82%b9596-cr-from-anchor-investors/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "frido": {
+   "name": "Frido",
+   "country": "India",
+   "region": "Asia",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Pune-based consumer health startup Frido has raised ₹250 Cr ($26.9 Mn) in a funding round co-led by Claypond Capital and…",
+   "audience": "Consumers",
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "events": [
+    {
+     "date": "2026-12-10",
+     "amount": "₹250",
+     "round": "",
+     "title": "Frido Raises ₹250 Cr To Expand Product Portfolio, Retail Footprint",
+     "link": "https://inc42.com/buzz/frido-raises-%e2%82%b9250-cr-to-expand-product-portfolio-retail-footprint/",
+     "source": "Inc42"
     }
    ]
   }
