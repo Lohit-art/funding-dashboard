@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T06:23:20+00:00",
+ "updated": "2026-12-12T06:20:55+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -65230,6 +65230,222 @@
      "title": "Frido Raises ₹250 Cr To Expand Product Portfolio, Retail Footprint",
      "link": "https://inc42.com/buzz/frido-raises-%e2%82%b9250-cr-to-expand-product-portfolio-retail-footprint/",
      "source": "Inc42"
+    }
+   ]
+  },
+  "bj-s-wholesale-club": {
+   "name": "BJ’s Wholesale Club",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Financial independence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "BJ's Wholesale Club Holdings, a membership warehouse club operator headquartered in Marlborough, Massachusetts, has closed a $1 billion, five-year unsecured revolving credit facility, completing its transition to a fully unsecured debt structure. The financing replaces the compan",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "events": [
+    {
+     "date": "2026-12-11",
+     "amount": "$1 Billion",
+     "round": "Debt",
+     "title": "BJ’s Wholesale Club Closes $1 Billion Credit Facility And Completes Transition To Investment-Grade Debt Structure",
+     "link": "https://pulse2.com/bjs-wholesale-club-closes-1-billion-credit-facility-and-completes-transition-to-investment-grade-debt-structure/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "padel-haus": {
+   "name": "Padel Haus",
+   "country": "USA",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Padel Haus, a New York-based operator of premium padel clubs, has closed an oversubscribed $5 million Series C financing round, bringing its total equity capital raised since inception to approximately $25 million. The funding will support the company's expansion through new club",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "events": [
+    {
+     "date": "2026-12-11",
+     "amount": "$5 Million",
+     "round": "Series C",
+     "title": "Padel Haus Raises $5 Million Series C To Expand National Club Network And Pursue Acquisitions",
+     "link": "https://pulse2.com/padel-haus-raises-5-million-series-c-to-expand-national-club-network-and-pursue-acquisitions/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "panthalassa": {
+   "name": "Panthalassa",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Financial independence",
+   "sector": "Fintech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Panthalassa, a company developing ocean-based energy technology, has closed a $250 million Series B Plus acceleration financing round to support the deployment of clean energy nodes at sea. The funding was led by Resilience Reserve, ARENA Private Wealth, 8090 Industries, and Hanw",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "events": [
+    {
+     "date": "2026-12-11",
+     "amount": "$250 Million",
+     "round": "Series B",
+     "title": "Panthalassa Raises $250 Million Series B Plus To Accelerate Ocean Energy Node Deployment",
+     "link": "https://pulse2.com/panthalassa-raises-250-million-series-b-plus-to-accelerate-ocean-energy-node-deployment/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "sl-green": {
+   "name": "SL Green",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Life management",
+   "sector": "PropTech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "SL Green Realty Corp., a Manhattan-focused real estate investment trust, has secured a construction loan facility of up to $500 million for the conversion of 750 Third Avenue into a residential property containing more than 700 apartments. The financing makes the approximately 76",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "events": [
+    {
+     "date": "2026-12-11",
+     "amount": "$500 Million",
+     "round": "",
+     "title": "SL Green Secures $500 Million Construction Financing For 750 Third Avenue Office-To-Residential Conversion",
+     "link": "https://pulse2.com/sl-green-secures-500-million-construction-financing-for-750-third-avenue-office-to-residential-conversion/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "energy-corps": {
+   "name": "Energy Corps",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Societal transformation",
+   "sector": "Climate / Energy",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Energy Corps, a U.S.-based nonprofit organization focused on expanding access to affordable and reliable energy, has announced $10.5 million in renewed commitments from its founding supporters. The funding includes a $1 million contribution from Diversified Energy Company and a m",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "events": [
+    {
+     "date": "2026-12-11",
+     "amount": "$10.5 Million",
+     "round": "",
+     "title": "Energy Corps Secures $10.5 Million In Renewed Funding Commitments To Expand Global Energy Access",
+     "link": "https://pulse2.com/energy-corps-secures-10-5-million-in-renewed-funding-commitments-to-expand-global-energy-access/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "warpware": {
+   "name": "WarpWare",
+   "country": "USA",
+   "region": "North America",
+   "category": "Infrastructure & tools",
+   "sector": "DevTools / Cloud",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "WarpWare, a Denver-based developer of spacecraft software and simulation technology, has raised more than $3.5 million in seed financing led by FUSE, with participation from Alumni Ventures. The funding follows a pre-seed financing round completed less than one month earlier and ",
+   "audience": "Developers & data teams",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "events": [
+    {
+     "date": "2026-12-11",
+     "amount": "$3.5 Million",
+     "round": "Seed",
+     "title": "WarpWare Raises Over $3.5 Million Seed Funding To Expand Spacecraft Software Platform",
+     "link": "https://pulse2.com/warpware-raises-over-3-5-million-seed-funding-to-expand-spacecraft-software-platform/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "danish-cybersecurity-startup": {
+   "name": "Danish cybersecurity startup",
+   "country": "Denmark",
+   "region": "Europe",
+   "category": "Security & trust",
+   "sector": "Cybersecurity",
+   "is_ai": false,
+   "research_based": true,
+   "stage": "new",
+   "summary": "Copenhagen-based fintech and cybersecurity startup FRAXIS, formerly known as SKJOLDET, has raised €1 million in a pre-seed funding round led by PSV Tech, with participation from DTU SkyFactory and the Export and Investment Fund of Denmark (EIFO). Founded by Natasha Hougaard and M",
+   "audience": "Researchers & scientists",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "events": [
+    {
+     "date": "2026-12-11",
+     "amount": "€1 million",
+     "round": "Pre-Seed",
+     "title": "Danish cybersecurity startup raises €1 million to expand its fraud intelligence platform for banks and digital platforms",
+     "link": "https://arcticstartup.com/fraxis-raises-e1m/",
+     "source": "ArcticStartup"
+    }
+   ]
+  },
+  "raphe-mphibr-becomes-india-s-first-defence-tech-unicorn-at": {
+   "name": "Raphe mPhibr Becomes India’s First Defence Tech Unicorn At $",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Defence Tech startup Raphe mPhibr has raised ₹200 Cr ($21.6 Mn) in its Series C funding round at a valuation…",
+   "audience": "Government & public sector",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "events": [
+    {
+     "date": "2026-12-11",
+     "amount": "$2.25 Bn",
+     "round": "Series C",
+     "title": "Raphe mPhibr Becomes India’s First Defence Tech Unicorn At $2.25 Bn Valuation",
+     "link": "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "edgecom": {
+   "name": "Edgecom",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Climate / Energy",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "The round was led by BDC, GreenSky Ventures, No Bull Capital and ABB. \n The post  Energy management platform Edgecom raises $8-million Series A round  first appeared on  BetaKit .",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "events": [
+    {
+     "date": "2026-12-11",
+     "amount": "$8",
+     "round": "Series A",
+     "title": "Energy management platform Edgecom raises $8-million Series A round",
+     "link": "https://betakit.com/energy-management-platform-edgecom-raises-8-million-series-a-round/",
+     "source": "BetaKit"
     }
    ]
   }
