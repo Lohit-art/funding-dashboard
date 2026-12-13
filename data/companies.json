@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:20:55+00:00",
+ "updated": "2026-12-13T05:02:06+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -65446,6 +65446,198 @@
      "title": "Energy management platform Edgecom raises $8-million Series A round",
      "link": "https://betakit.com/energy-management-platform-edgecom-raises-8-million-series-a-round/",
      "source": "BetaKit"
+    }
+   ]
+  },
+  "highvista-strategies": {
+   "name": "HighVista Strategies",
+   "country": "USA",
+   "region": "North America",
+   "category": "Entrepreneurship",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "HighVista Strategies, a Boston-based alternative asset management firm, has completed the final closing of its inaugural Small Buyout Opportunities I fund at its $350 million hard cap. The total includes guaranteed debentures from the U.S. Small Business Administration and will s",
+   "audience": "SMBs & merchants",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "events": [
+    {
+     "date": "2026-12-13",
+     "amount": "$350 Million",
+     "round": "",
+     "title": "HighVista Strategies Closes $350 Million Small Buyout Opportunities Fund To Target Lower Middle Market Businesses",
+     "link": "https://pulse2.com/highvista-strategies-closes-350-million-small-buyout-opportunities-fund-to-target-lower-middle-market-businesses/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "neon-one-customers": {
+   "name": "Neon One Customers",
+   "country": "USA",
+   "region": "North America",
+   "category": "Societal transformation",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Neon One, a Chicago-based nonprofit fundraising and relationship management technology provider, reported that its customers raised a record $30.2 million during GivingTuesday 2026, an increase of 17.9% from the previous year. More than 3,800 nonprofit organizations received near",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "events": [
+    {
+     "date": "2026-12-13",
+     "amount": "$30.2 Million",
+     "round": "",
+     "title": "Neon One Customers Raise Record $30.2 Million On GivingTuesday With Donor Participation Up 17.7%",
+     "link": "https://pulse2.com/neon-one-customers-raise-record-30-2-million-on-givingtuesday-with-donor-participation-up-17-7/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "lunr": {
+   "name": "Lunr",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Financial independence",
+   "sector": "E-commerce / Retail",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Lunr, a Minneapolis-based provider of inventory commitment financing for emerging consumer brands, has secured a credit facility of up to $75 million from Trinity Capital. The financing will expand Lunr's ability to provide working capital to companies fulfilling purchase commitm",
+   "audience": "SMBs & merchants",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "events": [
+    {
+     "date": "2026-12-13",
+     "amount": "$75 Million",
+     "round": "",
+     "title": "Lunr Secures Up To $75 Million Credit Facility From Trinity Capital To Expand Consumer Brand Inventory Financing",
+     "link": "https://pulse2.com/lunr-secures-up-to-75-million-credit-facility-from-trinity-capital-to-expand-consumer-brand-inventory-financing/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "zelestra": {
+   "name": "Zelestra",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Climate & sustainability",
+   "sector": "Fintech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Zelestra, a global renewable energy developer backed by EQT, has secured $754 million in green project financing credit facilities from HSBC and Natixis Corporate & Investment Banking to support the development of three solar power projects in Texas. The facilities will finance a",
+   "audience": "Developers & data teams",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "events": [
+    {
+     "date": "2026-12-13",
+     "amount": "$754 Million",
+     "round": "",
+     "title": "Zelestra Secures $754 Million Financing From HSBC And Natixis For 489 MW Of Texas Solar Projects Backed By Meta",
+     "link": "https://pulse2.com/zelestra-secures-754-million-financing-from-hsbc-and-natixis-for-489-mw-of-texas-solar-projects-backed-by-meta/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "artemis-real-estate-partners": {
+   "name": "Artemis Real Estate Partners",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Artemis Real Estate Partners, a Washington, D.C.-based real estate investment manager and subsidiary of Barings, has closed Artemis Healthcare Fund III and associated investment vehicles with $3.4 billion in equity commitments. The fundraising provides approximately $7.3 billion ",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "events": [
+    {
+     "date": "2026-12-13",
+     "amount": "$3.4 Billion",
+     "round": "",
+     "title": "Artemis Real Estate Partners Closes $3.4 Billion Healthcare Fund With $7.3 Billion In Investable Capital",
+     "link": "https://pulse2.com/artemis-real-estate-partners-closes-3-4-billion-healthcare-fund-with-7-3-billion-in-investable-capital/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "aalo-atomics": {
+   "name": "Aalo Atomics",
+   "country": "USA",
+   "region": "North America",
+   "category": "Infrastructure & tools",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Aalo Atomics, an Austin, Texas-based company developing factory-manufactured modular nuclear power plants, has been awarded up to $7.9 million from the Texas Advanced Nuclear Development Fund to expand its manufacturing operations in the state. The funding will support expansion ",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "events": [
+    {
+     "date": "2026-12-13",
+     "amount": "$7.9 Million",
+     "round": "Grant",
+     "title": "Aalo Atomics Secures Up To $7.9 Million Texas Grant To Expand Modular Nuclear Reactor Manufacturing",
+     "link": "https://pulse2.com/aalo-atomics-secures-up-to-7-9-million-texas-grant-to-expand-modular-nuclear-reactor-manufacturing/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "cbi": {
+   "name": "CBI",
+   "country": "India",
+   "region": "Asia",
+   "category": "Security & trust",
+   "sector": "Cybersecurity",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "The Central Bureau of Investigation (CBI) has arrested three people in connection with a case involving an “AI-enabled cyberattack on…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "events": [
+    {
+     "date": "2026-12-12",
+     "amount": "₹26",
+     "round": "",
+     "title": "CBI Nabs Three Over ₹26 Cr Hack At A Fintech Platform",
+     "link": "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "tracker-funding-investors-revenue-and-more": {
+   "name": "Tracker: Funding, Investors, Revenue And More",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "India’s unicorn club has its first defence tech entrant. Noida-based Raphe mPhibr raised ₹200 Cr at a $2.25 Bn valuation,…",
+   "audience": "Government & public sector",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "events": [
+    {
+     "date": "2026-12-12",
+     "amount": "₹200",
+     "round": "",
+     "title": "Indian Unicorn Tracker: Funding, Investors, Revenue And More",
+     "link": "https://inc42.com/features/indian-unicorn-tracker-funding-investors-revenue-and-more/",
+     "source": "Inc42"
     }
    ]
   }
