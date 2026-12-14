@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:02:06+00:00",
+ "updated": "2026-12-14T04:07:43+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -65638,6 +65638,102 @@
      "title": "Indian Unicorn Tracker: Funding, Investors, Revenue And More",
      "link": "https://inc42.com/features/indian-unicorn-tracker-funding-investors-revenue-and-more/",
      "source": "Inc42"
+    }
+   ]
+  },
+  "xage-security": {
+   "name": "Xage Security",
+   "country": "USA",
+   "region": "North America",
+   "category": "Security & trust",
+   "sector": "Cybersecurity",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Xage Security, a Palo Alto, California-based cybersecurity company specializing in Zero Trust identity security for critical infrastructure and enterprise environments, has raised $65 million in new equity financing led by GI Partners. \n The post  Xage Security Raises $65 Million",
+   "audience": "Enterprises",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "events": [
+    {
+     "date": "2026-12-14",
+     "amount": "$65 Million",
+     "round": "",
+     "title": "Xage Security Raises $65 Million In GI Partners-Led Funding As Annual Recurring Revenue Quadruples",
+     "link": "https://pulse2.com/xage-security-raises-65-million-in-gi-partners-led-funding-as-annual-recurring-revenue-quadruples/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "northrop-grumman": {
+   "name": "Northrop Grumman",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Northrop Grumman has received three U.S. military contract actions totaling approximately $245.4 million, supporting B-2 bomber maintenance, submarine launcher production, and advanced navigation systems for Navy surface ships and submarines. \n The post  Northrop Grumman Secures ",
+   "audience": "Government & public sector",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "events": [
+    {
+     "date": "2026-12-14",
+     "amount": "$245.4 Million",
+     "round": "",
+     "title": "Northrop Grumman Secures $245.4 Million In Air Force And Navy Contracts For B-2 Bombers And Naval Systems",
+     "link": "https://pulse2.com/northrop-grumman-secures-245-4-million-in-air-force-and-navy-contracts-for-b-2-bombers-and-naval-systems/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "goldman-sachs-alternatives": {
+   "name": "Goldman Sachs Alternatives",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Financial independence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Goldman Sachs Alternatives has completed the final close of Vintage Credit Opportunity Partners I (VCOP I), its inaugural dedicated credit secondaries and portfolio finance fund, with a total fund complex size of $2.3 billion. \n The post  Goldman Sachs Alternatives Raises $2.3 Bi",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "events": [
+    {
+     "date": "2026-12-14",
+     "amount": "$2.3 Billion",
+     "round": "",
+     "title": "Goldman Sachs Alternatives Raises $2.3 Billion For Inaugural Credit Secondaries And Portfolio Finance Fund",
+     "link": "https://pulse2.com/goldman-sachs-alternatives-raises-2-3-billion-for-inaugural-credit-secondaries-and-portfolio-finance-fund/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "ciena-reports-1-8-billion-in-q4-revenue-and": {
+   "name": "Ciena Reports $1.8 Billion In Q4 Revenue And",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Infrastructure & tools",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Ciena Corporation, a global provider of high-speed optical networking technology, reported fiscal fourth-quarter 2026 revenue of $1.8 billion, representing a 33% increase from the previous year, as demand for network infrastructure supporting artificial intelligence applications ",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "events": [
+    {
+     "date": "2026-12-14",
+     "amount": "$1.8 Billion",
+     "round": "",
+     "title": "Ciena Reports $1.8 Billion In Q4 Revenue And Raises Fiscal 2027 Outlook To $8.60 Billion",
+     "link": "https://pulse2.com/ciena-reports-1-8-billion-in-q4-revenue-and-raises-fiscal-2027-outlook-to-8-60-billion/",
+     "source": "Pulse 2.0"
     }
    ]
   }
