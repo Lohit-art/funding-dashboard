@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:07:43+00:00",
+ "updated": "2026-12-15T10:32:50+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -65734,6 +65734,222 @@
      "title": "Ciena Reports $1.8 Billion In Q4 Revenue And Raises Fiscal 2027 Outlook To $8.60 Billion",
      "link": "https://pulse2.com/ciena-reports-1-8-billion-in-q4-revenue-and-raises-fiscal-2027-outlook-to-8-60-billion/",
      "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "doomers-ai-hits-55-million-annual-run-rate-in-first-year-ru": {
+   "name": "Doomers AI Hits $55 Million Annual Run Rate In First Year Ru",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Doomers AI, a launch firm for fast-growing technology companies, closed its first year at a $55 million annual run rate. That is more than five times the $10 million run rate it had in August. \n The post  Doomers AI Hits $55 Million Annual Run Rate In First Year Running AI Launch",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "$55 Million",
+     "round": "",
+     "title": "Doomers AI Hits $55 Million Annual Run Rate In First Year Running AI Launches",
+     "link": "https://pulse2.com/doomers-ai-hits-55-million-annual-run-rate-in-first-year-running-ai-launches/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "berkshire-residential": {
+   "name": "Berkshire Residential",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Mobility & logistics",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Berkshire Residential Investments has secured $1.12 billion in capital commitments for its latest value-add strategy, including more than $1 billion in discretionary capital. The total covers Berkshire Value Fund VI and related co-investment vehicles. \n The post  Berkshire Reside",
+   "audience": "Consumers",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "$1.12 Billion",
+     "round": "",
+     "title": "Berkshire Residential Raises $1.12 Billion For Its Largest Value-Add Multifamily Fund",
+     "link": "https://pulse2.com/berkshire-value-fund-vi/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "burger-index": {
+   "name": "Burger Index",
+   "country": "Spain",
+   "region": "Europe",
+   "category": "Food & agriculture",
+   "sector": "DevTools / Cloud",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Burger Index, a Madrid-based AI data infrastructure startup, has raised a $4 million seed round led by Vision Ventures, with participation from Sparking Capital and Optiscape. The company is building what it calls the answer engine for online food and grocery data, letting busine",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "$4 Million",
+     "round": "Seed",
+     "title": "Burger Index Raises $4 Million Seed Led By Vision Ventures To Expand Food Data Platform To 53 Countries",
+     "link": "https://pulse2.com/burger-index-raises-4-million-seed-led-by-vision-ventures-to-expand-food-data-platform-to-53-countries/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "cim-group-makes-120-million-loan-commitment-to-support-ient": {
+   "name": "CIM Group Makes $120 Million Loan Commitment To Support IENT",
+   "country": "Mexico",
+   "region": "Latin America",
+   "category": "Connection & community",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "CIM Group has closed a $120 million loan commitment to IENTC Telecomunicaciones, a Mexican telecommunications infrastructure and services company. The financing will support the continued buildout of fiber networks and cell towers to meet broadband demand in underserved markets. ",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "$120 Million",
+     "round": "",
+     "title": "CIM Group Makes $120 Million Loan Commitment To Support IENTC Telecomunicaciones Expansion In Mexico",
+     "link": "https://pulse2.com/cim-group-makes-120-million-loan-commitment-to-support-ientc-telecomunicaciones-expansion-in-mexico/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "arenova-capital": {
+   "name": "Arenova Capital",
+   "country": "USA",
+   "region": "North America",
+   "category": "Connection & community",
+   "sector": "Gaming / Media",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Arenova Capital, a Dallas-based principal investment firm focused on founder-led technology, media, and communications businesses, has announced the final close of Arenova Fiber Platform with $117 million of total equity commitments. The fund marks Arenova's first digital infrast",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "$117 Million",
+     "round": "",
+     "title": "Arenova Capital Closes Arenova Fiber Platform At $117 Million, Anchored By $75 Million Aspire Fiber Commitment",
+     "link": "https://pulse2.com/arenova-capital-closes-arenova-fiber-platform-at-117-million-anchored-by-75-million-aspire-fiber-commitment/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "zo-computer": {
+   "name": "Zo Computer",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Time freedom",
+   "sector": "AI Infrastructure",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Zo Computer, a Brooklyn-based AI infrastructure company, has raised $20 million in a Series A round led by Decibel. The funding brings the company's total capital raised to $28.5 million and supports the launch of Zo Cloud, a programmable cloud built for autonomous software. \n Th",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "$20 Million",
+     "round": "Series A",
+     "title": "Zo Computer Raises $20 Million Series A To Build Cloud Infrastructure For Autonomous Software",
+     "link": "https://pulse2.com/zo-computer-raises-20-million-series-a-to-build-cloud-infrastructure-for-autonomous-software/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "astrm": {
+   "name": "ASTRM",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Bengaluru-based defence tech startup ASTRM Intelligence Labs has raised $8.3 Mn (around ₹76 Cr) in a funding round led by…",
+   "audience": "Government & public sector",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "$8.3 Mn",
+     "round": "",
+     "title": "Defence Tech Startup ASTRM Raises $8.3 Mn To Build Battlefield AI Platform",
+     "link": "https://inc42.com/buzz/defence-tech-startup-astrm-raises-8-3-mn-to-build-battlefield-ai-platform/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "solara": {
+   "name": "SOLARA",
+   "country": "India",
+   "region": "Asia",
+   "category": "Climate & sustainability",
+   "sector": "Climate / Energy",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Hyderabad-based home and kitchen appliances brand SOLARA has raised ₹250 Cr (about $27 Mn) in its first institutional funding round…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "₹250",
+     "round": "",
+     "title": "Home Appliances Brand SOLARA Bags ₹250 Cr For Manufacturing, Offline Expansion",
+     "link": "https://inc42.com/buzz/home-appliances-brand-solara-bags-%e2%82%b9250-cr-for-manufacturing-offline-expansion/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "creme-castle": {
+   "name": "Creme Castle",
+   "country": "India",
+   "region": "Asia",
+   "category": "Entrepreneurship",
+   "sector": "E-commerce / Retail",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "D2C dessert brand Creme Castle has raised $5 Mn (around ₹46 Cr) in its Series A funding round led by…",
+   "audience": "SMBs & merchants",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "$5 Mn",
+     "round": "Series A",
+     "title": "Creme Castle Bags $5 Mn To Build A Multi-City Dessert Brand",
+     "link": "https://inc42.com/buzz/creme-castle-bags-5-mn-to-build-a-multi-city-dessert-brand/",
+     "source": "Inc42"
     }
    ]
   }
