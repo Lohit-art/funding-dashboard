@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:20:00+00:00",
+ "updated": "2026-12-16T21:30:20+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -38570,10 +38570,10 @@
    "is_ai": true,
    "research_based": true,
    "stage": "new",
-   "summary": "Espoo-based quantum hardware startup Coherence Quantum has raised €2.78 million in a seed funding round led by Helsinki-based Lifeline Ventures, with participation from technology entrepreneur Mårten Mickos. Spun out of Aalto University’s Quantum Computing and Devices group, the ",
+   "summary": "Tampere-based deeptech company Havuja Solutions has raised €3 million in seed funding in a round led by Helsinki-based Maki.vc and semiconductor-focused Cloudberry VC. Founded in 2025, the company develops automated production testing and calibration systems for photonic and opti",
    "audience": "Researchers & scientists",
    "first_seen": "2026-09-15",
-   "last_seen": "2026-10-29",
+   "last_seen": "2026-12-16",
    "events": [
     {
      "date": "2026-09-15",
@@ -38605,6 +38605,14 @@
      "round": "Seed",
      "title": "Finnish startup secures €2.78 million seed round to tackle quantum computing’s hardware challenges",
      "link": "https://arcticstartup.com/coherence-quantum-raises-e2-78m-seed/",
+     "source": "ArcticStartup"
+    },
+    {
+     "date": "2026-12-16",
+     "amount": "€3 million",
+     "round": "Seed",
+     "title": "Finnish startup secures €3 million to tackle one of photonics’ biggest bottlenecks",
+     "link": "https://arcticstartup.com/havuja-solutions-raises-e3m/",
      "source": "ArcticStartup"
     }
    ]
@@ -66526,6 +66534,462 @@
      "title": "Kiwi cattle collar agtech Halter hits $8 billion valuation after $385m Series F",
      "link": "https://www.startupdaily.net/topic/funding/kiwi-cattle-collar-agtech-halter-hits-8-billion-valuation-after-385m-series-f/",
      "source": "Startup Daily"
+    }
+   ]
+  },
+  "orange-collective-has-a-new-playbook-for-ai-native-venture-c": {
+   "name": "Orange Collective has a new playbook for AI-native venture c",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "amount": "$56 million",
+     "round": "",
+     "title": "Orange Collective has a new playbook for AI-native venture capital",
+     "link": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
+     "source": "TechCrunch Venture"
+    }
+   ]
+  },
+  "elephas-biosciences": {
+   "name": "Elephas Biosciences",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Elephas Biosciences, a Madison, Wisconsin-based company focused on functional precision medicine, has raised $40 million in financing. Existing investors ARCH Venture Partners and Northpond Ventures co-led the round with new investor Advantage Capital. \n The post  Elephas Bioscie",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "amount": "$40 Million",
+     "round": "",
+     "title": "Elephas Biosciences Raises $40 Million To Advance Live-Tumor Precision Oncology Platform",
+     "link": "https://pulse2.com/elephas-biosciences-raises-40-million-to-advance-live-tumor-precision-oncology-platform/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "centercheck": {
+   "name": "CenterCheck",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Life management",
+   "sector": "PropTech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "CenterCheck, a provider of store-level consumer spending intelligence, has raised a $2 million pre-seed round from a strategic group of real estate venture funds, industry leaders, and commercial real estate firms. It is the company's first outside capital. CenterCheck was fully ",
+   "audience": "Consumers",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "amount": "$2 Million",
+     "round": "Pre-Seed",
+     "title": "CenterCheck Raises $2 Million Pre-Seed For Store-Level Consumer Spending Data",
+     "link": "https://pulse2.com/centercheck-raises-2-million-pre-seed-for-store-level-consumer-spending-data/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "freight-company": {
+   "name": "Freight Company",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Mobility & logistics",
+   "sector": "Mobility / Logistics",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Freight Company, a platform that connects shippers directly with carriers, has emerged from stealth with $20 million in seed financing led by Eclipse. Khosla Ventures, Autotech, Avid Ventures, Play Time Ventures, and others also took part. \n The post  Freight Company Raises $20 M",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "amount": "$20 Million",
+     "round": "Seed",
+     "title": "Freight Company Raises $20 Million To Connect Shippers Directly With Carriers",
+     "link": "https://pulse2.com/freight-company-raises-20-million-to-connect-shippers-directly-with-carriers/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "doppel": {
+   "name": "Doppel",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Time freedom",
+   "sector": "Consumer Apps",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Doppel, an agentic social engineering defense platform, has raised a $150 million Series D led by 9Yards Capital. The oversubscribed round brings Doppel's total funding to $274 million and its valuation to $1.25 billion. David Fisher, Managing Partner and Co-Founder of 9Yards Cap",
+   "audience": "Government & public sector",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "amount": "$150 Million",
+     "round": "Series D",
+     "title": "Doppel Raises $150 Million At $1.25 Billion Valuation To Fight AI Social Engineering",
+     "link": "https://pulse2.com/doppel-raises-150-million-at-1-25-billion-valuation-to-fight-ai-social-engineering/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "converge": {
+   "name": "Converge",
+   "country": "USA",
+   "region": "North America",
+   "category": "Security & trust",
+   "sector": "Cybersecurity",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Converge, a New York-based company specializing in advanced cyber risk management and underwriting, has closed a $25 million Series B round. Venture and insurance investors took part, including QBE Ventures and Forgepoint Capital. \n The post  Converge Raises $25 Million Series B ",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "amount": "$25 Million",
+     "round": "Series B",
+     "title": "Converge Raises $25 Million Series B To Scale AI-Driven Cyber Insurance Underwriting",
+     "link": "https://pulse2.com/converge-raises-25-million-series-b-to-scale-ai-driven-cyber-insurance-underwriting/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "1au-emerges-from-stealth-with-325-million-to-build-chip-bas": {
+   "name": "1AU Emerges From Stealth With $325 Million To Build Chip-Bas",
+   "country": "USA",
+   "region": "North America",
+   "category": "Infrastructure & tools",
+   "sector": "Climate / Energy",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "1AU Technologies, an Austin, Texas-based developer of directed energy systems for U.S. defense, has emerged from stealth with $325 million in seed and Series A funding and multiple U.S. government prime contracts. The company builds full-stack directed energy systems powered by i",
+   "audience": "Developers & data teams",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "amount": "$325 Million",
+     "round": "Seed",
+     "title": "1AU Emerges From Stealth With $325 Million To Build Chip-Based Directed Energy Weapons",
+     "link": "https://pulse2.com/1au-emerges-from-stealth-with-325-million-to-build-chip-based-directed-energy-weapons/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "acclaim": {
+   "name": "Acclaim",
+   "country": "USA",
+   "region": "North America",
+   "category": "Financial independence",
+   "sector": "Fintech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Acclaim, an Austin, Texas-based company building the operating system for insurance payments, has raised $7.4 million in total seed funding. 645 Ventures led the round, with participation from Anthemis, Active Capital, and Veridical Ventures. \n The post  Acclaim Raises $7.4 Milli",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "amount": "$7.4 Million",
+     "round": "Seed",
+     "title": "Acclaim Raises $7.4 Million To Build Operating System For Insurance Payments",
+     "link": "https://pulse2.com/acclaim-raises-7-4-million-to-build-operating-system-for-insurance-payments/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "launchpoint": {
+   "name": "Launchpoint",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Creative expression",
+   "sector": "Gaming / Media",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Launchpoint, an AI-powered platform for executing and scaling creator marketing campaigns, has closed its Series A round, bringing its total funding to $45 million. Goodwater Capital and GV (Google Ventures) co-led the round, with participation from Lerer Hippeau, which led the s",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "amount": "$45 million",
+     "round": "Series A",
+     "title": "Launchpoint Raises Series A To Scale AI-Powered Creator Marketing Platform",
+     "link": "https://pulse2.com/launchpoint-raises-series-a-to-scale-ai-powered-creator-marketing-platform/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "facesign": {
+   "name": "FaceSign",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Time freedom",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "FaceSign has launched commercially and raised $3.7 million in seed funding to put businesses and AI agents face-to-face with the person behind a digital transaction. FGV Capital, Collide Capital, Dreamit Ventures, and Tenon Ventures backed the round. \n The post  FaceSign Raises $",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "amount": "$3.7 Million",
+     "round": "Seed",
+     "title": "FaceSign Raises $3.7 Million To Verify Real People Behind Transactions And AI Agents",
+     "link": "https://pulse2.com/facesign-raises-3-7-million-to-verify-real-people-behind-transactions-and-ai-agents/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "starlight": {
+   "name": "Starlight",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Societal transformation",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Starlight, a financial technology company building infrastructure for financial resilience, has raised $5.3 million in seed funding. Castle Creek Launchpad led the round, with participation from Capital One Ventures, Commerce Ventures, TruStage Ventures, NextLadder Ventures, Acum",
+   "audience": "Government & public sector",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "amount": "$5.3 Million",
+     "round": "Seed",
+     "title": "Starlight Raises $5.3 Million To Help Banks Connect Customers With Government Benefits",
+     "link": "https://pulse2.com/starlight-raises-5-3-million-to-help-banks-connect-customers-with-government-benefits/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "heartcore": {
+   "name": "Heartcore",
+   "country": "Denmark",
+   "region": "Europe",
+   "category": "Scientific discovery",
+   "sector": "Deep Tech",
+   "is_ai": true,
+   "research_based": true,
+   "stage": "established",
+   "summary": "Danish pension company PFA has committed up to DKK 450 million (approximately €60 million) to Heartcore Capital’s upcoming sixth fund, marking the largest venture capital investment in PFA’s history. The fund will target early-stage technology startups and smaller growth companie",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "amount": "€60 million",
+     "round": "Growth",
+     "title": "Heartcore gets a €60 million boost as PFA makes its biggest-ever VC investment",
+     "link": "https://arcticstartup.com/pfa-commits-up-to-e60m-to-heartcore/",
+     "source": "ArcticStartup"
+    }
+   ]
+  },
+  "adds-another-voice-to-its-growing-audio-empire-with-31-mill": {
+   "name": "adds another voice to its growing audio empire with €31 mill",
+   "country": "Denmark",
+   "region": "Europe",
+   "category": "Creative expression",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Copenhagen-based podcast and audiobook platform Podimo has secured an additional €31 million in funding from its existing shareholders, including 83North, Highland Capital Partners, Headline, Heartcore and Denmark’s state-backed investment fund EIFO. The investment will support t",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "amount": "€31 million",
+     "round": "Growth",
+     "title": "Danish startup adds another voice to its growing audio empire with €31 million boost",
+     "link": "https://arcticstartup.com/podimo-raises-e31m/",
+     "source": "ArcticStartup"
+    }
+   ]
+  },
+  "vyomic": {
+   "name": "VyomIC",
+   "country": "India",
+   "region": "Asia",
+   "category": "Scientific discovery",
+   "sector": "SpaceTech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Bengaluru-based spacetech startup VyomIC has raised $11.5 Mn (about ₹106.5 Cr) in a funding round led by Zerodha’s Rainmatter.  Existing…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "amount": "$11.5 Mn",
+     "round": "",
+     "title": "VyomIC Bags $11.5 Mn To Manufacture Satellites",
+     "link": "https://inc42.com/buzz/vyomic-bags-11-5-mn-to-manufacture-satellites/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "genworks-health": {
+   "name": "GenWorks Health",
+   "country": "India",
+   "region": "Asia",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Bengaluru-based medtech distributor GenWorks Health has raised ₹65 Cr ($7.1 Mn) in a fresh equity funding round led by existing…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "amount": "₹65",
+     "round": "",
+     "title": "GenWorks Health Nets ₹65 Cr To Scale Healthcare Solutions Platform",
+     "link": "https://inc42.com/buzz/genworks-health-nets-%e2%82%b965-cr-to-scale-healthcare-solutions-platform/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "aktoria-robotics": {
+   "name": "Aktoria Robotics",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Robotics",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Robotics startup Aktoria Robotics has raised $6 Mn (₹55.2 Cr) in a seed funding round led by Accel, with participation…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "amount": "$6 Mn",
+     "round": "Seed",
+     "title": "Aktoria Robotics Raises $6 Mn To Scale Robot Data Collection",
+     "link": "https://inc42.com/buzz/aktoria-robotics-raises-6-mn-to-scale-robot-data-collection/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "dynolt": {
+   "name": "Dynolt",
+   "country": "India",
+   "region": "Asia",
+   "category": "Climate & sustainability",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Bengaluru-based power electronics startup Dynolt has raised $5 Mn (about ₹46 Cr) in a Pre-Series A funding round led by…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "amount": "$5 Mn",
+     "round": "Pre-Series A",
+     "title": "Deeptech Startup Dynolt Raises $5 Mn To Scale EV Charger Manufacturing",
+     "link": "https://inc42.com/buzz/deeptech-startup-dynolt-raises-5-mn-to-scale-ev-charger-manufacturing/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "probus": {
+   "name": "Probus",
+   "country": "India",
+   "region": "Asia",
+   "category": "Financial independence",
+   "sector": "Fintech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Mumbai based insurtech company Probus has raised ₹65 Cr (about $7 Mn) from Singapore-based Pentara Capital to strengthen its technology…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "amount": "₹65",
+     "round": "",
+     "title": "Probus Raises ₹65 Cr To Expand Beyond Insurance",
+     "link": "https://inc42.com/buzz/probus-raises-%e2%82%b965-cr-to-expand-beyond-insurance/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "terraferno": {
+   "name": "TerraFerno",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Climate & sustainability",
+   "sector": "HRTech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "The capital will help advance development, commercial deployment, hiring, and field trials. \n The post  TerraFerno raises $15.5-million seed round to advance geothermal tech  first appeared on  BetaKit .",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "amount": "$15.5",
+     "round": "Seed",
+     "title": "TerraFerno raises $15.5-million seed round to advance geothermal tech",
+     "link": "https://betakit.com/terraferno-raises-15-5-million-seed-round-to-advance-geothermal-tech/",
+     "source": "BetaKit"
     }
    ]
   }
