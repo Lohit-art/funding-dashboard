@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T10:32:50+00:00",
+ "updated": "2026-12-16T06:20:00+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -65950,6 +65950,582 @@
      "title": "Creme Castle Bags $5 Mn To Build A Multi-City Dessert Brand",
      "link": "https://inc42.com/buzz/creme-castle-bags-5-mn-to-build-a-multi-city-dessert-brand/",
      "source": "Inc42"
+    }
+   ]
+  },
+  "three-former-sequoia-investors": {
+   "name": "Three former Sequoia investors",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "events": [
+    {
+     "date": "2026-12-16",
+     "amount": "$335M",
+     "round": "",
+     "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+     "link": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
+     "source": "TechCrunch Venture"
+    }
+   ]
+  },
+  "as-stripe-shows-no-signs-of-an-ipo-sequoia": {
+   "name": "As Stripe shows no signs of an IPO, Sequoia",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "The fund will value Stripe at $159 billion.",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "$159 billion",
+     "round": "",
+     "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+     "link": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+     "source": "TechCrunch Venture"
+    }
+   ]
+  },
+  "halter-corrals-255m-for-ai-powered-cattle-collars-in-year-s": {
+   "name": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s",
+   "country": "Unknown",
+   "region": "Global",
+   "category": "Food & agriculture",
+   "sector": "FoodTech / AgTech",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Funding for agriculture and farming startups is on track to decline for a fifth consecutive year, even with a quarter-billion-dollar round this week for one of the sector’s most heavily funded companies, a startup that makes a tech-enabled tracking collar for cattle. Globally, st",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "$255M",
+     "round": "",
+     "title": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal",
+     "link": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+     "source": "Crunchbase News"
+    }
+   ]
+  },
+  "nyra-medical": {
+   "name": "Nyra Medical",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": true,
+   "stage": "emerging",
+   "summary": "Nyra Medical, a clinical-stage medical technology company developing a differentiated approach to treating functional mitral regurgitation, has closed an oversubscribed $77 million Series B financing. Norwest and Arboretum Ventures co-led the round. New investor Gilmartin Capital",
+   "audience": "Healthcare providers & patients",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "$77 Million",
+     "round": "Series B",
+     "title": "Nyra Medical Raises $77 Million Series B To Advance Mitral Valve Repair Technology",
+     "link": "https://pulse2.com/nyra-medical-raises-77-million-series-b-to-advance-mitral-valve-repair-technology/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "zinco": {
+   "name": "Zinco",
+   "country": "Spain",
+   "region": "Europe",
+   "category": "Professional excellence",
+   "sector": "Enterprise SaaS",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Zinco, an AI-native professional services firm for small and medium-sized enterprises, has raised $25 million in Series A funding. Left Lane Capital led the round, with continued participation from Concept Ventures. \n The post  Zinco Raises $25 Million Series A To Acquire And Mod",
+   "audience": "Enterprises",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "$25 Million",
+     "round": "Series A",
+     "title": "Zinco Raises $25 Million Series A To Acquire And Modernize Spanish Advisory Firms With AI",
+     "link": "https://pulse2.com/zinco-raises-25-million-series-a-to-acquire-and-modernize-spanish-advisory-firms-with-ai/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "altovir": {
+   "name": "Altovir",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Mobility & logistics",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Altovir, a private investment firm built to support lower middle market industrial product companies, has closed its debut fund, Altovir Partners Fund I, with $717 million in total capital commitments. The total includes parallel vehicles. \n The post  Altovir Closes Debut Fund At",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "$717 Million",
+     "round": "",
+     "title": "Altovir Closes Debut Fund At $717 Million To Back Lower Middle Market Industrial Companies",
+     "link": "https://pulse2.com/altovir-closes-debut-fund-at-717-million-to-back-lower-middle-market-industrial-companies/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "elucid-upsizes-series-d-to-80-million-to-expand-ai-powered": {
+   "name": "Elucid Upsizes Series D To $80 Million To Expand AI-Powered ",
+   "country": "USA",
+   "region": "North America",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Elucid, a Boston-based medical technology company using clinically validated, interpretable AI to advance the diagnosis and treatment of cardiovascular disease, has upsized its Series D financing to $80 million. The round includes additional investments from GE HealthCare and IAG",
+   "audience": "Healthcare providers & patients",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "$80 Million",
+     "round": "Series D",
+     "title": "Elucid Upsizes Series D To $80 Million To Expand AI-Powered Cardiovascular Imaging Platform",
+     "link": "https://pulse2.com/elucid-upsizes-series-d-to-80-million-to-expand-ai-powered-cardiovascular-imaging-platform/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "cmi-financial-group": {
+   "name": "CMI Financial Group",
+   "country": "Canada",
+   "region": "North America",
+   "category": "Financial independence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "CMI Financial Group, a Canadian alternative mortgage lender and financial services platform, has closed a $110 million funding facility with a New York-based private equity firm. The release does not name the firm. The company has more than $1 billion in existing assets under man",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "$110 Million",
+     "round": "",
+     "title": "CMI Financial Group Closes $110 Million Private Equity Facility, Lifting 2026 Capital Raised To $310 Million",
+     "link": "https://pulse2.com/cmi-financial-group-secures-110-million-facility-to-expand-second-mortgage-lending-in-canada/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "american-industrial-partners": {
+   "name": "American Industrial Partners",
+   "country": "USA",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "American Industrial Partners, an investment manager focused on transforming industrial companies, has announced the first-and-final closing of its ninth fund, American Industrial Partners Capital Fund IX, at its hard cap of $8 billion in limited partner commitments. \n The post  A",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "$8 Billion",
+     "round": "",
+     "title": "American Industrial Partners Closes Ninth Fund At $8 Billion With 90% Of Fund VIII Investors Returning",
+     "link": "https://pulse2.com/american-industrial-partners-closes-ninth-fund-at-8-billion-with-90-of-fund-viii-investors-returning/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "reflexivity": {
+   "name": "Reflexivity",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Reflexivity, an AI investment research engine for institutional investors, has raised $52 million in Series C funding. LSEG led the round, with continued participation from existing investors. The investment builds on an established collaboration between the two companies. \n The ",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "$52 Million",
+     "round": "Series C",
+     "title": "Reflexivity Raises $52 Million Series C To Scale AI Investment Research For Institutional Investors",
+     "link": "https://pulse2.com/reflexivity-raises-52-million-series-c-to-scale-ai-investment-research-for-institutional-investors/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "aurascape": {
+   "name": "Aurascape",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Security & trust",
+   "sector": "Cybersecurity",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Aurascape, an AI security company based in Santa Clara, California, has raised $55 million in Series B funding and unveiled its Zero Bypass AI Security Platform. The platform is built so that no user or AI agent can evade enterprise AI security policy. The round was co-led by new",
+   "audience": "Enterprises",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "$55 Million",
+     "round": "Series B",
+     "title": "Aurascape Raises $55 Million Series B To Expand Zero Bypass AI Security Platform",
+     "link": "https://pulse2.com/aurascape-raises-55-million-series-b-to-expand-zero-bypass-ai-security-platform/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "ae-industrial": {
+   "name": "AE Industrial",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Security & trust",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "AE Industrial Partners has held the final close of AE Ventures Fund III with more than $330 million in investable capital. The fund backs early-stage companies working in national security, advanced manufacturing, and critical technology. \n The post  AE Industrial Closes $330 Mil",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "$330 Million",
+     "round": "",
+     "title": "AE Industrial Closes $330 Million Venture Fund For National Security Startups",
+     "link": "https://pulse2.com/ae-industrial-closes-330-million-venture-fund-for-national-security-startups/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "metari": {
+   "name": "Metari",
+   "country": "Unknown",
+   "region": "Europe",
+   "category": "Professional excellence",
+   "sector": "Climate / Energy",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Metari Technologies, the company founded by Fuse Energy alumni to retrieve metal from global e-waste, today announced the successful closing of a $2.1 million pre-seed financing round. The round was l...",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "$2.1M",
+     "round": "Pre-Seed",
+     "title": "Metari raises $2.1M to recover critical metals from e-waste",
+     "link": "https://tech.eu/2026/12/15/metari-raises-21m-to-recover-critical-metals-from-e-waste/",
+     "source": "Tech.eu"
+    }
+   ]
+  },
+  "bootstrap-europe-tops-400m-across-two-investment-strategies": {
+   "name": "Bootstrap Europe tops $400M across two investment strategies",
+   "country": "Unknown",
+   "region": "Europe",
+   "category": "Mobility & logistics",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Europeanventure and growth debt firm Bootstrap Europe has raised more than $400 millionover the past 12 months, driven by the latest close of its Fund IV at €183million, including side vehicles, and t...",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "$400M",
+     "round": "Growth",
+     "title": "Bootstrap Europe tops $400M across two investment strategies as Fund IV reaches €183M",
+     "link": "https://tech.eu/2026/12/15/bootstrap-europe-tops-400m-across-two-investment-strategies-as-fund-iv-reaches-eur183m/",
+     "source": "Tech.eu"
+    }
+   ]
+  },
+  "mentiora": {
+   "name": "Mentiora",
+   "country": "Unknown",
+   "region": "Europe",
+   "category": "Professional excellence",
+   "sector": "Enterprise SaaS",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "AIstartup Mentiora has raised €12 million in a seed funding round led byOneTarget. The investor has backed Mentiora from the outset, supporting itsgrowth and helping it secure its first enterprise cus...",
+   "audience": "Enterprises",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "€12M",
+     "round": "Seed",
+     "title": "Mentiora raises €12M to build the customer data layer for enterprise AI",
+     "link": "https://tech.eu/2026/12/15/mentiora-raises-eur12m-to-build-the-customer-data-layer-for-enterprise-ai/",
+     "source": "Tech.eu"
+    }
+   ]
+  },
+  "amorphous": {
+   "name": "Amorphous",
+   "country": "UK",
+   "region": "Europe",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": true,
+   "research_based": true,
+   "stage": "new",
+   "summary": "An Oxford-based healthtech founded by University of Oxford researchers that uses AI to analyse vast amounts of hospital patient data has emerged from stealth with a $2.3m pre-seed funding round.The ro...",
+   "audience": "Healthcare providers & patients",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "$2.3M",
+     "round": "Pre-Seed",
+     "title": "Amorphous raises $2.3M to analyse hospital patient data using AI",
+     "link": "https://tech.eu/2026/12/15/amorphous-raises-2-3m-to-analyse-hospital-patient-data-using-ai/",
+     "source": "Tech.eu"
+    }
+   ]
+  },
+  "poland-s-trueengage": {
+   "name": "Poland’s TrueEngage",
+   "country": "Unknown",
+   "region": "Europe",
+   "category": "Connection & community",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "TrueEngage,a company developing technology that connects digital communication channelswith existing customer service platforms, has raised $1.5 million in a seedround backed by 24Ventures, Digital Oc...",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "$1.5M",
+     "round": "",
+     "title": "Poland’s TrueEngage raises $1.5M to unify customer conversations across chat, voice and video",
+     "link": "https://tech.eu/2026/12/15/polands-trueengage-raises-15m-to-unify-customer-conversations-across-chat-voice-and-video/",
+     "source": "Tech.eu"
+    }
+   ]
+  },
+  "ionkraft": {
+   "name": "IonKraft",
+   "country": "Unknown",
+   "region": "Europe",
+   "category": "Climate & sustainability",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Deeptech startup IonKraft has raised €9 million in a Series A fundinground led by early-stage investor Planet A. The round also saw participationfrom new investors Beiersdorf and Henkel Ventures, alon...",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "€9M",
+     "round": "Series A",
+     "title": "IonKraft secures €9M Series A to accelerate the shift to recyclable packaging",
+     "link": "https://tech.eu/2026/12/15/ionkraft-secures-eur9m-series-a-to-accelerate-the-shift-to-recyclable-packaging/",
+     "source": "Tech.eu"
+    }
+   ]
+  },
+  "calcore": {
+   "name": "Calcore",
+   "country": "Unknown",
+   "region": "Europe",
+   "category": "Infrastructure & tools",
+   "sector": "Climate / Energy",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Calcore, anenergy-first AI infrastructure company developing and operating data centresacross Europe, has raised €31 million in a seed funding round led by Serena andImpala, with participation from ot...",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "€31M",
+     "round": "Seed",
+     "title": "Calcore raises €31M from Serena and Impala to turn Europe's energy into AI compute",
+     "link": "https://tech.eu/2026/12/15/calcore-raises-eur31m-from-serena-and-impala-to-turn-europes-energy-into-ai-compute/",
+     "source": "Tech.eu"
+    }
+   ]
+  },
+  "bmw-i-ventures-and-move-capital-co-lead-assemblean-s-17-5m": {
+   "name": "BMW i Ventures and Move Capital co-lead assemblean’s €17.5M ",
+   "country": "Unknown",
+   "region": "Europe",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Germany-based industrialAI company assemblean has raised €17.5 million in a Series A funding roundco-led by BMW i Ventures, the venture capital arm of BMW Group, and Move Capital. The round also saw p...",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "€17.5M",
+     "round": "Series A",
+     "title": "BMW i Ventures and Move Capital co-lead assemblean’s €17.5M Series A",
+     "link": "https://tech.eu/2026/12/15/bmw-i-ventures-and-move-capital-back-assemblean-in-eur175m-series-a/",
+     "source": "Tech.eu"
+    }
+   ]
+  },
+  "ex-tech-mahindra-execs-ai-venture-humanizetech-ai": {
+   "name": "Ex-Tech Mahindra Execs’ AI Venture humanizetech.ai",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Enterprise SaaS",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Enterprise AI startup humanizetech.ai has raised ₹25 Cr ($2.7 Mn) in its first institutional funding round led by IAN Alpha…",
+   "audience": "Enterprises",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "₹25",
+     "round": "",
+     "title": "Ex-Tech Mahindra Execs’ AI Venture humanizetech.ai Bags ₹25 Cr",
+     "link": "https://inc42.com/buzz/ex-tech-mahindra-execs-ai-venture-humanizetech-ai-bags-%e2%82%b925-cr/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "country-delight": {
+   "name": "Country Delight",
+   "country": "India",
+   "region": "Asia",
+   "category": "Food & agriculture",
+   "sector": "E-commerce / Retail",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Dairy and kitchen essentials brand Country Delight has raised $25 Mn (about ₹230 Cr) from existing investor Temasek. In a…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "$25 Mn",
+     "round": "",
+     "title": "Country Delight Bags $25 Mn From Temasek To Scale High-Protein Dairy Business",
+     "link": "https://inc42.com/buzz/country-delight-bags-25-mn-from-temasek-to-scale-high-protein-dairy-business/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "bonsai-legal": {
+   "name": "Bonsai Legal",
+   "country": "Unknown",
+   "region": "Oceania",
+   "category": "Professional excellence",
+   "sector": "LegalTech",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "AI law firm Bonsai Legal bagged $2m to sell lawyer-signed contracts at startup prices.",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "$2 million",
+     "round": "Seed",
+     "title": "AI law firm Bonsai Legal raises $2 million Seed round",
+     "link": "https://www.startupdaily.net/topic/funding/ai-law-firm-bonsai-legal-raises-2-million-seed-round/",
+     "source": "Startup Daily"
+    }
+   ]
+  },
+  "kiwi-cattle-collar-agtech-halter-hits-8-billion-valuation-a": {
+   "name": "Kiwi cattle collar agtech Halter hits $8 billion valuation a",
+   "country": "New Zealand",
+   "region": "Oceania",
+   "category": "Scientific discovery",
+   "sector": "SpaceTech",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Halter rockets to an $8bn valuation with smart cattle collars, satellite links and AI herd tools.",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "events": [
+    {
+     "date": "2026-12-15",
+     "amount": "$8 billion",
+     "round": "Series F",
+     "title": "Kiwi cattle collar agtech Halter hits $8 billion valuation after $385m Series F",
+     "link": "https://www.startupdaily.net/topic/funding/kiwi-cattle-collar-agtech-halter-hits-8-billion-valuation-after-385m-series-f/",
+     "source": "Startup Daily"
     }
    ]
   }
