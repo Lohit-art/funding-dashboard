@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:30:20+00:00",
+ "updated": "2026-12-17T18:12:34+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -7163,17 +7163,17 @@
   },
   "arca": {
    "name": "Arca",
-   "country": "Unknown",
+   "country": "Canada",
    "region": "North America",
    "category": "Financial independence",
    "sector": "Fintech",
    "is_ai": true,
    "research_based": false,
    "stage": "new",
-   "summary": "Arca announced its emergence from stealth with $64 million raised across its seed round and Series A. \n The post  Arca Raises $64 Million To Build AI-Native Wealth Management Platform  appeared first on  Pulse 2.0 .",
+   "summary": "Frontier members like Shopify, Anthropic, and Google have committed to buying credits from the Vancouver startup. \n The post  Arca secures $84-million USD carbon removal deal for its first Québec project  first appeared on  BetaKit .",
    "audience": "General / mixed",
    "first_seen": "2026-06-25",
-   "last_seen": "2026-06-25",
+   "last_seen": "2026-12-17",
    "events": [
     {
      "date": "2026-06-25",
@@ -7182,6 +7182,14 @@
      "title": "Arca Raises $64 Million To Build AI-Native Wealth Management Platform",
      "link": "https://pulse2.com/arca-raises-64-million-to-build-ai-native-wealth-management-platform/",
      "source": "Pulse 2.0"
+    },
+    {
+     "date": "2026-12-17",
+     "amount": "$84",
+     "round": "",
+     "title": "Arca secures $84-million USD carbon removal deal for its first Québec project",
+     "link": "https://betakit.com/arca-secures-84-million-usd-carbon-removal-deal-for-its-first-quebec-project/",
+     "source": "BetaKit"
     }
    ]
   },
@@ -66990,6 +66998,390 @@
      "title": "TerraFerno raises $15.5-million seed round to advance geothermal tech",
      "link": "https://betakit.com/terraferno-raises-15-5-million-seed-round-to-advance-geothermal-tech/",
      "source": "BetaKit"
+    }
+   ]
+  },
+  "airfield-bio": {
+   "name": "Airfield Bio",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": true,
+   "stage": "emerging",
+   "summary": "Airfield Bio, a clinical-stage biotechnology company developing next-generation biologic therapies in immunology and inflammation, has emerged from stealth with an oversubscribed $285 million Series A financing. RA Capital Management and Forbion co-led the round. Jeito Capital pa",
+   "audience": "Healthcare providers & patients",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "amount": "$285 Million",
+     "round": "Series A",
+     "title": "Airfield Bio Raises $285 Million Series A To Advance COPD Bispecific Antibody",
+     "link": "https://pulse2.com/airfield-bio-raises-285-million-series-a-to-advance-copd-bispecific-antibody/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "perceptive-advisors": {
+   "name": "Perceptive Advisors",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Financial independence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Perceptive Advisors, a life sciences-focused investment firm, has closed its fifth flagship private credit vehicle, Perceptive Credit Opportunities Fund V. The fund and its parallel and feeder funds (collectively, PCOF V) secured more than $1.9 billion in total capital commitment",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "amount": "$1.9 Billion",
+     "round": "",
+     "title": "Perceptive Advisors Raises Over $1.9 Billion For Fifth Private Credit Fund",
+     "link": "https://pulse2.com/perceptive-advisors-raises-over-1-9-billion-for-fifth-private-credit-fund/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "advent": {
+   "name": "Advent",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Mobility & logistics",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Advent, a global private equity investor, has completed fundraising for Advent Mid-Market Private Equity, its first dedicated vehicle focused on smaller buyouts, with total commitments of $3.5 billion. The fund broadens Advent's private equity platform across the deal size spectr",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "amount": "$3.5 Billion",
+     "round": "",
+     "title": "Advent Raises $3.5 Billion For Its First Dedicated Mid-Market Fund",
+     "link": "https://pulse2.com/advent-raises-3-5-billion-for-its-first-dedicated-mid-market-fund/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "gracex": {
+   "name": "GraceX",
+   "country": "Italy",
+   "region": "Europe",
+   "category": "Security & trust",
+   "sector": "Enterprise SaaS",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "GraceX, a Rome-based startup building privacy-preserving memory and intelligence for enterprise AI, has emerged from stealth with a pre-seed round of over €7 million. The company closed €5.7 million oversubscribed, plus a €2 million extension at closing. \n The post  GraceX Raises",
+   "audience": "Enterprises",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "amount": "€7 Million",
+     "round": "Pre-Seed",
+     "title": "GraceX Raises Over €7 Million Pre-Seed To Build Private AI Memory For Enterprises",
+     "link": "https://pulse2.com/gracex-raises-over-e7-million-pre-seed-to-build-private-ai-memory-for-enterprises/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "solid": {
+   "name": "Solid",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Time freedom",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Solid, an AI-first company building autonomous AI agents that run end-to-end business operations, has announced a $6 million seed round. Glasswing Ventures and Runa Capital co-led the round, which included participation from angel investors at OpenAI, Nvidia and other leading AI ",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "amount": "$6 Million",
+     "round": "Seed",
+     "title": "Solid Raises $6 Million Seed Funding To Run Business Operations With Autonomous AI Agents",
+     "link": "https://pulse2.com/solid-raises-6-million-seed-funding/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "copper": {
+   "name": "Copper",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Mobility & logistics",
+   "sector": "Mobility / Logistics",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Copper, the builder of blockchain-based infrastructure for secure and efficient collateral mobility across capital markets, has secured new investment from existing and new investors as part of a funding round of up to $20 million. The money will support the next phase of its gro",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "amount": "$20 Million",
+     "round": "Growth",
+     "title": "Copper Raises Up To $20 Million To Expand U.S. Custody And ClearLoop Network",
+     "link": "https://pulse2.com/copper-raises-up-to-20-million-to-expand-u-s-custody-and-clearloop-network/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "vertical": {
+   "name": "Vertical",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Time freedom",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Vertical, the AI lab building the autonomous engineer, has emerged from stealth with $15 million in seed funding led by Founders Fund and Creandum. Gigascale Capital, Hedosophia, House Capital, Liquid 2 Ventures and Seven Stars also participated. \n The post  Vertical Raises $15 M",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "amount": "$15 Million",
+     "round": "Seed",
+     "title": "Vertical Raises $15 Million Seed To Build First End-To-End Autonomous Engineer",
+     "link": "https://pulse2.com/vertical-raises-15-million-seed-to-build-first-end-to-end-autonomous-engineer/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "plumber": {
+   "name": "Plumber",
+   "country": "USA",
+   "region": "North America",
+   "category": "Security & trust",
+   "sector": "Mobility / Logistics",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Plumber, a security startup building what it calls the zero-trust agent for code that changes, has raised a $2 million seed round led by OVNI Capital. It is the company's first equity financing. Plumber will split the money evenly between its US go-to-market and its product, and ",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "amount": "$2 Million",
+     "round": "Seed",
+     "title": "Plumber Raises $2 Million Seed To Secure CI/CD Pipelines Against Software Supply Chain Attacks",
+     "link": "https://pulse2.com/plumber-raises-2-million-seed/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "bean": {
+   "name": "Bean",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Health & longevity",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Bean, a virtual, insurance-covered obesity clinic built for children and teens, has raised an oversubscribed $15 million seed round led by Headline. SpringTide Ventures, Mother Ventures and others also participated. The round brings Bean's total funding to $17 million. \n The post",
+   "audience": "Healthcare providers & patients",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "amount": "$15 Million",
+     "round": "Seed",
+     "title": "Bean Raises $15 Million Seed To Expand Insurance-Covered Childhood Obesity Care",
+     "link": "https://pulse2.com/bean-raises-15-million-seed-round/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "karman-industries": {
+   "name": "Karman Industries",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Infrastructure & tools",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Karman Industries, the company building next-generation thermal and power infrastructure for AI data centers, has raised a $320 million Series B at a $1.6 billion post-money valuation. The round was co-led by Interlagos and Riot Ventures. \n The post  Karman Industries Raises $320",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "amount": "$320 Million",
+     "round": "Series B",
+     "title": "Karman Industries Raises $320 Million Series B At $1.6 Billion Valuation For Data Center Cooling",
+     "link": "https://pulse2.com/karman-industries-raises-320-million-series-b-at-1-6-billion-valuation-for-data-center-cooling/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "nordic-ai-startup": {
+   "name": "Nordic AI startup",
+   "country": "Denmark",
+   "region": "Europe",
+   "category": "Time freedom",
+   "sector": "Enterprise SaaS",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Nordic AI startup KIME has raised $6.2 million in a seed funding round led by Danish venture capital firm Seed Capital, with continued backing from PSV Tech and Nordic Makers, alongside new international angel investors, including King co-founder Riccardo Zacconi. The company dev",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "amount": "$6.2 million",
+     "round": "Seed",
+     "title": "Nordic AI startup lands $6.2 million seed to build marketing infrastructure for the agent economy",
+     "link": "https://arcticstartup.com/kime-raises-6-2m/",
+     "source": "ArcticStartup"
+    }
+   ]
+  },
+  "denmark-s-anorit-medical": {
+   "name": "Denmark’s Anorit Medical",
+   "country": "Denmark",
+   "region": "Europe",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Copenhagen-based medtech startup Anorit Medical has secured DKK 1.2 million (approximately €161,000) from four angel investors:  Marie-Louise Bjerg, Gitte Stausholm, Dorte Iben Toftegaard and Gudrid Mohr Bisgaard. The investment will help the company advance its automated ventila",
+   "audience": "Healthcare providers & patients",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "amount": "1.2 million",
+     "round": "Angel",
+     "title": "Denmark’s Anorit Medical secures funding to develop emergency ventilation technology",
+     "link": "https://arcticstartup.com/anorit-medical-raises-e161k/",
+     "source": "ArcticStartup"
+    }
+   ]
+  },
+  "nothing-joins-smartphone-price-hike-wave": {
+   "name": "Nothing Joins Smartphone Price Hike Wave",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Smartphone maker Nothing has increased prices of its Phone (4a) and Phone (4a) Pro models in India by ₹2,000 across…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "amount": "₹2,000",
+     "round": "",
+     "title": "Nothing Joins Smartphone Price Hike Wave, Raises Rates By ₹2,000",
+     "link": "https://inc42.com/buzz/nothing-joins-smartphone-price-hike-wave-raises-rates-by-%e2%82%b92000/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "drip-club": {
+   "name": "Drip Club",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Men’s fashion startup Drip Club has raised $9 Mn (about ₹83 Cr) in a seed funding round at a valuation…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "amount": "$9 Mn",
+     "round": "Seed",
+     "title": "Men’s Fashion Startup Drip Club Raises $9 Mn At $30 Mn Valuation",
+     "link": "https://inc42.com/buzz/mens-fashion-startup-drip-club-raises-9-mn-at-30-mn-valuation/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "artha-india-ventures": {
+   "name": "Artha India Ventures",
+   "country": "India",
+   "region": "Asia",
+   "category": "Life management",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Artha India Ventures (AIV), the family office of Ashok Kumar Damani, has closed its second early-stage venture fund, Artha Venture…",
+   "audience": "Consumers",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "amount": "₹619",
+     "round": "",
+     "title": "Artha India Ventures Closes Deeptech Focused Fund At ₹619 Cr",
+     "link": "https://inc42.com/buzz/artha-india-ventures-closes-deeptech-focused-fund-at-%e2%82%b9619-cr/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "jewelbox": {
+   "name": "Jewelbox",
+   "country": "India",
+   "region": "Asia",
+   "category": "Entrepreneurship",
+   "sector": "E-commerce / Retail",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "D2C lab-grown diamond jewellery brand Jewelbox has raised $3.9 Mn (about ₹35 Cr ) in a Series A funding round…",
+   "audience": "SMBs & merchants",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "amount": "$3.9 Mn",
+     "round": "Series A",
+     "title": "D2C Jewellery Brand Jewelbox Raises $3.9 Mn To Scale Store Network",
+     "link": "https://inc42.com/buzz/d2c-jewellery-brand-jewelbox-raises-3-9-mn-to-scale-store-network/",
+     "source": "Inc42"
     }
    ]
   }
