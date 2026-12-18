@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:12:34+00:00",
+ "updated": "2026-12-18T17:58:22+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -67382,6 +67382,318 @@
      "title": "D2C Jewellery Brand Jewelbox Raises $3.9 Mn To Scale Store Network",
      "link": "https://inc42.com/buzz/d2c-jewellery-brand-jewelbox-raises-3-9-mn-to-scale-store-network/",
      "source": "Inc42"
+    }
+   ]
+  },
+  "how-series-a-investor-permanent-capital-ventures-tells-wheth": {
+   "name": "How Series A Investor Permanent Capital Ventures Tells Wheth",
+   "country": "Unknown",
+   "region": "Global",
+   "category": "Professional excellence",
+   "sector": "Enterprise SaaS",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Crunchbase News spoke with Permanent Capital Ventures' founders about what it takes to sell to large companies, how they gauge whether an AI startup’s revenue will last and why they sometimes pass even when sales are soaring.",
+   "audience": "Enterprises",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "amount": "",
+     "round": "Series A",
+     "title": "How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick",
+     "link": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
+     "source": "Crunchbase News"
+    }
+   ]
+  },
+  "terramar-capital-advisors": {
+   "name": "TerraMar Capital Advisors",
+   "country": "USA",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "TerraMar Capital Advisors, a Los Angeles-based private equity firm providing capital solutions to middle-market businesses, has announced the final closing of TerraMar Capital Fund I with total limited partner capital commitments of $250 million. \n The post  TerraMar Capital Advi",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "amount": "$250 Million",
+     "round": "",
+     "title": "TerraMar Capital Advisors Raises $250 Million For Oversubscribed Debut Fund",
+     "link": "https://pulse2.com/terramar-capital-advisors-raises-250-million-for-oversubscribed-debut-fund/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "watch-point-capital": {
+   "name": "Watch Point Capital",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Security & trust",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Watch Point Capital, a Washington-based private equity firm focused on mission-critical national security and government technology businesses, has announced the first and final close of its inaugural fund, Watch Point Capital Fund I, with $687 million in total commitments. \n The",
+   "audience": "Government & public sector",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "amount": "$687 Million",
+     "round": "",
+     "title": "Watch Point Capital Closes $687 Million Debut Fund For National Security Technology",
+     "link": "https://pulse2.com/watch-point-capital-closes-687-million-debut-fund-for-national-security-technology/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "ufp-technologies": {
+   "name": "UFP Technologies",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "UFP Technologies, a contract development and manufacturing organization (CDMO) for medical devices, sterile packaging and other highly engineered custom products, has entered into a new $650 million senior secured credit facility. The financing consists of a $300 million revolvin",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "amount": "$650 Million",
+     "round": "",
+     "title": "UFP Technologies Secures $650 Million Credit Facility Led By Bank Of America To Fund Acquisitions",
+     "link": "https://pulse2.com/ufp-technologies-secures-650-million-credit-facility-led-by-bank-of-america-to-fund-acquisitions/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "fibrobiologics": {
+   "name": "FibroBiologics",
+   "country": "USA",
+   "region": "North America",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": true,
+   "stage": "unspecified",
+   "summary": "FibroBiologics, a Houston-based clinical-stage biotechnology company developing therapeutics and potential cures for chronic diseases using fibroblasts and fibroblast-derived materials, has raised $1.9 million. The company raised the funds over the past six days, ahead of interim",
+   "audience": "Healthcare providers & patients",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "amount": "$1.9 Million",
+     "round": "",
+     "title": "FibroBiologics Raises $1.9 Million Ahead Of Interim Diabetic Foot Ulcer Trial Data",
+     "link": "https://pulse2.com/fibrobiologics-raises-1-9-million-ahead-of-interim-diabetic-foot-ulcer-trial-data/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "j-f-lehman-company": {
+   "name": "J.F. Lehman & Company",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Climate & sustainability",
+   "sector": "SpaceTech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "J.F. Lehman & Company (JFLCO), an alternative asset manager focused exclusively on the aerospace, defense, government, maritime, environmental and infrastructure sectors, has raised approximately $4 billion for its latest private equity flagship fund, JFL Equity Investors VII and",
+   "audience": "Government & public sector",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "amount": "$4 Billion",
+     "round": "",
+     "title": "J.F. Lehman & Company Raises $4 Billion For Oversubscribed Fund VII",
+     "link": "https://pulse2.com/j-f-lehman-company-raises-4-billion-for-oversubscribed-fund-vii/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "icape": {
+   "name": "ICAPE",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Food & agriculture",
+   "sector": "FoodTech / AgTech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "ICAPE Group, a global technology distributor of printed circuit boards and custom electronic parts, has signed a new €71.6 million syndicated loan with a pool of seven banks. The financing includes a €35 million external growth facility and an additional €20 million uncommitted f",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "amount": "€71.6 Million",
+     "round": "Growth",
+     "title": "ICAPE Secures €71.6 Million Syndicated Loan From Crédit Agricole, BNP Paribas, And HSBC To Fund Acquisitions",
+     "link": "https://pulse2.com/icape-secures-e71-6-million-syndicated-loan-from-credit-agricole-bnp-paribas-and-hsbc-to-fund-acquisitions/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "paytm-s-first-games": {
+   "name": "Paytm’s First Games",
+   "country": "India",
+   "region": "Asia",
+   "category": "Entertainment & play",
+   "sector": "Gaming / Media",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Paytm’s gaming joint venture First Games Technology has secured a stay from the Allahabad High Court on a GST demand…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "amount": "₹704",
+     "round": "",
+     "title": "Paytm’s First Games Gets Interim Relief In ₹704 Cr GST Dispute",
+     "link": "https://inc42.com/buzz/paytms-first-games-gets-interim-relief-in-%e2%82%b9704-cr-gst-dispute/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "tuco-kids-in-talks-to": {
+   "name": "Tuco Kids In Talks To",
+   "country": "India",
+   "region": "Asia",
+   "category": "Entrepreneurship",
+   "sector": "E-commerce / Retail",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "D2C children’s personal care brand Tuco Kids is in talks to raise around $8 Mn (about ₹74 Cr) at a…",
+   "audience": "SMBs & merchants",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "amount": "$8 Mn",
+     "round": "",
+     "title": "Exclusive: D2C Brand Tuco Kids In Talks To Raise $8 Mn From Sorin Investments, Existing Investors",
+     "link": "https://inc42.com/buzz/tuco-kids-in-talks-to-raise-8-mn-at-inr-600-cr-valuation-sorin-investments-joins-round/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "prozo": {
+   "name": "Prozo",
+   "country": "India",
+   "region": "Asia",
+   "category": "Mobility & logistics",
+   "sector": "Mobility / Logistics",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Supply chain startup Prozo has raised ₹330 Cr (about $36 Mn) in a Series C funding round led by global…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "amount": "₹330",
+     "round": "Series C",
+     "title": "Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round",
+     "link": "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "blume-ventures-to": {
+   "name": "Blume Ventures To",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "VC firm Blume Ventures is set to close its fifth flagship fund, Fund V, at ₹2,400 Cr (about $260 Mn)…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "amount": "₹2,400",
+     "round": "",
+     "title": "Blume Ventures To Close Fifth Fund At ₹2,400 Cr To Back Deeptech, AI Startups",
+     "link": "https://inc42.com/buzz/blume-ventures-to-close-fifth-fund-at-%e2%82%b92400-cr-to-back-deeptech-ai-startups/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "sugar-fit": {
+   "name": "Sugar.fit",
+   "country": "India",
+   "region": "Asia",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Bengaluru-based healthtech startup Sugar.fit has raised $17 Mn (about ₹156.8 Cr) in a Series B funding round led by Bertelsmann…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "amount": "$17 Mn",
+     "round": "Series B",
+     "title": "Sugar.fit Raises $17 Mn From Bertelsmann To Expand Diabetes, Obesity Care",
+     "link": "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "clean-slate-clinic": {
+   "name": "Clean Slate Clinic",
+   "country": "Unknown",
+   "region": "Oceania",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Telehealth startup Clean Slate Clinic has raised a $9.3 million a Series A. Existing backer Giant Leap co-led the round, alongside European VC Rubio Impact Ventures and No Brand Holdings,...",
+   "audience": "Healthcare providers & patients",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "events": [
+    {
+     "date": "2026-12-17",
+     "amount": "$9.3 million",
+     "round": "Series A",
+     "title": "Alcohol detox startup Clean Slate Clinic lands $9.3 million Series A",
+     "link": "https://www.startupdaily.net/topic/funding/alcohol-detox-startup-clean-slate-clinic-lands-9-3-million-series-a/",
+     "source": "Startup Daily"
     }
    ]
   }
