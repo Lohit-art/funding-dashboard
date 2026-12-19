@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:58:22+00:00",
+ "updated": "2026-12-19T17:27:26+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -67694,6 +67694,126 @@
      "title": "Alcohol detox startup Clean Slate Clinic lands $9.3 million Series A",
      "link": "https://www.startupdaily.net/topic/funding/alcohol-detox-startup-clean-slate-clinic-lands-9-3-million-series-a/",
      "source": "Startup Daily"
+    }
+   ]
+  },
+  "biowings-therapeutics": {
+   "name": "Biowings Therapeutics",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Biowings Therapeutics, a biotechnology company developing medicines through AI protein engineering, has completed a seed financing of more than RMB 100 million (about $14.5 million). Qiming Venture Partners led the round, with participation from Oriza Holdings, 3E Bioventures, Me",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "amount": "100 Million",
+     "round": "Seed",
+     "title": "Biowings Therapeutics Raises Over RMB 100 Million (About $14.5 Million) Seed Round For AI Protein Engineering",
+     "link": "https://pulse2.com/biowings-therapeutics-raises-over-rmb-100-million-about-14-5-million-seed-round-for-ai-protein-engineering/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "third-harbor-partners": {
+   "name": "Third Harbor Partners",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Third Harbor Partners, an operationally focused middle-market private equity firm investing in industrials and business services companies, has announced the final close of its inaugural fund, Third Harbor Partners Fund I, together with its parallel investment entities. The fund ",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "amount": "$750 Million",
+     "round": "",
+     "title": "Third Harbor Partners Closes Oversubscribed Debut Fund At $750 Million Hard Cap",
+     "link": "https://pulse2.com/third-harbor-partners-closes-oversubscribed-debut-fund-at-750-million-hard-cap/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "arcline": {
+   "name": "Arcline",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Mobility & logistics",
+   "sector": "Enterprise SaaS",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Arcline Investment Management has closed a $670 million single-asset continuation vehicle for Kings III, a provider of emergency communication and remote monitoring solutions across North America. Affiliates of ICONIQ led the vehicle, which values Kings III at an enterprise value",
+   "audience": "Enterprises",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "amount": "$670 Million",
+     "round": "Growth",
+     "title": "Arcline Closes $670 Million ICONIQ-Led Continuation Vehicle For Kings III Emergency Communications",
+     "link": "https://pulse2.com/arcline-closes-670-million-iconiq-led-continuation-vehicle-for-kings-iii-emergency-communications/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "with-over-1-000-corporate-customers-simpleclub": {
+   "name": "With over 1,000 corporate customers, simpleclub",
+   "country": "Germany",
+   "region": "Europe",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "established",
+   "summary": "simpleclub, a German AI-powered platform for professional development, has received an additional €10 million in growth capital from Mayfair Equity Partners in order to accelerate AI product development and international expansion – particularly in the USA. This investment makes ",
+   "audience": "Enterprises",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "amount": "€10 million",
+     "round": "Growth",
+     "title": "With over 1,000 corporate customers, simpleclub secures €10 million to accelerate US expansion",
+     "link": "https://www.eu-startups.com/2026/12/with-over-1000-corporate-customers-simpleclub-secures-e10-million-to-accelerate-us-expansion/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "jacob-tsimerman-s-ai-safety-institute": {
+   "name": "Jacob Tsimerman’s AI safety institute",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": true,
+   "stage": "unspecified",
+   "summary": "Tsimerman left U of T this year to focus on the mathematical underpinnings of AI safety. \n The post  Jacob Tsimerman’s AI safety institute lands $50-million grant from Coefficient Giving  first appeared on  BetaKit .",
+   "audience": "Researchers & scientists",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "events": [
+    {
+     "date": "2026-12-18",
+     "amount": "$50",
+     "round": "Grant",
+     "title": "Jacob Tsimerman’s AI safety institute lands $50-million grant from Coefficient Giving",
+     "link": "https://betakit.com/jacob-tsimermans-ai-safety-institute-lands-50-million-grant-from-coefficient-giving/",
+     "source": "BetaKit"
     }
    ]
   }
