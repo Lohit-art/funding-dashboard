@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:27:26+00:00",
+ "updated": "2026-12-20T17:36:27+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -17905,11 +17905,11 @@
    "sector": "Enterprise SaaS",
    "is_ai": true,
    "research_based": false,
-   "stage": "unspecified",
-   "summary": "Seven academics from UC Berkeley founded Databricks in 2013 to commercialise Apache Spark, a data processing engine they…",
+   "stage": "established",
+   "summary": "Databricks has raised $4 billion in strategic funding at a $236 billion valuation. The company also said it crossed an $8 billion revenue run-rate during its fiscal third quarter, growing more than 70% year over year. \n The post  Databricks Raises $4 Billion At $236 Billion Valua",
    "audience": "Enterprises",
    "first_seen": "2026-07-20",
-   "last_seen": "2026-07-20",
+   "last_seen": "2026-12-20",
    "events": [
     {
      "date": "2026-07-20",
@@ -17918,6 +17918,14 @@
      "title": "Databricks raises at $188B as Coatue’s enterprise AI governance play outpaces the models underneath it",
      "link": "https://techfundingnews.com/databricks-raises-at-188b-as-coatues-enterprise-ai-governance-play-outpaces-the-models-underneath-it/",
      "source": "Tech Funding News"
+    },
+    {
+     "date": "2026-12-20",
+     "amount": "$4 Billion",
+     "round": "",
+     "title": "Databricks Raises $4 Billion At $236 Billion Valuation As Revenue Run-Rate Tops $8 Billion",
+     "link": "https://pulse2.com/databricks-raises-4-billion-at-236-billion-valuation-as-revenue-run-rate-tops-8-billion/",
+     "source": "Pulse 2.0"
     }
    ]
   },
@@ -67814,6 +67822,102 @@
      "title": "Jacob Tsimerman’s AI safety institute lands $50-million grant from Coefficient Giving",
      "link": "https://betakit.com/jacob-tsimermans-ai-safety-institute-lands-50-million-grant-from-coefficient-giving/",
      "source": "BetaKit"
+    }
+   ]
+  },
+  "crux": {
+   "name": "Crux",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Crux has announced a $100 million Series C round led by G2 Venture Partners (G2VP) and CalSTRS. The company says it will use the capital to modernize how clean and critical infrastructure is financed, so deals get done faster and at lower cost. \n The post  Crux Raises $100 Millio",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "events": [
+    {
+     "date": "2026-12-20",
+     "amount": "$100 Million",
+     "round": "Series C",
+     "title": "Crux Raises $100 Million Series C Led By G2VP And CalSTRS For Infrastructure Finance",
+     "link": "https://pulse2.com/crux-raises-100-million-series-c-led-by-g2vp-and-calstrs-for-infrastructure-finance/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "perplexity-revenue-grows-4-5x-as-burn-falls-47-at-35-billi": {
+   "name": "Perplexity Revenue Grows 4.5X As Burn Falls 47% At $35 Billi",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Perplexity's revenue is up 4.5X year over year, while its burn has fallen 47%, according to a year-end update from co-founder and CEO Aravind Srinivas. He also said gross margins are up 19 percentage points and that more than 50% of revenue is now usage-based. Srinivas said Perpl",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "events": [
+    {
+     "date": "2026-12-20",
+     "amount": "$35 Billion",
+     "round": "",
+     "title": "Perplexity Revenue Grows 4.5X As Burn Falls 47% At $35 Billion Valuation With NVIDIA Backing",
+     "link": "https://pulse2.com/perplexity-revenue-grows-4-5x-as-burn-falls-47-at-35-billion-valuation-with-nvidia-backing/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "trm-equity": {
+   "name": "TRM Equity",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Life management",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "TRM Equity, a Southfield, Michigan-based private equity firm focused on lower-middle-market control investments in special situations, has closed TRM Equity Fund III with $240 million in capital commitments. The fund was raised without a placement agent and closed in a single, fi",
+   "audience": "Consumers",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "amount": "$240 Million",
+     "round": "",
+     "title": "TRM Equity Raises $240 Million Fund III For Special Situations Investments In Industrials",
+     "link": "https://pulse2.com/trm-equity-raises-240-million-fund-iii-for-special-situations-investments-in-industrials/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "monzo": {
+   "name": "Monzo",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Monzo has announced a $500 million funding round that lifts its valuation by more than 60% to $9.4 billion. The digital bank now serves more than 17 million customers. It said the new capital will fund its expansion across Europe and its continued push in the UK. \n The post  Monz",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "events": [
+    {
+     "date": "2026-12-19",
+     "amount": "$500 Million",
+     "round": "",
+     "title": "Monzo Raises $500 Million At $9.4 Billion Valuation To Scale Across Europe And The UK",
+     "link": "https://pulse2.com/monzo-raises-500-million-at-9-4-billion-valuation-to-scale-across-europe-and-the-uk/",
+     "source": "Pulse 2.0"
     }
    ]
   }
