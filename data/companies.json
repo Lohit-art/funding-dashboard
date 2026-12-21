@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:36:27+00:00",
+ "updated": "2026-12-21T21:26:15+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -67918,6 +67918,318 @@
      "title": "Monzo Raises $500 Million At $9.4 Billion Valuation To Scale Across Europe And The UK",
      "link": "https://pulse2.com/monzo-raises-500-million-at-9-4-billion-valuation-to-scale-across-europe-and-the-uk/",
      "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "arkteran": {
+   "name": "Arkteran",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Security & trust",
+   "sector": "Cybersecurity",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Arkteran, the B2B travel technology group formerly known as Entravel Group, has rebranded and secured $19 million in growth investment to support its global expansion across connected travel and AI-led cybersecurity. Mayfair Equity Partners led the investment, with participation ",
+   "audience": "Enterprises",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "events": [
+    {
+     "date": "2026-12-21",
+     "amount": "$19 Million",
+     "round": "Growth",
+     "title": "Arkteran Secures $19 Million Growth Investment Led By Mayfair Equity Partners",
+     "link": "https://pulse2.com/arkteran-secures-19-million-growth-investment-led-by-mayfair-equity-partners/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "bluedot-impact-deploys-21-million-in-career-transition-gran": {
+   "name": "BlueDot Impact Deploys $21 Million In Career Transition Gran",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "HRTech",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "BlueDot Impact, a non-profit AI safety talent organization, is deploying $21 million through its Career Transition Grants and other grant programs to encourage and financially support talented people worldwide to switch careers into AI safety. The funding comes from Coefficient G",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "events": [
+    {
+     "date": "2026-12-21",
+     "amount": "$21 Million",
+     "round": "Grant",
+     "title": "BlueDot Impact Deploys $21 Million In Career Transition Grants For AI Safety Talent",
+     "link": "https://pulse2.com/bluedot-impact-deploys-21-million-in-career-transition-grants-for-ai-safety-talent/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "constrafor": {
+   "name": "Constrafor",
+   "country": "USA",
+   "region": "North America",
+   "category": "Financial independence",
+   "sector": "Fintech",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Constrafor, an AI-native construction ERP with integrated payments for subcontractors, has closed a senior secured credit facility with Revere Capital Management, a Dallas-based institutional private credit manager. The facility has an initial commitment of $25 million and may ex",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "events": [
+    {
+     "date": "2026-12-21",
+     "amount": "$100 Million",
+     "round": "",
+     "title": "Constrafor Secures Up To $100 Million Credit Facility From Revere Capital",
+     "link": "https://pulse2.com/constrafor-secures-up-to-100-million-credit-facility-from-revere-capital/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "atomic-industries": {
+   "name": "Atomic Industries",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "The Department of War's Office of Strategic Capital (OSC) has issued a conditional loan commitment of up to $1.125 billion to Atomic Industries. Atomic is a U.S.-based advanced manufacturer that designs and manufactures dual-use precision injection molds and produces injection-mo",
+   "audience": "Government & public sector",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "events": [
+    {
+     "date": "2026-12-21",
+     "amount": "$1.125 Billion",
+     "round": "",
+     "title": "Atomic Industries Secures Up To $1.125 Billion Conditional Loan From Department Of War",
+     "link": "https://pulse2.com/atomic-industries-secures-up-to-1-125-billion-conditional-loan-from-department-of-war/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "quantivly": {
+   "name": "Quantivly",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Quantivly, an AI-native radiology operations intelligence company, has raised a $7.5 million Series A financing led by Health Enterprise Partners (HEP). Nina Capital, One Way Ventures, InHealth Ventures, 25Madison, BoxOne Ventures, and Lair East Labs also participated. \n The post",
+   "audience": "Enterprises",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "events": [
+    {
+     "date": "2026-12-21",
+     "amount": "$7.5 Million",
+     "round": "Series A",
+     "title": "Quantivly Raises $7.5 Million Series A To Unlock Unused Medical Imaging Capacity",
+     "link": "https://pulse2.com/quantivly-raises-7-5-million-series-a-to-unlock-unused-medical-imaging-capacity/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "tmrw-sports": {
+   "name": "TMRW Sports",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Entertainment & play",
+   "sector": "Gaming / Media",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "TMRW Sports, a sports, media, and entertainment company, has closed a Series B funding round co-led by Bessemer Venture Partners and Dynasty Equity. The round values the company at $1.2 billion, more than double its valuation at the Series A in June 2024. \n The post  TMRW Sports ",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "events": [
+    {
+     "date": "2026-12-21",
+     "amount": "$1.2 Billion",
+     "round": "Series B",
+     "title": "TMRW Sports Raises Series B At $1.2 Billion Valuation To Build New Sports Leagues",
+     "link": "https://pulse2.com/tmrw-sports-raises-series-b-at-1-2-billion-valuation-to-build-new-sports-leagues/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "dalpha": {
+   "name": "DALPHA",
+   "country": "South Korea",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Enterprise SaaS",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "DALPHA, a Seoul-based enterprise AI startup, has raised $35 million in Series A funding. The company develops technology that predicts and simulates human responses to real-world decisions. The capital will accelerate the development of its Social World Models, a new class of AI ",
+   "audience": "Enterprises",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "events": [
+    {
+     "date": "2026-12-21",
+     "amount": "$35 Million",
+     "round": "Series A",
+     "title": "DALPHA Raises $35 Million Series A To Develop AI That Predicts Human Behavior",
+     "link": "https://pulse2.com/dalpha-raises-35-million-series-a-to-develop-ai-that-predicts-human-behavior/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "ckx": {
+   "name": "CKX",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Financial independence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "CKX Lands has signed purchase agreements with certain institutional and accredited investors to raise approximately $1.5 billion through a private placement. The company announced the deal with Jacobs Private Equity II, which is led by Brad Jacobs. \n The post  CKX Lands Signs $1.",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "events": [
+    {
+     "date": "2026-12-21",
+     "amount": "$1.5 Billion",
+     "round": "",
+     "title": "CKX Lands Signs $1.5 Billion Private Placement Alongside Brad Jacobs Investment",
+     "link": "https://pulse2.com/ckx-lands-signs-1-5-billion-private-placement-alongside-brad-jacobs-investment/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "desert-ant-labs": {
+   "name": "Desert Ant Labs",
+   "country": "Netherlands",
+   "region": "Europe",
+   "category": "Infrastructure & tools",
+   "sector": "Semiconductors",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Desert Ant Labs, the Dutch AI lab building an intelligence layer for personal devices, has raised €21 million in Seed funding in order to fund new model research, support for more chips and a larger team. The investment was co-led by Plural and Relentless. Additional investors in",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "events": [
+    {
+     "date": "2026-12-21",
+     "amount": "€21 million",
+     "round": "Seed",
+     "title": "Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre",
+     "link": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "sweden-s-teksic": {
+   "name": "Sweden’s TekSiC",
+   "country": "Unknown",
+   "region": "Europe",
+   "category": "Infrastructure & tools",
+   "sector": "DevTools / Cloud",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "TekSiC, a Linköping-based developer of silicon carbide (SiC) crystal growth systems and semi-insulating SiC wafers, has raised around €978.14k (SEK 11 million) in a follow-on investment. The round adds to a €1.42 million (SEK 16 million) first round led by Turbine Capital, bringi",
+   "audience": "Developers & data teams",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "events": [
+    {
+     "date": "2026-12-21",
+     "amount": "€978.14k",
+     "round": "Growth",
+     "title": "Sweden’s TekSiC raises €978.14k to build a European supply of semi-insulating SiC wafers",
+     "link": "https://www.eu-startups.com/2026/12/swedens-teksic-raises-e978-14k-to-build-a-european-supply-of-semi-insulating-sic-wafers/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "house-of-brands-kharesiya": {
+   "name": "House Of Brands Kharesiya",
+   "country": "India",
+   "region": "Asia",
+   "category": "Entrepreneurship",
+   "sector": "E-commerce / Retail",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "New Delhi-based house of brands Kharesiya Brands has raised ₹20 Cr (about $2.2 Mn) in its first institutional funding round,…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "events": [
+    {
+     "date": "2026-12-21",
+     "amount": "₹20",
+     "round": "",
+     "title": "House Of Brands Kharesiya Raises ₹20 Cr From FAAD, Nandan Capital",
+     "link": "https://inc42.com/buzz/house-of-brands-kharesiya-raises-%e2%82%b920-cr-from-faad-nandan-capital/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "yu-foods": {
+   "name": "Yu Foods",
+   "country": "India",
+   "region": "Asia",
+   "category": "Entrepreneurship",
+   "sector": "FoodTech / AgTech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "D2C instant food brand Yu Foods has raised almost $7 Mn (about ₹65 Cr) in fresh capital. As per sources,…",
+   "audience": "SMBs & merchants",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "events": [
+    {
+     "date": "2026-12-21",
+     "amount": "$7 Mn",
+     "round": "",
+     "title": "Yu Foods Raises $7 Mn From Capitar Ventures",
+     "link": "https://inc42.com/buzz/yu-foods-raises-7-mn-from-capitar-ventures/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "lymph-labs": {
+   "name": "Lymph Labs",
+   "country": "India",
+   "region": "Asia",
+   "category": "Learning & growth",
+   "sector": "EdTech",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "AI startup Lymph Labs has raised ₹38 Cr (about $4.1 Mn) from edtech major upGrad to build a platform that…",
+   "audience": "Healthcare providers & patients",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "events": [
+    {
+     "date": "2026-12-21",
+     "amount": "₹38",
+     "round": "",
+     "title": "Lymph Labs Raises ₹38 Cr From upGrad To Build AI Platform For Doctors",
+     "link": "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors/",
+     "source": "Inc42"
     }
    ]
   }
