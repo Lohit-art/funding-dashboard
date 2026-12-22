@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:26:15+00:00",
+ "updated": "2026-12-22T19:48:12+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -10159,13 +10159,13 @@
    "region": "Europe",
    "category": "Scientific discovery",
    "sector": "Deep Tech",
-   "is_ai": false,
+   "is_ai": true,
    "research_based": true,
    "stage": "established",
-   "summary": "This week, we tracked more than 55 tech funding deals worth over €1.6 billion and over 10 exits, M&A transactions, rumours, and related news stories across Europe.If email is more your thing, you ...",
+   "summary": "German DefenceTech unicorn Quantum Systems today announced the signing of the first closing of its Series D extension with additional capital to accelerate growth and development for their AI for unmanned systems – reaching a valuation of €10.2 billion ($11 billion). British vent",
    "audience": "Government & public sector",
    "first_seen": "2026-07-02",
-   "last_seen": "2026-07-03",
+   "last_seen": "2026-12-22",
    "events": [
     {
      "date": "2026-07-02",
@@ -10198,6 +10198,14 @@
      "title": "Quantum Systems raises $1.2B, IQM becomes first European quantum company on major US exchange, and European startup funding in June",
      "link": "https://tech.eu/2026/07/03/quantum-systems-raises-1-2b-iqm-becomes-first-european-quantum-company-on-major-us-exchange-and-european-startup-funding-in-june/",
      "source": "Tech.eu"
+    },
+    {
+     "date": "2026-12-22",
+     "amount": "€10 billion",
+     "round": "Series D",
+     "title": "Quantum Systems raises additional Series D capital with €10 billion valuation to become Germany’s fourth ‘decacorn’",
+     "link": "https://www.eu-startups.com/2026/12/quantum-systems-raises-additional-series-d-capital-with-e10-billion-valuation-to-become-germanys-fourth-decacorn/",
+     "source": "EU-Startups"
     }
    ]
   },
@@ -68230,6 +68238,390 @@
      "title": "Lymph Labs Raises ₹38 Cr From upGrad To Build AI Platform For Doctors",
      "link": "https://inc42.com/buzz/lymph-labs-raises-%e2%82%b938-cr-from-upgrad-to-build-ai-platform-for-doctors/",
      "source": "Inc42"
+    }
+   ]
+  },
+  "tractian": {
+   "name": "Tractian",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Entrepreneurship",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Tractian has secured an additional investment from Qatar Investment Authority in its Series D round at a $1.4 billion valuation. The extension brings sovereign institutional capital onto the industrial AI company's cap table as demand grows to protect mission-critical machinery a",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "events": [
+    {
+     "date": "2026-12-22",
+     "amount": "$1.4 Billion",
+     "round": "Series D",
+     "title": "Tractian Secures Additional Investment From Qatar Investment Authority In $1.4 Billion Series D",
+     "link": "https://pulse2.com/tractian-secures-additional-investment-from-qatar-investment-authority-in-1-4-billion-series-d/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "micropure-genomics": {
+   "name": "MicroPure Genomics",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Health & longevity",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "MicroPure Genomics has closed an oversubscribed $1 million private financing round to advance the commercialization of its automated sample preparation platform. The round included life sciences industry executives and angel investors. The San Diego-based life sciences technology",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "events": [
+    {
+     "date": "2026-12-22",
+     "amount": "$1 Million",
+     "round": "Angel",
+     "title": "MicroPure Genomics Raises $1 Million To Commercialize Automated Genomic Sample Preparation",
+     "link": "https://pulse2.com/micropure-genomics-raises-1-million-to-commercialize-automated-genomic-sample-preparation/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "variational-partners-with-circle-in-300-million-commitment": {
+   "name": "Variational Partners With Circle In $300 Million Commitment ",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "E-commerce / Retail",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Variational Research is entering a strategic partnership with Circle to bring retail and institutional derivatives trading to Arc, an open Layer 1 blockchain developed by Circle. Circle is committing $300 million to the partnership, including a $100 million investment in Variatio",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "events": [
+    {
+     "date": "2026-12-22",
+     "amount": "$300 Million",
+     "round": "Series B",
+     "title": "Variational Partners With Circle In $300 Million Commitment To Bring Derivatives Trading To Arc",
+     "link": "https://pulse2.com/variational-partners-with-circle-in-300-million-commitment-to-bring-derivatives-trading-to-arc/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "asylon-robotics": {
+   "name": "Asylon Robotics",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Mobility & logistics",
+   "sector": "Robotics",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Asylon Robotics has secured over $30 million in follow-on funding to bring robotic visual inspection to additional U.S. Air Force aircraft and locations, as well as U.S. Navy vessels, including warships. The funding follows the company's first fully automated air and ground gener",
+   "audience": "Government & public sector",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "events": [
+    {
+     "date": "2026-12-22",
+     "amount": "$30 Million",
+     "round": "",
+     "title": "Asylon Robotics Secures Over $30 Million To Bring Robotic Inspection To Air Force And Navy",
+     "link": "https://pulse2.com/asylon-robotics-secures-over-30-million-to-bring-robotic-inspection-to-air-force-and-navy/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "unifi": {
+   "name": "UNIFI",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Climate & sustainability",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "UNIFI, the maker of REPREVE recycled fibers, has entered into a new five-year, $80 million senior secured asset-based revolving credit facility with The Huntington National Bank as sole lender. Proceeds were applied to refinance UNIFI's existing debt and will also be available fo",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "events": [
+    {
+     "date": "2026-12-22",
+     "amount": "$80 Million",
+     "round": "Debt",
+     "title": "UNIFI Secures $80 Million Asset-Based Credit Facility From Huntington",
+     "link": "https://pulse2.com/unifi-secures-80-million-asset-based-credit-facility-from-huntington/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "petrichor": {
+   "name": "Petrichor",
+   "country": "Unknown",
+   "region": "Europe",
+   "category": "Life management",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Belgrade-based startup Petrichor, a unified AI revenue memory startup, has raised €2.6 million to build the memory layer for revenue – in what is reportedly the largest pre-Seed round in the Western Balkans. The round was co-led by LAUNCHub Ventures and Day One Capital. “Every co",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "events": [
+    {
+     "date": "2026-12-22",
+     "amount": "€2.6 million",
+     "round": "Pre-Seed",
+     "title": "AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round",
+     "link": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "sap-looks-to-acquire-french-ai-scaleup-pigment-following-its": {
+   "name": "SAP looks to acquire French AI scaleup Pigment following its",
+   "country": "France",
+   "region": "Europe",
+   "category": "Time freedom",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Pigment, the French business forecasting platform, has today announced that they have entered exclusive discussions with German multinational software company SAP regarding their acquisition. This follows Pigment’s €233 million ($250 million) Series E round, led by the Scaleup Eu",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "events": [
+    {
+     "date": "2026-12-22",
+     "amount": "€233 million",
+     "round": "Series E",
+     "title": "SAP looks to acquire French AI scaleup Pigment following its €233 million Series E",
+     "link": "https://www.eu-startups.com/2026/12/sap-looks-to-acquire-french-ai-scaleup-pigment-following-its-e233-million-series-e/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "lord-of-the-rings-inspired-earendil": {
+   "name": "Lord of the Rings-inspired Earendil",
+   "country": "Austria",
+   "region": "Europe",
+   "category": "Time freedom",
+   "sector": "DevTools / Cloud",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Earendil, an Austrian startup building a Pi open-source software that enables AI agents to carry out complex tasks, has raised €23 million ($25 million) in Seed funding as well as launched Pi Roam; their open source OS for building, running and sharing agentic applications. The r",
+   "audience": "Developers & data teams",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "events": [
+    {
+     "date": "2026-12-22",
+     "amount": "€23 million",
+     "round": "Seed",
+     "title": "Lord of the Rings-inspired Earendil raises €23 million for open-source AI agents",
+     "link": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "oasys-now": {
+   "name": "OASYS NOW",
+   "country": "Unknown",
+   "region": "Europe",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "OASYS NOW, a Delft-based health data intelligence company that helps hospitals draw insights from patient records without directly identifiable data leaving the building, has raised €3 million in a Seed round. The round was led by Royalis Investments and InnovationQuarter Capital",
+   "audience": "Healthcare providers & patients",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "events": [
+    {
+     "date": "2026-12-22",
+     "amount": "€3 million",
+     "round": "Seed",
+     "title": "Delft-based OASYS NOW raises €3 million to help hospitals unlock patient data without sharing identities",
+     "link": "https://www.eu-startups.com/2026/12/delft-based-oasys-now-raises-e3-million-to-help-hospitals-unlock-patient-data-without-sharing-identities/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "stockholm-s-cytacoat": {
+   "name": "Stockholm’s CytaCoat",
+   "country": "Sweden",
+   "region": "Europe",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "CytaCoat, a Stockholm-based MedTech company developing anti-fouling and anti-biofilm surface coatings for medical devices, has raised around €6.23 million (SEK 70 million) in an oversubscribed financing round. According to the company’s announcement, the round drew strong demand ",
+   "audience": "Healthcare providers & patients",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "events": [
+    {
+     "date": "2026-12-22",
+     "amount": "€6.23 million",
+     "round": "",
+     "title": "Stockholm’s CytaCoat raises €6.23 million to tackle device-related hospital infections with anti-biofilm coatings",
+     "link": "https://www.eu-startups.com/2026/12/stockholms-cytacoat-raises-e6-23-million-to-tackle-device-related-hospital-infections-with-anti-biofilm-coatings/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "metafin": {
+   "name": "Metafin",
+   "country": "India",
+   "region": "Asia",
+   "category": "Climate & sustainability",
+   "sector": "Fintech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Cleantech-focused non-banking finance company (NBFC) Metafin has raised ₹150 Cr ($16.2 Mn) in its Series B funding round led by…",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "events": [
+    {
+     "date": "2026-12-22",
+     "amount": "₹150",
+     "round": "Series B",
+     "title": "Metafin Nets ₹150 Cr From Lightrock To Expand Rural Solar Financing",
+     "link": "https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "triton-investment-advisors": {
+   "name": "Triton Investment Advisors",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Venture capital (VC) firm Triton Investment Advisors has closed its second fund at ₹275 Cr, exceeding its target corpus of…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "events": [
+    {
+     "date": "2026-12-22",
+     "amount": "₹275",
+     "round": "",
+     "title": "Triton Investment Advisors Closes Second Fund At ₹275 Cr",
+     "link": "https://inc42.com/buzz/triton-investment-advisors-closes-second-fund-at-%e2%82%b9275-cr/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "update-exclusive-traya": {
+   "name": "[Update] Exclusive: Traya",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Update | December 22, 2026, 12:10 IST Haircare startup Traya has raised ₹500 Cr in its Series C round from…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "events": [
+    {
+     "date": "2026-12-22",
+     "amount": "₹500",
+     "round": "Series C",
+     "title": "[Update] Exclusive: Traya Raises ₹500 Cr From Verlinvest",
+     "link": "https://inc42.com/buzz/update-exclusive-traya-raises-%e2%82%b9500-cr-from-verlinvest/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "acko": {
+   "name": "Acko",
+   "country": "India",
+   "region": "Asia",
+   "category": "Financial independence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "IPO-bound insurance company Acko raised ₹550 Cr through a rights issue earlier this year, with existing investor General Atlantic contributing…",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "events": [
+    {
+     "date": "2026-12-22",
+     "amount": "₹550",
+     "round": "",
+     "title": "Acko Raised ₹550 Cr Ahead Of DRHP Filing, General Atlantic Invested ₹285 Cr",
+     "link": "https://inc42.com/buzz/acko-raised-%e2%82%b9550-cr-ahead-of-drhp-filing-general-atlantic-invested-%e2%82%b9285-cr/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "amazon-backed-acko-files-drhp-for-1-250-cr-fresh-issue": {
+   "name": "Amazon-Backed Acko Files DRHP For ₹1,250 Cr Fresh Issue",
+   "country": "India",
+   "region": "Asia",
+   "category": "Financial independence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Insurance company Acko has filed its DRHP with SEBI to raise up to ₹1,250 Cr through a fresh issue of…",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "events": [
+    {
+     "date": "2026-12-22",
+     "amount": "₹1,250",
+     "round": "",
+     "title": "Amazon-Backed Acko Files DRHP For ₹1,250 Cr Fresh Issue",
+     "link": "https://inc42.com/buzz/amazon-backed-acko-files-drhp-for-%e2%82%b91250-cr-fresh-issue/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "monash-diabetes-spinout": {
+   "name": "Monash diabetes spinout",
+   "country": "Unknown",
+   "region": "Oceania",
+   "category": "Food & agriculture",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": true,
+   "stage": "new",
+   "summary": "Diabetes startup Lorikeet grabs $2m to make muscles soak up mealtime glucose and cut insulin reliance for type 1 diabetics.",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "events": [
+    {
+     "date": "2026-12-22",
+     "amount": "$2 million",
+     "round": "Seed",
+     "title": "Monash diabetes spinout scores $2 million seed round to tackle blood sugar spikes",
+     "link": "https://www.startupdaily.net/topic/funding/monash-diabetes-spinout-scores-2-million-seed-round-to-tackle-blood-sugar-spikes/",
+     "source": "Startup Daily"
     }
    ]
   }
