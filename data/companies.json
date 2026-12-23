@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:48:12+00:00",
+ "updated": "2026-12-23T19:27:18+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -67691,17 +67691,17 @@
   },
   "clean-slate-clinic": {
    "name": "Clean Slate Clinic",
-   "country": "Unknown",
+   "country": "Australia",
    "region": "Oceania",
    "category": "Health & longevity",
    "sector": "HealthTech / Bio",
    "is_ai": false,
    "research_based": false,
    "stage": "emerging",
-   "summary": "Telehealth startup Clean Slate Clinic has raised a $9.3 million a Series A. Existing backer Giant Leap co-led the round, alongside European VC Rubio Impact Ventures and No Brand Holdings,...",
+   "summary": "Clean Slate Clinic, a doctor-led provider of at-home alcohol withdrawal and recovery treatment, has raised a £4.8 million Series A round led by Giant Leap, Rubio Impact Ventures, and No Brand Holdings. Scale Investors, the Snow Foundation, Australian Medical Angels, and M8 Ventur",
    "audience": "Healthcare providers & patients",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-23",
    "events": [
     {
      "date": "2026-12-17",
@@ -67710,6 +67710,14 @@
      "title": "Alcohol detox startup Clean Slate Clinic lands $9.3 million Series A",
      "link": "https://www.startupdaily.net/topic/funding/alcohol-detox-startup-clean-slate-clinic-lands-9-3-million-series-a/",
      "source": "Startup Daily"
+    },
+    {
+     "date": "2026-12-23",
+     "amount": "£4.8 Million",
+     "round": "Series A",
+     "title": "Clean Slate Clinic Raises £4.8 Million Series A For At-Home Alcohol Detox",
+     "link": "https://pulse2.com/clean-slate-clinic-raises-4-8-million-series-a-for-at-home-alcohol-detox/",
+     "source": "Pulse 2.0"
     }
    ]
   },
@@ -68130,10 +68138,10 @@
    "is_ai": true,
    "research_based": false,
    "stage": "new",
-   "summary": "Desert Ant Labs, the Dutch AI lab building an intelligence layer for personal devices, has raised €21 million in Seed funding in order to fund new model research, support for more chips and a larger team. The investment was co-led by Plural and Relentless. Additional investors in",
+   "summary": "Desert Ant Labs has raised a €21 million seed round co-led by Plural and Relentless to build specialized AI models that run on phones, laptops, and other hardware people already own. Sten Tamkivi of Plural and Mapbox founder Eric Gundersen of Relentless co-led the oversubscribed ",
    "audience": "General / mixed",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-23",
    "events": [
     {
      "date": "2026-12-21",
@@ -68142,6 +68150,14 @@
      "title": "Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre",
      "link": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
      "source": "EU-Startups"
+    },
+    {
+     "date": "2026-12-23",
+     "amount": "€21 Million",
+     "round": "Seed",
+     "title": "Desert Ant Labs Raises €21 Million Seed Round To Build On-Device AI Models",
+     "link": "https://pulse2.com/desert-ant-labs-raises-e21-million-seed-round-to-build-on-device-ai-models/",
+     "source": "Pulse 2.0"
     }
    ]
   },
@@ -68622,6 +68638,294 @@
      "title": "Monash diabetes spinout scores $2 million seed round to tackle blood sugar spikes",
      "link": "https://www.startupdaily.net/topic/funding/monash-diabetes-spinout-scores-2-million-seed-round-to-tackle-blood-sugar-spikes/",
      "source": "Startup Daily"
+    }
+   ]
+  },
+  "aip-capital": {
+   "name": "AIP Capital",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Financial independence",
+   "sector": "Fintech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "AIP Capital has closed an $88 million standalone Pre-Delivery Payment financing facility for JetSMART, an ultra-low-cost carrier with domestic operations in Chile, Argentina, Peru, and Colombia. The facility finances pre-delivery payments on new Airbus A320neo and A321neo aircraf",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "events": [
+    {
+     "date": "2026-12-23",
+     "amount": "$88 Million",
+     "round": "",
+     "title": "AIP Capital Closes $88 Million Pre-Delivery Payment Facility For JetSMART",
+     "link": "https://pulse2.com/aip-capital-closes-88-million-pre-delivery-payment-facility-for-jetsmart/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "pickle": {
+   "name": "Pickle",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Pickle, a Y Combinator Winter 2025 company, has raised $73 million to build a personal AI agent that completes tasks for users. According to Y Combinator, the company has done this with a team of just six people. Rather than only answering questions, the agent navigates websites ",
+   "audience": "SMBs & merchants",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "events": [
+    {
+     "date": "2026-12-23",
+     "amount": "$73 Million",
+     "round": "",
+     "title": "Pickle Raises $73 Million For Personal AI Agent That Completes Tasks Online",
+     "link": "https://pulse2.com/pickle-raises-73-million-for-personal-ai-agent-that-completes-tasks-online/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "hemlo-mining-refinances-with-250-million-revolving-credit-f": {
+   "name": "Hemlo Mining Refinances With $250 Million Revolving Credit F",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Financial independence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Hemlo Mining has refinanced its existing senior secured credit facilities with a new $250 million revolving credit facility. The refinancing raises the company's revolving credit capacity from $100 million to $250 million, eliminates the separate term loan facility, and extends t",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "events": [
+    {
+     "date": "2026-12-23",
+     "amount": "$250 Million",
+     "round": "",
+     "title": "Hemlo Mining Refinances With $250 Million Revolving Credit Facility Led By Scotiabank",
+     "link": "https://pulse2.com/hemlo-mining-refinances-with-250-million-revolving-credit-facility-led-by-scotiabank/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "quantum-systems-reaches-11-billion-valuation-in-series-d-ex": {
+   "name": "Quantum Systems Reaches $11 Billion Valuation In Series D Ex",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Scientific discovery",
+   "sector": "Deep Tech",
+   "is_ai": false,
+   "research_based": true,
+   "stage": "established",
+   "summary": "Quantum Systems has signed the first closing of its Series D extension at a valuation of $11 billion. The Germany-based company said the extension was driven by strong inbound demand from both new investors and existing shareholders. The final closing is scheduled for early Q1 20",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "events": [
+    {
+     "date": "2026-12-23",
+     "amount": "$11 Billion",
+     "round": "Series D",
+     "title": "Quantum Systems Reaches $11 Billion Valuation In Series D Extension First Close",
+     "link": "https://pulse2.com/quantum-systems-reaches-11-billion-valuation-in-series-d-extension-first-close/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "northwind-group-provides-77-5-million-loan-for-146-biscayne": {
+   "name": "Northwind Group Provides $77.5 Million Loan For 146 Biscayne",
+   "country": "USA",
+   "region": "North America",
+   "category": "Financial independence",
+   "sector": "PropTech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Northwind Group, a Manhattan-based real estate private equity firm and debt fund manager, has closed a $77.5 million first mortgage predevelopment loan for 146 Biscayne, an approximately 25,000-square-foot waterfront site in Downtown Miami with frontage on Bayfront Park and Bisca",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "events": [
+    {
+     "date": "2026-12-23",
+     "amount": "$77.5 Million",
+     "round": "Debt",
+     "title": "Northwind Group Provides $77.5 Million Loan For 146 Biscayne Tower In Downtown Miami",
+     "link": "https://pulse2.com/northwind-group-provides-77-5-million-loan-for-146-biscayne-tower-in-downtown-miami/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "apkudo": {
+   "name": "Apkudo",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Apkudo, the Device Passport platform company for the connected device ecosystem, has announced $105 million in new financing. The round was anchored by Mitsubishi UFJ Financial Group (MUFG) and by Grotech Ventures and some of its major limited partners, with participation from Ha",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "events": [
+    {
+     "date": "2026-12-23",
+     "amount": "$105 Million",
+     "round": "Growth",
+     "title": "Apkudo Raises $105 Million To Scale Device Passport Platform And AI Capabilities",
+     "link": "https://pulse2.com/apkudo-raises-105-million-to-scale-device-passport-platform-and-ai-capabilities/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "catalonia-backs-qilimanjaro-quantum-tech-with-4-5-million-a": {
+   "name": "Catalonia backs Qilimanjaro Quantum Tech with €4.5 million a",
+   "country": "Spain",
+   "region": "Europe",
+   "category": "Scientific discovery",
+   "sector": "Deep Tech",
+   "is_ai": false,
+   "research_based": true,
+   "stage": "emerging",
+   "summary": "Barcelona-based DeepTech startup Qilimanjaro Quantum Tech, which develops full-stack quantum computing systems, is set to receive further public backing after the Government of Catalonia authorised the conversion of a €4.5 million participatory loan into equity through its indust",
+   "audience": "Government & public sector",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "events": [
+    {
+     "date": "2026-12-23",
+     "amount": "€4.5 million",
+     "round": "Series A",
+     "title": "Catalonia backs Qilimanjaro Quantum Tech with €4.5 million as Spain builds domestic quantum capabilities",
+     "link": "https://www.eu-startups.com/2026/12/catalonia-backs-qilimanjaro-quantum-tech-with-e4-5-million-as-spain-builds-domestic-quantum-capabilities/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "bionic-hand-developer-bionit-labs": {
+   "name": "Bionic hand developer BionIT Labs",
+   "country": "Unknown",
+   "region": "Europe",
+   "category": "Health & longevity",
+   "sector": "Robotics",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Soleto-based BionIT Labs, a MedTech startup developing bionic hands for people with upper limb differences, has raised €6.7 million through a convertible instrument (SAFE) as part of its Series A round to expand into robotics, develop next-generation prosthetics and accelerate it",
+   "audience": "Developers & data teams",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "events": [
+    {
+     "date": "2026-12-23",
+     "amount": "€6.7 million",
+     "round": "Series A",
+     "title": "Bionic hand developer BionIT Labs raises €6.7 million to bring its technology to humanoid robots",
+     "link": "https://www.eu-startups.com/2026/12/bionic-hand-developer-bionit-labs-raises-e6-7-million-to-bring-its-technology-to-humanoid-robots/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "sweden-s-einride": {
+   "name": "Sweden’s Einride",
+   "country": "Sweden",
+   "region": "Europe",
+   "category": "Mobility & logistics",
+   "sector": "Mobility / Logistics",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Einride, a Stockholm-based company developing electric and autonomous freight technology, has raised more than €18.72 million ($20 million). The raise comes in the form of a non-dilutive financing deal tied to a new customer contract, but the company did not name the financing pr",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "events": [
+    {
+     "date": "2026-12-23",
+     "amount": "€18.72 million",
+     "round": "",
+     "title": "Sweden’s Einride secures over €18.72 million in non-dilutive financing backed by a new customer contract",
+     "link": "https://www.eu-startups.com/2026/12/swedens-einride-secures-over-e18-72-million-in-non-dilutive-financing-backed-by-a-new-customer-contract/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "bounce": {
+   "name": "Bounce",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Electric two-wheeler startup Bounce has raised $27 Mn (around ₹243 Cr) in an equity funding round led by Belgium-based investment…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "events": [
+    {
+     "date": "2026-12-23",
+     "amount": "$27 Mn",
+     "round": "",
+     "title": "Bounce Raises $27 Mn Led By Sofina, Eicher Motors Joins As Strategic Investor",
+     "link": "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "hocco": {
+   "name": "HOCCO",
+   "country": "India",
+   "region": "Asia",
+   "category": "Entrepreneurship",
+   "sector": "E-commerce / Retail",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Ice cream business HOCCO has secured ₹460 Cr ($49.5 Mn) from global investment giant Sofina to expand its manufacturing capacity…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "events": [
+    {
+     "date": "2026-12-23",
+     "amount": "₹460",
+     "round": "",
+     "title": "Ice Cream Brand HOCCO Bags ₹460 Cr To Expand Pan-India",
+     "link": "https://inc42.com/buzz/ice-cream-brand-hocco-bags-%e2%82%b9460-cr-to-expand-pan-india/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "edmonton-housing-tech-company": {
+   "name": "Edmonton housing tech company",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "PropTech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Levven Electronics builds wireless lighting and electrical control systems that reduce labour costs and material requirements. \n The post  Edmonton housing tech company raises $6.5 million Series A round  first appeared on  BetaKit .",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "events": [
+    {
+     "date": "2026-12-23",
+     "amount": "$6.5 million",
+     "round": "Series A",
+     "title": "Edmonton housing tech company raises $6.5 million Series A round",
+     "link": "https://betakit.com/edmonton-housing-tech-company-raises-6-5-million-series-a/",
+     "source": "BetaKit"
     }
    ]
   }
