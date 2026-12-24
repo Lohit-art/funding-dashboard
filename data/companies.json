@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:27:18+00:00",
+ "updated": "2026-12-24T19:22:57+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -38650,10 +38650,10 @@
    "is_ai": true,
    "research_based": true,
    "stage": "new",
-   "summary": "Stockholm-based AI startup Pixel Systems has raised $3.1 million in a seed round led by Unconventional Ventures, at a pre-money valuation of approximately $21 million. The company develops digital forensics technology to detect AI-generated and manipulated digital content. Its pl",
+   "summary": "Swedish climate tech startup Afterwind has secured three commercial partnerships with global glass-fibre manufacturers, representing more than €750,000 in contracted revenue and an annual volume of 1,500 tonnes. Afterwind develops processes to recover materials from decommissione",
    "audience": "Researchers & scientists",
    "first_seen": "2026-09-15",
-   "last_seen": "2026-11-02",
+   "last_seen": "2026-12-24",
    "events": [
     {
      "date": "2026-09-15",
@@ -38685,6 +38685,14 @@
      "round": "Seed",
      "title": "Swedish startup raises $3.1 million seed to verify AI-generated and manipulated content",
      "link": "https://arcticstartup.com/pixel-systems-raises-3-1-million-seed/",
+     "source": "ArcticStartup"
+    },
+    {
+     "date": "2026-12-24",
+     "amount": "€750,000",
+     "round": "",
+     "title": "Swedish startup secures €750,000+ in commercial partnerships to recycle wind turbine blades",
+     "link": "https://arcticstartup.com/afterwind-secures-e750000-in-commercial-partnerships/",
      "source": "ArcticStartup"
     }
    ]
@@ -68926,6 +68934,150 @@
      "title": "Edmonton housing tech company raises $6.5 million Series A round",
      "link": "https://betakit.com/edmonton-housing-tech-company-raises-6-5-million-series-a/",
      "source": "BetaKit"
+    }
+   ]
+  },
+  "whitefiber": {
+   "name": "WhiteFiber",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Financial independence",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "established",
+   "summary": "WhiteFiber has received $200 million in initial term loan funding for its NC-1 data center in Madison, North Carolina. The loan went to Enovum NC-1 Bidco, an indirect wholly owned subsidiary of WhiteFiber, and was led by Stonepeak Credit, with participation from two other institu",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "events": [
+    {
+     "date": "2026-12-24",
+     "amount": "$200 Million",
+     "round": "",
+     "title": "WhiteFiber Secures $200 Million Initial Term Loan Led By Stonepeak Credit For NC-1 Data Center",
+     "link": "https://pulse2.com/whitefiber-secures-200-million-initial-term-loan-led-by-stonepeak-credit-for-nc-1-data-center/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "ziegler": {
+   "name": "Ziegler",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Learning & growth",
+   "sector": "EdTech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Ziegler has closed the Forefront Living Obligated Group's $152.52 million Series 2026 financing. It consists of $86.02 million of Series 2026A fixed rate bonds and a $66.5 million Series 2026B tax-exempt draw-down loan placed directly with an affiliate of First Horizon Bank. The ",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "events": [
+    {
+     "date": "2026-12-24",
+     "amount": "$152.52 Million",
+     "round": "",
+     "title": "Ziegler Closes $152.52 Million Series 2026 Financing For Forefront Living",
+     "link": "https://pulse2.com/ziegler-closes-152-52-million-series-2026-financing-for-forefront-living/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "finnish-communications-startup-lyyli-ai": {
+   "name": "Finnish communications startup Lyyli AI",
+   "country": "Finland",
+   "region": "Europe",
+   "category": "Connection & community",
+   "sector": "Gaming / Media",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Finnish communications technology startup Lyyli AI has raised €160,000 in pre-seed funding in a round led by Gorilla Capital, with continued participation from existing investors South Savo Growth Fund, managed by Redstone, and Expion Oy. Founded in Mikkeli in 2025, the company d",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "events": [
+    {
+     "date": "2026-12-24",
+     "amount": "€160,000",
+     "round": "Pre-Seed",
+     "title": "Finnish communications startup Lyyli AI raises pre-seed funding to grow sales",
+     "link": "https://arcticstartup.com/lyyli-ai-raises-e160k-pre-seed/",
+     "source": "ArcticStartup"
+    }
+   ]
+  },
+  "zouk": {
+   "name": "Zouk",
+   "country": "India",
+   "region": "Asia",
+   "category": "Entrepreneurship",
+   "sector": "E-commerce / Retail",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Vegan bags and lifestyle brand Zouk has raised ₹135 Cr ($14.5 Mn) in a Series C funding round led by…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "events": [
+    {
+     "date": "2026-12-24",
+     "amount": "₹135",
+     "round": "Series C",
+     "title": "Zouk Raises ₹135 Cr To Expand Offline Presence",
+     "link": "https://inc42.com/buzz/zouk-raises-%e2%82%b9135-cr-to-expand-offline-presence/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "precision-engineering-startup-five-lasercut": {
+   "name": "Precision Engineering Startup Five Lasercut",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Five Lasercut, a machinery parts manufacturing startup, has raised ₹20 Cr ($2.2 Mn) in a funding round led by Negen…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "events": [
+    {
+     "date": "2026-12-24",
+     "amount": "₹20",
+     "round": "",
+     "title": "Precision Engineering Startup Five Lasercut Bags ₹20 Cr To Bolster Manufacturing",
+     "link": "https://inc42.com/buzz/precision-engineering-startup-five-lasercut-bags-%e2%82%b920-cr-to-bolster-manufacturing/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "kiwi-legal-tech-dispute-buddy-banks-680-000-seed": {
+   "name": "Kiwi legal tech Dispute Buddy banks $680,000 Seed",
+   "country": "New Zealand",
+   "region": "Oceania",
+   "category": "Professional excellence",
+   "sector": "LegalTech",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Kiwi legal tech startup Dispute Buddy has raised $680,000 at a valuation of A$15.7 million for its app that uses AI to flag signs of coercive control in years of...",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "events": [
+    {
+     "date": "2026-12-24",
+     "amount": "$680,000",
+     "round": "Seed",
+     "title": "Kiwi legal tech Dispute Buddy banks $680,000 Seed raise as it hits $1 million in sales",
+     "link": "https://www.startupdaily.net/topic/funding/kiwi-legal-tech-dispute-buddy-banks-680000-seed-raise-as-it-hits-1-million-in-sales/",
+     "source": "Startup Daily"
     }
    ]
   }
