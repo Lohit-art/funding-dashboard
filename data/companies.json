@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:22:57+00:00",
+ "updated": "2026-12-25T19:11:35+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -69078,6 +69078,54 @@
      "title": "Kiwi legal tech Dispute Buddy banks $680,000 Seed raise as it hits $1 million in sales",
      "link": "https://www.startupdaily.net/topic/funding/kiwi-legal-tech-dispute-buddy-banks-680000-seed-raise-as-it-hits-1-million-in-sales/",
      "source": "Startup Daily"
+    }
+   ]
+  },
+  "danish-nocla": {
+   "name": "Danish Nocla",
+   "country": "Denmark",
+   "region": "Europe",
+   "category": "Food & agriculture",
+   "sector": "FoodTech / AgTech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Danish foodtech startup Nocla has secured approximately €1 million (DKK 7.5 million) in the first part of a new funding round led by investment company Medley, which includes three of the founders behind food-waste platform Too Good To Go. Medley is investing an additional €668.9",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "events": [
+    {
+     "date": "2026-12-25",
+     "amount": "€1 million",
+     "round": "",
+     "title": "Danish Nocla raises funding to take its fermented ingredients beyond the kitchen",
+     "link": "https://arcticstartup.com/nocla-raises-e1-million/",
+     "source": "ArcticStartup"
+    }
+   ]
+  },
+  "eternal": {
+   "name": "Eternal",
+   "country": "India",
+   "region": "Asia",
+   "category": "Food & agriculture",
+   "sector": "FoodTech / AgTech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Foodtech major Eternal, the parent company of Zomato and Blinkit, has received a GST demand order of ₹98.51 Cr, including…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "events": [
+    {
+     "date": "2026-12-25",
+     "amount": "₹99",
+     "round": "",
+     "title": "Eternal Gets ₹99 Cr GST Demand Order From Maharashtra Authorities",
+     "link": "https://inc42.com/buzz/eternal-gets-%e2%82%b999-cr-gst-demand-order-from-maharashtra-authorities/",
+     "source": "Inc42"
     }
    ]
   }
