@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:11:35+00:00",
+ "updated": "2026-12-26T17:55:12+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -69126,6 +69126,78 @@
      "title": "Eternal Gets ₹99 Cr GST Demand Order From Maharashtra Authorities",
      "link": "https://inc42.com/buzz/eternal-gets-%e2%82%b999-cr-gst-demand-order-from-maharashtra-authorities/",
      "source": "Inc42"
+    }
+   ]
+  },
+  "outmarket-grows-revenue-10x-in-2026": {
+   "name": "Outmarket Grows Revenue 10x In 2026",
+   "country": "USA",
+   "region": "North America",
+   "category": "Financial independence",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Outmarket, a San Francisco-based AI platform for insurance agencies and brokerages, grew revenue 10x year over year in 2026. Its customer base tripled to more than 300 agencies and brokerages, including 30 of the Top 100 U.S. brokerages. The company raised a $34.5 million Series ",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "events": [
+    {
+     "date": "2026-12-26",
+     "amount": "$50 Million",
+     "round": "Series B",
+     "title": "Outmarket Grows Revenue 10x In 2026, Raises More Than $50 Million, And Launches Two Products",
+     "link": "https://pulse2.com/outmarket-grows-revenue-10x-in-2026-raises-more-than-50-million-and-launches-two-products/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "salience-capital": {
+   "name": "Salience Capital",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Salience Capital has launched its inaugural fund of more than $80 million to back founders at the pre-seed and seed stages. The fund was oversubscribed, closing above its original $50 million target after strong interest from a group of strategic limited partners. \n The post  Sal",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "events": [
+    {
+     "date": "2026-12-26",
+     "amount": "$80 Million",
+     "round": "Pre-Seed",
+     "title": "Salience Capital Closes Oversubscribed Inaugural Fund Of Over $80 Million",
+     "link": "https://pulse2.com/salience-capital-closes-oversubscribed-inaugural-fund-of-over-80-million/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "cbl-properties": {
+   "name": "CBL Properties",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "CBL Properties and its joint venture partner, Horizon Group Properties, have closed a new loan secured by The Outlet Shoppes at Laredo in Laredo, Texas. The $30.78 million loan has a five-year term and an interest-only rate of 8.0%. Proceeds were used to repay the existing loan b",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "events": [
+    {
+     "date": "2026-12-26",
+     "amount": "$30.78 Million",
+     "round": "",
+     "title": "CBL Properties Closes $30.78 Million Refinancing Of Outlet Shoppes At Laredo Loan",
+     "link": "https://pulse2.com/cbl-properties-closes-30-78-million-refinancing-of-outlet-shoppes-at-laredo-loan/",
+     "source": "Pulse 2.0"
     }
    ]
   }
