@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:55:12+00:00",
+ "updated": "2026-12-27T18:20:16+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -69197,6 +69197,30 @@
      "round": "",
      "title": "CBL Properties Closes $30.78 Million Refinancing Of Outlet Shoppes At Laredo Loan",
      "link": "https://pulse2.com/cbl-properties-closes-30-78-million-refinancing-of-outlet-shoppes-at-laredo-loan/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "sterling": {
+   "name": "Sterling",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Sterling, an AI investing platform, has raised $30 million in new funding led by Lightspeed and Ribbit Capital. DRW and Motive Partners also invested. \n The post  Sterling Raises $30 Million For AI-Run Investment Portfolios  appeared first on  Pulse 2.0 .",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "events": [
+    {
+     "date": "2026-12-26",
+     "amount": "$30 Million",
+     "round": "",
+     "title": "Sterling Raises $30 Million For AI-Run Investment Portfolios",
+     "link": "https://pulse2.com/sterling-raises-30-million-for-ai-run-investment-portfolios/",
      "source": "Pulse 2.0"
     }
    ]
