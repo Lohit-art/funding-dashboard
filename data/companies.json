@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:20:16+00:00",
+ "updated": "2026-12-28T23:11:28+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -38593,11 +38593,11 @@
    "sector": "Enterprise SaaS",
    "is_ai": true,
    "research_based": true,
-   "stage": "new",
-   "summary": "Tampere-based deeptech company Havuja Solutions has raised €3 million in seed funding in a round led by Helsinki-based Maki.vc and semiconductor-focused Cloudberry VC. Founded in 2025, the company develops automated production testing and calibration systems for photonic and opti",
+   "stage": "established",
+   "summary": "Turku-based identity security software company Trivore has secured a €9 million investment from Nordic software investor Viking Growth to accelerate its European expansion and further develop its identity management platform. The investment gives Viking Growth a minority stake in",
    "audience": "Researchers & scientists",
    "first_seen": "2026-09-15",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-28",
    "events": [
     {
      "date": "2026-09-15",
@@ -38637,6 +38637,14 @@
      "round": "Seed",
      "title": "Finnish startup secures €3 million to tackle one of photonics’ biggest bottlenecks",
      "link": "https://arcticstartup.com/havuja-solutions-raises-e3m/",
+     "source": "ArcticStartup"
+    },
+    {
+     "date": "2026-12-28",
+     "amount": "€9 million",
+     "round": "Growth",
+     "title": "Finnish startup lands €9 million to scale identity management technology across Europe",
+     "link": "https://arcticstartup.com/trivore-raises-e9m/",
      "source": "ArcticStartup"
     }
    ]
@@ -69222,6 +69230,198 @@
      "title": "Sterling Raises $30 Million For AI-Run Investment Portfolios",
      "link": "https://pulse2.com/sterling-raises-30-million-for-ai-run-investment-portfolios/",
      "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "from-biggest-ipo-to-largest-funding-round-startups-set": {
+   "name": "From Biggest IPO To Largest Funding Round, Startups Set",
+   "country": "Unknown",
+   "region": "Global",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "From the largest IPO to the biggest funding round, investors, founders and startups obliterated prior high marks. For the first time, multiple startups commanded valuations rivaled by only a handful of publicly traded companies. We run down 12 of the startup records that got smas",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "events": [
+    {
+     "date": "2026-12-28",
+     "amount": "",
+     "round": "",
+     "title": "From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026",
+     "link": "https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/",
+     "source": "Crunchbase News"
+    }
+   ]
+  },
+  "ondas-dzyne-technologies": {
+   "name": "Ondas’ DZYNE Technologies",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Mobility & logistics",
+   "sector": "Mobility / Logistics",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "DZYNE Technologies, now doing business as Ondas Sentinel, has been awarded a firm-fixed-price, indefinite-delivery/indefinite-quantity (IDIQ) contract with a ceiling of $500 million by the U.S. Army Contracting Command. The contract covers commercial counter-unmanned aircraft sys",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "events": [
+    {
+     "date": "2026-12-28",
+     "amount": "$500 Million",
+     "round": "",
+     "title": "Ondas’ DZYNE Technologies Wins U.S. Army Counter-UAS IDIQ Contract Worth Up To $500 Million",
+     "link": "https://pulse2.com/ondas-dzyne-technologies-wins-u-s-army-counter-uas-idiq-contract-worth-up-to-500-million/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "crowdster": {
+   "name": "Crowdster",
+   "country": "Denmark",
+   "region": "Europe",
+   "category": "Financial independence",
+   "sector": "Fintech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Crowdster.eu, a Malmö-based crowdlending platform that finances real estate developments, has raised €1.68 million (SEK 19 million) in pre-Seed funding. In a statement, the company did not name the investors but confirmed that Danish entrepreneur Thomas Rolin spent two years secu",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "events": [
+    {
+     "date": "2026-12-28",
+     "amount": "€1.68 million",
+     "round": "Pre-Seed",
+     "title": "Malmö-based Crowdster raises €1.68 million to take its real estate crowdlending platform across Europe",
+     "link": "https://www.eu-startups.com/2026/12/malmo-based-crowdster-raises-e1-68-million-to-take-its-real-estate-crowdlending-platform-across-europe/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "somebodymakeit": {
+   "name": "SomebodyMakeIt",
+   "country": "Norway",
+   "region": "Europe",
+   "category": "Entrepreneurship",
+   "sector": "E-commerce / Retail",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "SomebodyMakeIt, an Oslo-based AI-powered platform that connects brands with producers and sales partners, has raised €570K (over NOK 6 million) in total funding. According to the company, the funding came from Innovation Norway and investors in Norway, Finland, and Sweden. Finnis",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "events": [
+    {
+     "date": "2026-12-28",
+     "amount": "€570K",
+     "round": "",
+     "title": "Oslo-based SomebodyMakeIt raises €570K in total funding, backed by Angry Birds’ Peter Vesterbacka",
+     "link": "https://www.eu-startups.com/2026/12/oslo-based-somebodymakeit-raises-e570k-in-total-funding-backed-by-angry-birds-peter-vesterbacka/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "teksic": {
+   "name": "TekSiC",
+   "country": "Sweden",
+   "region": "Europe",
+   "category": "Infrastructure & tools",
+   "sector": "Semiconductors",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "TekSiC AB has secured a €978.9K (SEK 11 million) follow-on investment from Swedish venture capital firm Industrifonden and Danish early-stage investor PSV Hafnium, bringing its total funding to €2.4 million (SEK 27 million) following an initial €1.42 million (SEK 16 million) roun",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "events": [
+    {
+     "date": "2026-12-28",
+     "amount": "€978.9K",
+     "round": "",
+     "title": "Swedish deeptech company TekSiC attracts new funding for semiconductor manufacturing technology",
+     "link": "https://arcticstartup.com/teksic-raises-e978-9k/",
+     "source": "ArcticStartup"
+    }
+   ]
+  },
+  "american-estonian-startup": {
+   "name": "American-Estonian startup",
+   "country": "USA",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Sky Spy, a dual-use technology company operating between the US and Estonia, has raised $6.7 million in seed funding as it prepares to scale production and broaden its signal intelligence product portfolio. The investment was co-led by Tech Horizons and Expeditions, with HENSOLDT",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "events": [
+    {
+     "date": "2026-12-28",
+     "amount": "$6.7 million",
+     "round": "Seed",
+     "title": "American-Estonian startup secures $6.7 million to expand production of signal intelligence technology",
+     "link": "https://arcticstartup.com/sky-spy-raises-6-7m/",
+     "source": "ArcticStartup"
+    }
+   ]
+  },
+  "kleenest": {
+   "name": "KleeNest",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Semiconductors",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Gurugram-based startup KleeNest, which sells home and fabric care products, has raised $2.4 Mn (about ₹26 Cr) in a seed…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "events": [
+    {
+     "date": "2026-12-28",
+     "amount": "$2.4 Mn",
+     "round": "Seed",
+     "title": "KleeNest Raises $2.4 Mn To Expand Homecare Portfolio",
+     "link": "https://inc42.com/buzz/kleenest-raised-2-4-mn-to-expand-homecare-portfolio/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "unmannd": {
+   "name": "UNMANND",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Bengaluru-based defence technology startup UNMANND has raised $5 Mn (₹46.5 Cr)  in a seed funding round led by Accel, with…",
+   "audience": "Government & public sector",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "events": [
+    {
+     "date": "2026-12-28",
+     "amount": "$5 Mn",
+     "round": "Seed",
+     "title": "UNMANND Nets $5 Mn To Expand Defence Tech Ecosystem",
+     "link": "https://inc42.com/buzz/unmannd-nets-5-mn-to-further-build-its-defencetech-ecosystem/",
+     "source": "Inc42"
     }
    ]
   }
