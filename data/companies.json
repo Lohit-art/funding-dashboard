@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:11:28+00:00",
+ "updated": "2026-12-29T20:37:15+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -38658,10 +38658,10 @@
    "is_ai": true,
    "research_based": true,
    "stage": "new",
-   "summary": "Swedish climate tech startup Afterwind has secured three commercial partnerships with global glass-fibre manufacturers, representing more than €750,000 in contracted revenue and an annual volume of 1,500 tonnes. Afterwind develops processes to recover materials from decommissione",
+   "summary": "Vessla has emerged from stealth with $3.3 million in pre-seed funding in a round led by Seedcamp, with participation from Inception Fund, Tiny VC, operators from Lovable and OpenAI, and angel investors including Tandem Health founder Lukas Saari and Voi founder Fredrik Hjelm, Ves",
    "audience": "Researchers & scientists",
    "first_seen": "2026-09-15",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-29",
    "events": [
     {
      "date": "2026-09-15",
@@ -38701,6 +38701,14 @@
      "round": "",
      "title": "Swedish startup secures €750,000+ in commercial partnerships to recycle wind turbine blades",
      "link": "https://arcticstartup.com/afterwind-secures-e750000-in-commercial-partnerships/",
+     "source": "ArcticStartup"
+    },
+    {
+     "date": "2026-12-29",
+     "amount": "$3.3 million",
+     "round": "Pre-Seed",
+     "title": "Swedish startup secures $3.3 million pre-seed funding to connect property systems and automate everyday operations",
+     "link": "https://arcticstartup.com/vessla-raises-3-3m/",
      "source": "ArcticStartup"
     }
    ]
@@ -47426,10 +47434,10 @@
    "is_ai": true,
    "research_based": true,
    "stage": "new",
-   "summary": "Copenhagen-based startup Plinto has raised €2.9 million in pre-seed funding from People Ventures, Emblem and a group of business angels to develop its AI-powered financial controlling platform. Founded in 2025, the company builds AI agents that integrate with businesses’ existing",
+   "summary": "Copenhagen-based battery technology company Algodin has raised approximately €1.7 million (DKK 12.5 million) in a funding package combining investment from PSV Hafnium and business angels Kasper Andersen and Ehsanullah Ekhlas with public grant funding. The company plans to use th",
    "audience": "Banks, insurers & finance teams",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-10-20",
+   "last_seen": "2026-12-29",
    "events": [
     {
      "date": "2026-10-08",
@@ -47453,6 +47461,14 @@
      "round": "Pre-Seed",
      "title": "Danish startup secures €2.9 million pre-seed to automate invoice checks and prevent duplicate payments",
      "link": "https://arcticstartup.com/plinto-raises-e2-9-million/",
+     "source": "ArcticStartup"
+    },
+    {
+     "date": "2026-12-29",
+     "amount": "€1.7 million",
+     "round": "Grant",
+     "title": "Danish startup raises €1.7 million to scale production of its battery management system",
+     "link": "https://arcticstartup.com/algodin-raises-e1-7m/",
      "source": "ArcticStartup"
     }
    ]
@@ -52258,10 +52274,10 @@
    "is_ai": true,
    "research_based": false,
    "stage": "new",
-   "summary": "Norwegian AI startup Jenz has raised€540,000 in pre-seed funding from Antler and Ada Ventures. The company has alsoreceived a NOK 1 million (€92,000) startup grant from Innovation Norway.Founded by Re...",
-   "audience": "General / mixed",
+   "summary": "Oslo-based AI startup Jenz has raised €540,000 in a pre-seed round from Antler and Ada Ventures to launch and scale its AI-powered conversion rate optimisation (CRO) platform for online retailers. The company is developing an AI agent that analyses e-commerce stores, runs experim",
+   "audience": "SMBs & merchants",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-10-21",
+   "last_seen": "2026-12-29",
    "events": [
     {
      "date": "2026-10-21",
@@ -52270,6 +52286,14 @@
      "title": "Jenz lands €540K four months after hackathon win to streamline retail operations",
      "link": "https://tech.eu/2026/10/21/jenz-lands-eur540k-four-months-after-hackathon-win-to-streamline-retail-operations/",
      "source": "Tech.eu"
+    },
+    {
+     "date": "2026-12-29",
+     "amount": "€540,000",
+     "round": "Pre-Seed",
+     "title": "Norwegian AI startup Jenz secures funding to scale its e-commerce optimisation agent",
+     "link": "https://arcticstartup.com/jenz-raises-e630k/",
+     "source": "ArcticStartup"
     }
    ]
   },
@@ -69422,6 +69446,198 @@
      "title": "UNMANND Nets $5 Mn To Expand Defence Tech Ecosystem",
      "link": "https://inc42.com/buzz/unmannd-nets-5-mn-to-further-build-its-defencetech-ecosystem/",
      "source": "Inc42"
+    }
+   ]
+  },
+  "triwest-healthcare-alliance": {
+   "name": "TriWest Healthcare Alliance",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "TriWest Healthcare Alliance of Phoenix, Arizona, has been awarded $7,083,835,160 to exercise Option Period Three under contract HT940223C0002. The contract covers health care and administrative support services for the Defense Health Agency's TRICARE program in the West Region. \n",
+   "audience": "Government & public sector",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "events": [
+    {
+     "date": "2026-12-29",
+     "amount": "$7.1 Billion",
+     "round": "",
+     "title": "TriWest Healthcare Alliance Wins $7.1 Billion Defense Health Agency TRICARE West Region Option",
+     "link": "https://pulse2.com/triwest-healthcare-alliance-wins-7-1-billion-defense-health-agency-tricare-west-region-option/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "robbyant": {
+   "name": "Robbyant",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "AI Infrastructure",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Robbyant has closed an RMB 6 billion (about $900 million) Series A financing round, backed by more than 20 strategic and financial investors. The proceeds will support the development of embodied-native foundation models and accelerate commercial deployment. \n The post  Robbyant ",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "events": [
+    {
+     "date": "2026-12-29",
+     "amount": "6 Billion",
+     "round": "Series A",
+     "title": "Robbyant Raises RMB 6 Billion (About $900 Million) Series A For Embodied AI Models",
+     "link": "https://pulse2.com/robbyant-raises-rmb-6-billion-about-900-million-series-a-for-embodied-ai-models/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "reto-eco-solutions": {
+   "name": "ReTo Eco-Solutions",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "ReTo Eco-Solutions has priced a registered direct offering expected to raise about $6 million in gross proceeds. The company entered into securities purchase agreements with certain institutional investors to sell 3,000,000 Class A shares, or pre-funded warrants in lieu thereof, ",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "events": [
+    {
+     "date": "2026-12-29",
+     "amount": "$6 Million",
+     "round": "",
+     "title": "ReTo Eco-Solutions Raises $6 Million In Registered Direct Offering At $2 Per Share",
+     "link": "https://pulse2.com/reto-eco-solutions-raises-6-million-in-registered-direct-offering-at-2-per-share/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "aniai": {
+   "name": "Aniai",
+   "country": "South Korea",
+   "region": "Asia",
+   "category": "Food & agriculture",
+   "sector": "Robotics",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Aniai, a manufacturer of robotics and automation for foodservice, has raised $15 million in a Series A round from DI Dongil, a South Korean industrial manufacturer with more than 70 years of experience. The round brings Aniai's total funding to approximately $34 million. With the",
+   "audience": "SMBs & merchants",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "events": [
+    {
+     "date": "2026-12-29",
+     "amount": "$15 Million",
+     "round": "Series A",
+     "title": "Aniai Raises $15 Million Series A From DI Dongil To Scale Alpha Grill Robot Production",
+     "link": "https://pulse2.com/aniai-raises-15-million-series-a-from-di-dongil-to-scale-alpha-grill-robot-production/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "cadeler": {
+   "name": "Cadeler",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Mobility & logistics",
+   "sector": "Mobility / Logistics",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Cadeler has signed a contract with an undisclosed client for the transport and installation of offshore wind foundations in Europe. The contract has an expected value of €200–300 million (about $230–350 million). It follows Cadeler's selection as preferred supplier for the projec",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "events": [
+    {
+     "date": "2026-12-29",
+     "amount": "€200",
+     "round": "",
+     "title": "Cadeler Secures €200–300 Million (About $230–350 Million) Foundation Contract From Undisclosed Client",
+     "link": "https://pulse2.com/cadeler-secures-e200-300-million-about-230-350-million-foundation-contract-from-undisclosed-client/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "urban-harvest": {
+   "name": "Urban Harvest",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Urban Harvest has closed a funding round of ₹210 crore (about $23 million) at a valuation of ₹2,410 crore (about $268 million), according to founder Sidhantt Suri, who announced it in a LinkedIn post. \n The post  Urban Harvest Raises ₹210 Crore ($23 Million) At ₹2,410 Crore ($268",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "events": [
+    {
+     "date": "2026-12-29",
+     "amount": "₹210",
+     "round": "",
+     "title": "Urban Harvest Raises ₹210 Crore ($23 Million) At ₹2,410 Crore ($268 Million) Valuation",
+     "link": "https://pulse2.com/urban-harvest-raises-%e2%82%b9210-crore-23-million-at-%e2%82%b92410-crore-268-million-valuation/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "milan-s-motork-announces-4-625-million-share-issue-meets-k": {
+   "name": "Milan’s MotorK announces €4.625 million share issue, meets k",
+   "country": "Italy",
+   "region": "Europe",
+   "category": "Professional excellence",
+   "sector": "Enterprise SaaS",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "MotorK, a Milan-headquartered company helping car dealerships manage sales, marketing, and customer relationships through AI-enabled software, has announced a €4.625 million reserved capital increase, meeting a key criterion for securing financing from the European Investment Ban",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "events": [
+    {
+     "date": "2026-12-29",
+     "amount": "€4.625 million",
+     "round": "",
+     "title": "Milan’s MotorK announces €4.625 million share issue, meets key condition for €10 million first tranche of EIB financing",
+     "link": "https://www.eu-startups.com/2026/12/milans-motork-announces-e4-625-million-share-issue-meets-key-condition-for-e10-million-first-tranche-of-eib-financing/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "uk-subsea-defencetech-firm-ray-systems": {
+   "name": "UK subsea DefenceTech firm Ray Systems",
+   "country": "Unknown",
+   "region": "Europe",
+   "category": "Mobility & logistics",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Ray Systems, a UK-based DefenceTech company developing uncrewed underwater vehicles for maritime defence, has secured €299.4k (£250k) from AIM-quoted investment firm SEED Innovations as part of a funding round targeting €2.4 million (£2 million). SEED invested through a Simple Ag",
+   "audience": "Government & public sector",
+   "first_seen": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "events": [
+    {
+     "date": "2026-12-29",
+     "amount": "€299.4k",
+     "round": "Seed",
+     "title": "UK subsea DefenceTech firm Ray Systems secures €299.4k via a SAFE towards its €2.4 million funding target",
+     "link": "https://www.eu-startups.com/2026/12/uk-subsea-defencetech-firm-ray-systems-secures-e299-4k-via-a-safe-towards-its-e2-4-million-funding-target/",
+     "source": "EU-Startups"
     }
    ]
   }
