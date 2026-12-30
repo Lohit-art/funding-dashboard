@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:37:15+00:00",
+ "updated": "2026-12-30T23:46:38+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -69638,6 +69638,294 @@
      "title": "UK subsea DefenceTech firm Ray Systems secures €299.4k via a SAFE towards its €2.4 million funding target",
      "link": "https://www.eu-startups.com/2026/12/uk-subsea-defencetech-firm-ray-systems-secures-e299-4k-via-a-safe-towards-its-e2-4-million-funding-target/",
      "source": "EU-Startups"
+    }
+   ]
+  },
+  "sikorsky-aircraft": {
+   "name": "Sikorsky Aircraft",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Mobility & logistics",
+   "sector": "Mobility / Logistics",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Sikorsky Aircraft of Stratford, Connecticut, has been awarded a $57,716,264 firm-fixed-price delivery order (N6833527F1048) against a previously issued basic ordering agreement (N0001923G0002). The order provides for the procurement of CH-53K King Stallion air transport peculiar ",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "events": [
+    {
+     "date": "2026-12-30",
+     "amount": "$57.7 Million",
+     "round": "",
+     "title": "Sikorsky Aircraft Wins $57.7 Million Navy Order For CH-53K Support Equipment",
+     "link": "https://pulse2.com/sikorsky-aircraft-wins-57-7-million-navy-order-for-ch-53k-support-equipment/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "acciona": {
+   "name": "ACCIONA",
+   "country": "Germany",
+   "region": "Europe",
+   "category": "Climate & sustainability",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "ACCIONA has closed a sustainability-linked financing facility of more than €1.13 billion (about $1.21 billion) backed by Euler Hermes, the export credit agency of the Federal Republic of Germany. The facility is based on purchases from German suppliers, a structure known as a sho",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "events": [
+    {
+     "date": "2026-12-30",
+     "amount": "€1.13 Billion",
+     "round": "",
+     "title": "ACCIONA Secures €1.13 Billion (About $1.21 Billion) Sustainability-Linked Loan Backed By Euler Hermes",
+     "link": "https://pulse2.com/acciona-secures-e1-13-billion-about-1-21-billion-sustainability-linked-loan-backed-by-euler-hermes/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "journey-medical": {
+   "name": "Journey Medical",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Journey Medical, a commercial-stage pharmaceutical company that develops, sells, and markets FDA-approved prescription products for dermatological conditions, has entered into a senior secured credit facility of up to $65 million with funds managed by Oaktree. The company used pa",
+   "audience": "Healthcare providers & patients",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "events": [
+    {
+     "date": "2026-12-30",
+     "amount": "$65 Million",
+     "round": "Growth",
+     "title": "Journey Medical Secures Up To $65 Million Oaktree Credit Facility To Refinance Runway Growth Loan",
+     "link": "https://pulse2.com/journey-medical-secures-up-to-65-million-oaktree-credit-facility-to-refinance-runway-growth-loan/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "apimeds-pharmaceuticals-us": {
+   "name": "Apimeds Pharmaceuticals US",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Health & longevity",
+   "sector": "Fintech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Apimeds Pharmaceuticals US, a provider of enterprise business solutions through its subsidiary MindWave Innovations USA, has announced a financing facility of up to $50 million with Monolith Private Wealth, a Mauritius corporation. The facility comprises $5 million in convertible",
+   "audience": "Healthcare providers & patients",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "events": [
+    {
+     "date": "2026-12-30",
+     "amount": "$50 Million",
+     "round": "",
+     "title": "Apimeds Pharmaceuticals US Secures Up To $50 Million Facility From Monolith Private Wealth",
+     "link": "https://pulse2.com/apimeds-pharmaceuticals-us-secures-up-to-50-million-facility-from-monolith-private-wealth/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "extant-aerospace": {
+   "name": "Extant Aerospace",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "SpaceTech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Extant Aerospace, a wholly owned operating unit of TransDigm Group, has completed its acquisition of certain hydraulic actuation and motion control product lines and related assets from Woodward HRT, a subsidiary of Woodward. The purchase price was approximately $240 million in c",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "events": [
+    {
+     "date": "2026-12-30",
+     "amount": "$240 Million",
+     "round": "",
+     "title": "Extant Aerospace Closes $240 Million Purchase Of Woodward Hydraulic Actuation Lines",
+     "link": "https://pulse2.com/extant-aerospace-closes-240-million-purchase-of-woodward-hydraulic-actuation-lines/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "rerun-reportedly": {
+   "name": "Rerun reportedly",
+   "country": "Sweden",
+   "region": "Europe",
+   "category": "Infrastructure & tools",
+   "sector": "Robotics",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Stockholm-based AI startup Rerun, which develops data infrastructure for robotics and physical AI, has reportedly raised €33 million (SEK 380 million), bringing its valuation to €151 million (SEK 1.7 billion) – an increase of more than 180% from its previous valuation. While the ",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "events": [
+    {
+     "date": "2026-12-30",
+     "amount": "€33 million",
+     "round": "",
+     "title": "Physical AI startup Rerun reportedly raises €33 million as valuation nearly triples",
+     "link": "https://www.eu-startups.com/2026/12/physical-ai-startup-rerun-reportedly-raises-e33-million-as-valuation-nearly-triples/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "germany-s-hyting": {
+   "name": "Germany’s HYTING",
+   "country": "Unknown",
+   "region": "Europe",
+   "category": "Climate & sustainability",
+   "sector": "Climate / Energy",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "HYTING, a Wiesbaden-based hydrogen heating technology startup, has secured €1.14 million from the European Regional Development Fund (ERDF) for ProSYS, its €2.93 million development programme to commercialise its flameless, catalytic heat generators for industrial applications. T",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "events": [
+    {
+     "date": "2026-12-30",
+     "amount": "€1.14 million",
+     "round": "Grant",
+     "title": "Germany’s HYTING secures €1.14 million EU grant to bring flameless hydrogen heating to factories",
+     "link": "https://www.eu-startups.com/2026/12/germanys-hyting-secures-e1-14-million-eu-grant-to-bring-flameless-hydrogen-heating-to-factories/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "italy-s-space-factory": {
+   "name": "Italy’s Space Factory",
+   "country": "Unknown",
+   "region": "Europe",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Naples-based SpaceTech company Space Factory, which specialises in atmospheric reentry technologies and preclinical experimentation in microgravity, has completed the first close of a €2.4 million capital increase to support its upcoming orbital missions and industrial expansion.",
+   "audience": "Healthcare providers & patients",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "events": [
+    {
+     "date": "2026-12-30",
+     "amount": "€2.4 million",
+     "round": "",
+     "title": "Italy’s Space Factory raises €2.4 million to develop its satellite programme",
+     "link": "https://www.eu-startups.com/2026/12/italys-space-factory-raises-e2-4-million-to-develop-its-satellite-programme/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "orbit-capital-reaches-final": {
+   "name": "Orbit Capital reaches final",
+   "country": "Czechia",
+   "region": "Europe",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Orbit Capital, a Prague-based growth-stage investor backing scaling companies through venture debt and growth equity, has announced the final close of Orbit Growth Debt II at €120 million. The €120 million close, according to the firm, is the fund’s hard cap and exceeds its targe",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "events": [
+    {
+     "date": "2026-12-30",
+     "amount": "€120 million",
+     "round": "Growth",
+     "title": "Prague-based Orbit Capital reaches final close for Growth Debt Fund II at its hard cap of €120 million",
+     "link": "https://www.eu-startups.com/2026/12/prague-based-orbit-capital-reaches-final-close-for-growth-debt-fund-ii-at-its-hard-cap-of-e120-million/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "swedish-fintech": {
+   "name": "Swedish fintech",
+   "country": "Sweden",
+   "region": "Europe",
+   "category": "Financial independence",
+   "sector": "Fintech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Swedish fintech company Crowdster has raised €1.6 million (SEK 19 million) in pre-seed funding to expand its real estate crowdlending platform across Europe. Founded by Danish entrepreneur Thomas Rolin, the Malmö-based company connects investors with property developers seeking f",
+   "audience": "Developers & data teams",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "events": [
+    {
+     "date": "2026-12-30",
+     "amount": "€1.6 million",
+     "round": "Pre-Seed",
+     "title": "Swedish fintech secures €1.6 million pre-seed to expand real estate crowdlending across Europe",
+     "link": "https://arcticstartup.com/crowdster-raises-e1-6m/",
+     "source": "ArcticStartup"
+    }
+   ]
+  },
+  "latvian-deeptech-startup": {
+   "name": "Latvian deeptech startup",
+   "country": "Latvia",
+   "region": "Europe",
+   "category": "Health & longevity",
+   "sector": "Semiconductors",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Riga-based Cellbox Labs has secured approval for up to €6.5 million in blended financing through the European Innovation Council (EIC) Accelerator. The package consists of a €2.5 million grant and up to €4 million in equity investment. The funding will support the development of ",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "events": [
+    {
+     "date": "2026-12-30",
+     "amount": "€6.5 million",
+     "round": "Grant",
+     "title": "Latvian deeptech startup secures up to €6.5 million through EIC Accelerator",
+     "link": "https://arcticstartup.com/cellbox-labs-raises-e6-5m/",
+     "source": "ArcticStartup"
+    }
+   ]
+  },
+  "fintech-ai-corner-nearly-40-of-india-s-startup-funding-in": {
+   "name": "Fintech, AI Corner Nearly 40% Of India’s Startup Funding In ",
+   "country": "Unknown",
+   "region": "Asia",
+   "category": "Financial independence",
+   "sector": "Fintech",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "India’s fintech sector retained its funding crown in 2026, but AI came close to taking it. Fintech startups raised $2.24…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "events": [
+    {
+     "date": "2026-12-30",
+     "amount": "$2.24",
+     "round": "",
+     "title": "Fintech, AI Corner Nearly 40% Of India’s Startup Funding In 2026",
+     "link": "https://inc42.com/startups/fintech-ai-corner-nearly-40-of-indias-startup-funding-in-2026/",
+     "source": "Inc42"
     }
    ]
   }
