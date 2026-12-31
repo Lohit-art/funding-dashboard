@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:46:38+00:00",
+ "updated": "2026-12-31T20:24:09+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -64066,10 +64066,10 @@
    "is_ai": false,
    "research_based": false,
    "stage": "established",
-   "summary": "PBT Land and Minerals has completed the combination of Permian Basin Royalty Trust, US Land Guild and mineral interests and land operations contributed by Blackbeard Holdings and its affiliates. The deal was valued at approximately $2.3 billion based on the trust units’ November ",
+   "summary": "PBT Land and Minerals' Board of Directors has approved a share repurchase program authorizing the company to buy back up to $250 million of its outstanding Class A common stock, excluding applicable excise tax. Repurchases will begin on January 4, 2027. \n The post  PBT Land And M",
    "audience": "General / mixed",
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-31",
    "events": [
     {
      "date": "2026-12-07",
@@ -64077,6 +64077,14 @@
      "round": "",
      "title": "PBT Land And Minerals Completes $2.3 Billion Permian Basin Combination",
      "link": "https://pulse2.com/pbt-land-and-minerals-completes-2-3-billion-permian-basin-combination/",
+     "source": "Pulse 2.0"
+    },
+    {
+     "date": "2026-12-31",
+     "amount": "$250 Million",
+     "round": "",
+     "title": "PBT Land And Minerals Announces $250 Million Share Repurchase Program",
+     "link": "https://pulse2.com/pbt-land-and-minerals-announces-250-million-share-repurchase-program/",
      "source": "Pulse 2.0"
     }
    ]
@@ -69925,6 +69933,246 @@
      "round": "",
      "title": "Fintech, AI Corner Nearly 40% Of India’s Startup Funding In 2026",
      "link": "https://inc42.com/startups/fintech-ai-corner-nearly-40-of-indias-startup-funding-in-2026/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "saipem": {
+   "name": "Saipem",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Professional excellence",
+   "sector": "PropTech",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "Saipem has been awarded an Engineering, Procurement, Construction and Installation (EPCI) contract in Sub-Saharan Africa. The contract is valued at approximately $3 billion. Saipem has also received an initial Limited Notice to Proceed (LNTP) for up to a maximum value of approxim",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "events": [
+    {
+     "date": "2026-12-31",
+     "amount": "$3 Billion",
+     "round": "",
+     "title": "Saipem Wins $3 Billion Offshore EPCI Contract In Sub-Saharan Africa",
+     "link": "https://pulse2.com/saipem-wins-3-billion-offshore-epci-contract-in-sub-saharan-africa/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "chipmos": {
+   "name": "ChipMOS",
+   "country": "Unknown",
+   "region": "North America",
+   "category": "Financial independence",
+   "sector": "Semiconductors",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "ChipMOS has secured a seven-year, NT$24.0 billion (about $729 million) syndicated credit facility from a consortium of eight financial institutions in Taiwan led by Taiwan Cooperative Bank. The outsourced semiconductor assembly and test (OSAT) provider said the facility was subst",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "events": [
+    {
+     "date": "2026-12-31",
+     "amount": "$24.0 Billion",
+     "round": "",
+     "title": "ChipMOS Secures NT$24.0 Billion ($729 Million) Seven-Year Syndicated Credit Facility",
+     "link": "https://pulse2.com/chipmos-secures-nt24-0-billion-729-million-seven-year-syndicated-credit-facility/",
+     "source": "Pulse 2.0"
+    }
+   ]
+  },
+  "arenko": {
+   "name": "Arenko",
+   "country": "UK",
+   "region": "Europe",
+   "category": "Climate & sustainability",
+   "sector": "Climate / Energy",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "London-based CleanTech startup Arenko, which develops software to optimise battery energy storage and renewable energy assets, has raised approximately €3.8 million (£3.24 million) through a new share issuance, according to filings reviewed by EU-Startups. Documents submitted to ",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "events": [
+    {
+     "date": "2026-12-31",
+     "amount": "€3.8 million",
+     "round": "",
+     "title": "British CleanTech startup Arenko raises €3.8 million as valuation approaches €82 million, filings reveal",
+     "link": "https://www.eu-startups.com/2026/12/british-cleantech-scaleup-arenko-raises-e3-8-million-as-valuation-approaches-e82-million-filings-reveal/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "vocals": {
+   "name": "Vocals",
+   "country": "Spain",
+   "region": "Europe",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "new",
+   "summary": "Vocals, a Barcelona-based startup whose voice AI copilot helps maintenance technicians diagnose and record faults by phone, has raised €1.3 million in a pre-Seed funding round. The round was led by Abac Nest Ventures, the venture arm of Abac Capital, with participation from 4Foun",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "events": [
+    {
+     "date": "2026-12-31",
+     "amount": "€1.3 million",
+     "round": "Pre-Seed",
+     "title": "Barcelona-based Vocals raises €1.3 million to bring its voice AI copilot to more maintenance technicians",
+     "link": "https://www.eu-startups.com/2026/12/barcelona-based-vocals-raises-e1-3-million-to-bring-its-voice-ai-copilot-to-more-maintenance-technicians/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "ai-workforce-analytics-startup-peopleix": {
+   "name": "AI workforce analytics startup peopleIX",
+   "country": "Germany",
+   "region": "Europe",
+   "category": "Professional excellence",
+   "sector": "HRTech",
+   "is_ai": true,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "SD Worx, a European provider of HR, pay, and time solutions, has acquired peopleIX, a Cologne-based AI-native people intelligence company. The financial terms of the deal were not disclosed, and SD Worx confirmed that peopleIX, which had raised €2.3 million in March 2025, will co",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "events": [
+    {
+     "date": "2026-12-31",
+     "amount": "€2.3 million",
+     "round": "",
+     "title": "Belgium’s SD Worx acquires Cologne-based AI workforce analytics startup peopleIX",
+     "link": "https://www.eu-startups.com/2026/12/belgiums-sd-worx-acquires-cologne-based-ai-workforce-analytics-startup-peopleix/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "intodna": {
+   "name": "intoDNA",
+   "country": "Poland",
+   "region": "Europe",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "intoDNA, a Krakow-based BioTech company providing biopharma and clinicians with decision-grade insights into DNA damage and repair biology, has raised €1 million. The early-stage funding came from Bitspiration VC through its Bitspiration Biotech III, the biotechnology fund of the",
+   "audience": "Healthcare providers & patients",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "events": [
+    {
+     "date": "2026-12-31",
+     "amount": "€1 million",
+     "round": "",
+     "title": "Krakow-based intoDNA raises €1 million to deliver decision-grade insights into DNA damage and repair biology",
+     "link": "https://www.eu-startups.com/2026/12/krakow-based-intodna-raises-e1-million-to-deliver-decision-grade-insights-into-dna-damage-and-repair-biology/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "french-medtech-implanet": {
+   "name": "French MedTech IMPLANET",
+   "country": "France",
+   "region": "Europe",
+   "category": "Health & longevity",
+   "sector": "HealthTech / Bio",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "IMPLANET, a French MedTech company that makes orthopaedic surgery implants and distributes medical equipment, has secured approximately €4.1 million. The raise came through two financing transactions, combining a €2.7 million loan from China Merchants Bank and an advance of about",
+   "audience": "Banks, insurers & finance teams",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "events": [
+    {
+     "date": "2026-12-31",
+     "amount": "€4.1 million",
+     "round": "",
+     "title": "French MedTech IMPLANET secures about €4.1 million for working capital and international expansion",
+     "link": "https://www.eu-startups.com/2026/12/french-medtech-implanet-secures-about-e4-1-million-for-working-capital-and-international-expansion/",
+     "source": "EU-Startups"
+    }
+   ]
+  },
+  "deal-count-but-funding-drops-18-yoy-in-2026": {
+   "name": "Deal Count But Funding Drops 18% YoY In 2026",
+   "country": "India",
+   "region": "Asia",
+   "category": "Entrepreneurship",
+   "sector": "E-commerce / Retail",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "established",
+   "summary": "India’s ecommerce startups raised $1.53 Bn across 238 deals in 2026 through December 20, according to Inc42’s Annual Indian Tech…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "events": [
+    {
+     "date": "2026-12-31",
+     "amount": "$1.53 Bn",
+     "round": "",
+     "title": "Ecommerce Tops Startup Deal Count But Funding Drops 18% YoY In 2026",
+     "link": "https://inc42.com/buzz/ecommerce-tops-startup-deal-count-but-funding-drops-18-yoy-in-2026/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "tradomate": {
+   "name": "Tradomate",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Enterprise SaaS",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Bengaluru-based market analytics startup Tradomate has raised $2.5 Mn (about ₹23.4 Cr) in a funding round led by Roots Ventures,…",
+   "audience": "General / mixed",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "events": [
+    {
+     "date": "2026-12-31",
+     "amount": "$2.5 Mn",
+     "round": "",
+     "title": "Tradomate Raises $2.5 Mn To Build Broking Business",
+     "link": "https://inc42.com/buzz/tradomate-raises-2-5-mn-to-build-broking-business/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "drivers4me": {
+   "name": "Drivers4Me",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "emerging",
+   "summary": "Kolkata-based driver booking startup Drivers4Me has raised $2 Mn (around ₹18 Cr) in a pre-Series A funding round co-led by…",
+   "audience": "Consumers",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "events": [
+    {
+     "date": "2026-12-31",
+     "amount": "$2 Mn",
+     "round": "Pre-Series A",
+     "title": "Exclusive: Drivers4Me Raises $2 Mn To Scale Driver Booking Platform",
+     "link": "https://inc42.com/buzz/exclusive-drivers4me-raises-2-mn-to-scale-driver-booking-platform/",
      "source": "Inc42"
     }
    ]
