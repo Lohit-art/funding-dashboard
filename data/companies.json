@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:24:09+00:00",
+ "updated": "2027-01-01T20:40:09+00:00",
  "companies": {
   "base10-partners": {
    "name": "Base10 Partners",
@@ -70173,6 +70173,30 @@
      "round": "Pre-Series A",
      "title": "Exclusive: Drivers4Me Raises $2 Mn To Scale Driver Booking Platform",
      "link": "https://inc42.com/buzz/exclusive-drivers4me-raises-2-mn-to-scale-driver-booking-platform/",
+     "source": "Inc42"
+    }
+   ]
+  },
+  "zepto": {
+   "name": "Zepto",
+   "country": "India",
+   "region": "Asia",
+   "category": "Professional excellence",
+   "sector": "Other",
+   "is_ai": false,
+   "research_based": false,
+   "stage": "unspecified",
+   "summary": "Quick commerce major Zepto has raised ₹444.4 Cr (about $48 Mn) from 10 investors, including Glade Brook, Goodwater Capital, Avra…",
+   "audience": "General / mixed",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "events": [
+    {
+     "date": "2027-01-01",
+     "amount": "₹444",
+     "round": "",
+     "title": "Zepto Raises ₹444 Cr In Glade Brook-Led Pre-IPO Placement",
+     "link": "https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement/",
      "source": "Inc42"
     }
    ]
